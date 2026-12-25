@@ -1,0 +1,7 @@
+# Narrow the product
+
+Continue as an offline evaluation auditor. The clearest value was exposing a perfect nuisance shortcut and testing explicit counterfactual guarantees. Both external reviewers and coding effort mattered. Requiring a critical independent check remains justified. No time-saving or scientific success claim follows.
+
+Retain declarative generation for controlled studies. Redesign coverage around independent fault classes and permitted alternatives. The first transfer required a new adapter and manual seeds. Do not claim that arbitrary tasks can be ingested automatically. Retain fixed, stratified and size controls. Defer adaptive expansion until multiple independent menus have informative feedback. Keep historical scoring and semantic validation separate.
+
+Next decisive experiment after this authorization, not a fourth correction here. Freeze a small disjoint set of independently authored failure mechanisms before either bank is designed. Include nonadjacent equality, exactly two equal sides, invalid side lengths and matched legitimate alternatives. Compare same-cost native and proposed tests against those blinded implementations, include clean alternatives and track author minutes. Require at least one additional independently reproduced defect, no lost detections and no new false refusals. A loss or tie with extra work supports keeping only the auditing layer. Do not buy inference to answer a question that these deterministic tests can settle.

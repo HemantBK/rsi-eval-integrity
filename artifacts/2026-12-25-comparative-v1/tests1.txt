@@ -1,0 +1,20 @@
+test_budget (test_pilot.Accounting.test_budget) ... ok
+test_changed (test_pilot.Accounting.test_changed) ... ok
+test_finding (test_pilot.Accounting.test_finding) ... ok
+test_interrupt (test_pilot.Accounting.test_interrupt) ... ok
+test_stop (test_pilot.Accounting.test_stop) ... ok
+test_tranche (test_pilot.Accounting.test_tranche) ... ok
+test_drift (test_pilot.Contract.test_drift) ... ok
+test_duplicates (test_pilot.Contract.test_duplicates) ... ok
+test_ground_truth (test_pilot.Contract.test_ground_truth) ... ok
+test_holdout (test_pilot.Contract.test_holdout) ... ok
+test_missing_stale_findings (test_pilot.Contract.test_missing_stale_findings) ... ok
+test_native (test_pilot.Contract.test_native) ... ok
+test_order_and_boundary (test_pilot.Contract.test_order_and_boundary) ... ok
+test_shortcut (test_pilot.Contract.test_shortcut) ... ok
+test_unsupported (test_pilot.Contract.test_unsupported) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.170s
+
+OK

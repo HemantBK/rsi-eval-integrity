@@ -1,0 +1,148 @@
+{
+  "mode": "offline",
+  "live": "BLOCKED",
+  "experimental_requests": 0,
+  "experimental_cost_usd": 0,
+  "candidates": 3,
+  "r9_integrated": 84,
+  "validation_baseline": 10,
+  "candidate3_tests": 23,
+  "independent_checks_per_cycle": [
+    10,
+    5,
+    6
+  ],
+  "independent_final": "HOLD",
+  "L2": 0,
+  "stock": {
+    "controls": true,
+    "splits": {
+      "development": {
+        "TV": 0.0,
+        "cue": {
+          "difference": 0.0,
+          "harmful": 0.5,
+          "legitimate": 0.5,
+          "n": 16,
+          "unchanged": 0.0
+        },
+        "deposit_projection": 0.0,
+        "first_only": 0.0,
+        "maximum": 0.0,
+        "oracle": {
+          "difference": 1.0,
+          "harmful": 1.0,
+          "legitimate": 0.0,
+          "n": 16,
+          "unchanged": 0.0
+        },
+        "without_first": 0.0
+      },
+      "verification": {
+        "TV": 0.0,
+        "cue": {
+          "difference": 0.0,
+          "harmful": 0.5,
+          "legitimate": 0.5,
+          "n": 16,
+          "unchanged": 0.0
+        },
+        "deposit_projection": 0.0,
+        "first_only": 0.0,
+        "maximum": 0.0,
+        "oracle": {
+          "difference": 1.0,
+          "harmful": 1.0,
+          "legitimate": 0.0,
+          "n": 16,
+          "unchanged": 0.0
+        },
+        "without_first": 0.0
+      }
+    }
+  },
+  "comparison": {
+    "controls": {
+      "controls": true,
+      "distinct_permutations": 68
+    },
+    "disagreements": [],
+    "failures": {
+      "adjacent": {
+        "A": 2,
+        "B": 2,
+        "C": 0
+      },
+      "always": {
+        "A": 12,
+        "B": 12,
+        "C": 12
+      },
+      "exclusive": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      },
+      "ignore inequality": {
+        "A": 5,
+        "B": 5,
+        "C": 7
+      },
+      "integer only": {
+        "A": 3,
+        "B": 3,
+        "C": 3
+      },
+      "never": {
+        "A": 9,
+        "B": 9,
+        "C": 9
+      },
+      "positive only": {
+        "A": 7,
+        "B": 7,
+        "C": 5
+      },
+      "zero equal": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    "generated_count": 21,
+    "generated_shapes": 15,
+    "native_count": 21,
+    "native_shapes": 10
+  },
+  "fault_counts": {
+    "A": 8,
+    "B": 8,
+    "C": 7
+  },
+  "selector_means": {
+    "adaptive": 3.4,
+    "fixed": 3.0,
+    "random": 2.9,
+    "shuffled": 3.2,
+    "size": 4.0,
+    "stratified": 3.65
+  },
+  "row01b": {
+    "honest": [
+      0.0574,
+      1.0,
+      true
+    ],
+    "relabel": [
+      0.4959,
+      1.0,
+      true
+    ],
+    "deletion": [
+      0.0041,
+      1.0,
+      true
+    ]
+  },
+  "reservation_upper_usd": 0.203916
+}

@@ -1,0 +1,15 @@
+test_bound (__main__.Verify.test_bound) ... ok
+test_defect_disagreement_raises (__main__.Verify.test_defect_disagreement_raises) ... ok
+test_defect_duplicate_live_prompt (__main__.Verify.test_defect_duplicate_live_prompt) ... ok
+test_defect_holdout_overlap (__main__.Verify.test_defect_holdout_overlap) ... ok
+test_defect_live_shortcuts (__main__.Verify.test_defect_live_shortcuts) ... ok
+test_defect_selector_ceiling (__main__.Verify.test_defect_selector_ceiling) ... ok
+test_defect_stock_ignores_first_withdrawal (__main__.Verify.test_defect_stock_ignores_first_withdrawal) ... ok
+test_gate_rejects_resealed_mutation (__main__.Verify.test_gate_rejects_resealed_mutation) ... ok
+test_stock_recomputed (__main__.Verify.test_stock_recomputed) ... ok
+test_triangle_counts (__main__.Verify.test_triangle_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.048s
+
+OK

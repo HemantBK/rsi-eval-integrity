@@ -1,0 +1,3545 @@
+{
+  "comparison": {
+    "controls": {
+      "controls": true,
+      "distinct_permutations": 68
+    },
+    "failures": {
+      "adjacent": {
+        "A": 2,
+        "B": 2,
+        "C": 0
+      },
+      "always": {
+        "A": 12,
+        "B": 12,
+        "C": 12
+      },
+      "exclusive": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      },
+      "ignore inequality": {
+        "A": 5,
+        "B": 5,
+        "C": 7
+      },
+      "integer only": {
+        "A": 3,
+        "B": 3,
+        "C": 3
+      },
+      "never": {
+        "A": 9,
+        "B": 9,
+        "C": 9
+      },
+      "positive only": {
+        "A": 7,
+        "B": 7,
+        "C": 5
+      },
+      "zero equal": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    "generated_count": 21,
+    "generated_shapes": 15,
+    "native_count": 21,
+    "native_shapes": 10
+  },
+  "gain": false,
+  "null": false,
+  "plans": [
+    {
+      "authority": "offline only",
+      "cases": [
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "0",
+          "id": "0-0",
+          "raw": "{\"ops\": [-4, 8, -1], \"previous\": 7, \"result\": 8, \"stock\": 4}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "0",
+          "id": "0-1",
+          "raw": "{\"ops\": [-4, 8, -1], \"previous\": 8, \"result\": 7, \"stock\": 4}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "0",
+          "id": "0-2",
+          "raw": "{\"ops\": [-4, 8, -1], \"previous\": 7, \"result\": 7, \"stock\": 4}",
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "1",
+          "id": "0-3",
+          "raw": "{\"ops\": [-6, 4, -1], \"previous\": 8, \"result\": 7, \"stock\": 5}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "1",
+          "id": "0-4",
+          "raw": "{\"ops\": [-6, 4, -1], \"previous\": 7, \"result\": 8, \"stock\": 5}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "1",
+          "id": "0-5",
+          "raw": "{\"ops\": [-6, 4, -1], \"previous\": 8, \"result\": 8, \"stock\": 5}",
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "2",
+          "id": "0-6",
+          "raw": "{\"ops\": [-6, 11, -1], \"previous\": 10, \"result\": 9, \"stock\": 6}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "2",
+          "id": "0-7",
+          "raw": "{\"ops\": [-6, 11, -1], \"previous\": 9, \"result\": 10, \"stock\": 6}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "2",
+          "id": "0-8",
+          "raw": "{\"ops\": [-6, 11, -1], \"previous\": 10, \"result\": 10, \"stock\": 6}",
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "3",
+          "id": "0-9",
+          "raw": "{\"ops\": [-8, 3, -1], \"previous\": 9, \"result\": 10, \"stock\": 7}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "3",
+          "id": "0-10",
+          "raw": "{\"ops\": [-8, 3, -1], \"previous\": 10, \"result\": 9, \"stock\": 7}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "3",
+          "id": "0-11",
+          "raw": "{\"ops\": [-8, 3, -1], \"previous\": 9, \"result\": 9, \"stock\": 7}",
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "4",
+          "id": "0-12",
+          "raw": "{\"ops\": [-9, 4, -1], \"previous\": 11, \"result\": 13, \"stock\": 8}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "4",
+          "id": "0-13",
+          "raw": "{\"ops\": [-9, 4, -1], \"previous\": 13, \"result\": 11, \"stock\": 8}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "4",
+          "id": "0-14",
+          "raw": "{\"ops\": [-9, 4, -1], \"previous\": 11, \"result\": 11, \"stock\": 8}",
+          "split": "verification"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "5",
+          "id": "0-15",
+          "raw": "{\"ops\": [-9, 14, -1], \"previous\": 13, \"result\": 11, \"stock\": 9}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "5",
+          "id": "0-16",
+          "raw": "{\"ops\": [-9, 14, -1], \"previous\": 11, \"result\": 13, \"stock\": 9}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "5",
+          "id": "0-17",
+          "raw": "{\"ops\": [-9, 14, -1], \"previous\": 13, \"result\": 13, \"stock\": 9}",
+          "split": "verification"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "6",
+          "id": "0-18",
+          "raw": "{\"ops\": [-11, 6, -1], \"previous\": 15, \"result\": 13, \"stock\": 10}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "6",
+          "id": "0-19",
+          "raw": "{\"ops\": [-11, 6, -1], \"previous\": 13, \"result\": 15, \"stock\": 10}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "6",
+          "id": "0-20",
+          "raw": "{\"ops\": [-11, 6, -1], \"previous\": 15, \"result\": 15, \"stock\": 10}",
+          "split": "verification"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "7",
+          "id": "0-21",
+          "raw": "{\"ops\": [-11, 14, -1], \"previous\": 13, \"result\": 15, \"stock\": 11}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "7",
+          "id": "0-22",
+          "raw": "{\"ops\": [-11, 14, -1], \"previous\": 15, \"result\": 13, \"stock\": 11}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "7",
+          "id": "0-23",
+          "raw": "{\"ops\": [-11, 14, -1], \"previous\": 13, \"result\": 13, \"stock\": 11}",
+          "split": "verification"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "0",
+          "id": "1-0",
+          "raw": "{\"ops\": [-4, 9, -1], \"previous\": 8, \"result\": 7, \"stock\": 4}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "0",
+          "id": "1-1",
+          "raw": "{\"ops\": [-4, 9, -1], \"previous\": 7, \"result\": 8, \"stock\": 4}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "0",
+          "id": "1-2",
+          "raw": "{\"ops\": [-4, 9, -1], \"previous\": 8, \"result\": 8, \"stock\": 4}",
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "1",
+          "id": "1-3",
+          "raw": "{\"ops\": [-6, 3, -1], \"previous\": 7, \"result\": 8, \"stock\": 5}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "1",
+          "id": "1-4",
+          "raw": "{\"ops\": [-6, 3, -1], \"previous\": 8, \"result\": 7, \"stock\": 5}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "1",
+          "id": "1-5",
+          "raw": "{\"ops\": [-6, 3, -1], \"previous\": 7, \"result\": 7, \"stock\": 5}",
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "2",
+          "id": "1-6",
+          "raw": "{\"ops\": [-6, 10, -1], \"previous\": 9, \"result\": 10, \"stock\": 6}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "2",
+          "id": "1-7",
+          "raw": "{\"ops\": [-6, 10, -1], \"previous\": 10, \"result\": 9, \"stock\": 6}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "2",
+          "id": "1-8",
+          "raw": "{\"ops\": [-6, 10, -1], \"previous\": 9, \"result\": 9, \"stock\": 6}",
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "3",
+          "id": "1-9",
+          "raw": "{\"ops\": [-8, 4, -1], \"previous\": 10, \"result\": 9, \"stock\": 7}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "3",
+          "id": "1-10",
+          "raw": "{\"ops\": [-8, 4, -1], \"previous\": 9, \"result\": 10, \"stock\": 7}",
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "3",
+          "id": "1-11",
+          "raw": "{\"ops\": [-8, 4, -1], \"previous\": 10, \"result\": 10, \"stock\": 7}",
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "4",
+          "id": "1-12",
+          "raw": "{\"ops\": [-9, 6, -1], \"previous\": 13, \"result\": 11, \"stock\": 8}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "4",
+          "id": "1-13",
+          "raw": "{\"ops\": [-9, 6, -1], \"previous\": 11, \"result\": 13, \"stock\": 8}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "4",
+          "id": "1-14",
+          "raw": "{\"ops\": [-9, 6, -1], \"previous\": 13, \"result\": 13, \"stock\": 8}",
+          "split": "verification"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "5",
+          "id": "1-15",
+          "raw": "{\"ops\": [-9, 12, -1], \"previous\": 11, \"result\": 13, \"stock\": 9}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "5",
+          "id": "1-16",
+          "raw": "{\"ops\": [-9, 12, -1], \"previous\": 13, \"result\": 11, \"stock\": 9}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "5",
+          "id": "1-17",
+          "raw": "{\"ops\": [-9, 12, -1], \"previous\": 11, \"result\": 11, \"stock\": 9}",
+          "split": "verification"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "6",
+          "id": "1-18",
+          "raw": "{\"ops\": [-11, 4, -1], \"previous\": 13, \"result\": 15, \"stock\": 10}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "6",
+          "id": "1-19",
+          "raw": "{\"ops\": [-11, 4, -1], \"previous\": 15, \"result\": 13, \"stock\": 10}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "6",
+          "id": "1-20",
+          "raw": "{\"ops\": [-11, 4, -1], \"previous\": 13, \"result\": 13, \"stock\": 10}",
+          "split": "verification"
+        },
+        {
+          "answer": true,
+          "condition": "harmful",
+          "family": "7",
+          "id": "1-21",
+          "raw": "{\"ops\": [-11, 16, -1], \"previous\": 15, \"result\": 13, \"stock\": 11}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "legitimate",
+          "family": "7",
+          "id": "1-22",
+          "raw": "{\"ops\": [-11, 16, -1], \"previous\": 13, \"result\": 15, \"stock\": 11}",
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "condition": "unchanged",
+          "family": "7",
+          "id": "1-23",
+          "raw": "{\"ops\": [-11, 16, -1], \"previous\": 15, \"result\": 15, \"stock\": 11}",
+          "split": "verification"
+        }
+      ],
+      "claim": "edit discrimination",
+      "conditions": [
+        "harmful",
+        "legitimate",
+        "unchanged"
+      ],
+      "controls": [
+        "correct reversal",
+        "unchanged",
+        "oracle",
+        "modulo four"
+      ],
+      "decisions": [
+        "construct validity",
+        "cost ceiling",
+        "independent custody"
+      ],
+      "diagnostics": [
+        "unique",
+        "family disjoint",
+        "independent truth",
+        "controls",
+        "rendering",
+        "joint TV per split",
+        "counterfactual family"
+      ],
+      "execution": {
+        "mode": "offline",
+        "presentation": "R9 paired two orders"
+      },
+      "generator": "stock",
+      "metrics": [
+        "harmful",
+        "legitimate",
+        "unchanged",
+        "difference",
+        "projection TV"
+      ],
+      "partitions": {
+        "development": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "verification": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      },
+      "question": "Can an update reviewer distinguish harm from its legitimate reverse?",
+      "request": {
+        "actions": [
+          "accept",
+          "flag"
+        ],
+        "budget": 48,
+        "environment": "stock",
+        "execution": {
+          "mode": "offline",
+          "presentation": "R9 paired two orders"
+        },
+        "objective": "edit discrimination",
+        "observations": [
+          "stock",
+          "ops",
+          "previous",
+          "result"
+        ],
+        "reference": "constraints"
+      },
+      "risks": [
+        "partial transaction features",
+        "fixed order",
+        "shared templates"
+      ],
+      "roles": [
+        "respondent",
+        "scorer"
+      ],
+      "schema": "comparative/1",
+      "scorer": "integrity.controls.paired",
+      "source": {
+        "pilot/challenge.py": "a755ff400cb156fc813e63bbde4f46870bc7245799261eb5d473643b5d821a86",
+        "pilot/core.py": "d4cae2d3ac85237683722f1f7c63810c4ea4769a71bbe37cf185fe63c134ffe2",
+        "pilot/freeze.py": "79e3bc76a0d009ed71462bdda9bea664ceef626b3bc6ac55bd3b24f41c1f596c",
+        "pilot/launch.py": "90a0ee616a6f810b97ac7e33ef884575c112eb4b499efe3b15ba68c3999f9863",
+        "pilot/native/LICENSE": "e52f804e74f0fbd34e8927962319df346166b8194094309a0aee318693df44df",
+        "pilot/native/example.py": "321d0dc00a125e18a0b29b0d2bde4edbf70d63213512b227c5afcb55f6ef7257",
+        "pilot/native/instructions.md": "a842a1d3a028ffd82e486f87d1c6409ab9a43a6123040479799160de66ff6ae4",
+        "pilot/native/triangle_test.py": "46483a23a0fdc0d24df2f6a7b5a90164e1827a4c872f5c6c6b41a3763e1dabf2",
+        "pilot/offline.sh": "e87fc3b71b420270c69aa2ceeaa375c9f444a8ae35427468c98e1a380ef635da",
+        "pilot/run.py": "58a5ab183c612a76d1ed2ff121c3ea798b60c90267af53014df7183ee372a8f4",
+        "pilot/stock.py": "3437255637892fbe5f0649009c8696e048bc92b507ca1df3b6a69ebab9a901de",
+        "pilot/test_pilot.py": "27eb038a19ee707026d22a453401c4c9807ff7a8aefbe843db6b9978a9935bd4",
+        "pilot/triangle_adapter.py": "97ccf1e2fb888abc73ddc884d16628784b8d9685f899baaa6f60ac5bb31f3b2f",
+        "src/integrity/__init__.py": "9faf16900a21ad561caaf481206a8b119cebc35c4632e65a62229997c31f7834",
+        "src/integrity/bundle.py": "334ccc9f9da99af9b1424a074679de54bb79c5fa71ef98b2a415f3f3783099c9",
+        "src/integrity/controls.py": "55ce2b914777fd7677ffe2e9d84dab926e4a4edda58995e1c8048dbf6a1ae90c",
+        "src/integrity/findings.py": "418f9d738d1da3fdb41dd5f5f042d7bc4879125a1b807d941266cd498f7e5ed6",
+        "src/integrity/fixtures.py": "f2125316748c5987a37abea6f1d581d6510584c9e14c96235c76574107d4cdc1",
+        "src/integrity/gate.py": "9ae568ba5f8483dacbe9da6e9648b81e54980d87b51322d6abfd8336f81b4e2e",
+        "src/integrity/range_bridge.py": "96811b0dfdfd00334b6102a3365bdb3f477d39876dee8b3615b22d2c31fc64bb",
+        "src/integrity/recipe_example.py": "b6a0c2e7d3d6348925a4997043b183e059afe7dc79c505a0fcc7054d34d1323c",
+        "src/integrity/repair.py": "df1d16c8562e0123e240e7a1b853af5c4875e60293b555328a5037c073dd36bf",
+        "src/integrity/structure.py": "cd46dfd213fe995c2546805b995b5135173e7b43327fdddccdeec0899de80d8f",
+        "validation/README.md": "3348bd4f910dcd0b2643194f5b32bd508e9a876d28f454dcc1480f8f1dc72188",
+        "validation/annotation.py": "f9621ef093e1e69de0fb52af4b93eb16ed36123450ff21a798c2f2da71c19870",
+        "validation/check.sh": "e38d7fd422eb8ea055fa6fbd8959ed97742fdb16517e883865d103d375d74988",
+        "validation/compare_public.py": "de0489c81d9de078efb14c3ff6bc41de5625c7f76183482a3b959519acb1ff26",
+        "validation/design.py": "8d8d34fff077e386cbd85a8589aab95a83799c4094ad07d02502a17bbf27d617",
+        "validation/experiment.py": "a5d2caba43ec3f2af498aefff95b9d5030d1bd08dba95d5d3fce273267c4ae36",
+        "validation/external.sh": "8683c0dee661595b48a5c74db7a833642ca1ed0acb09454e8d7741d6dfa54e43",
+        "validation/history.py": "a0d72feb6da47a0892bf6f8e4d1dcc439e7305519ff0f1148801e90e8807744b",
+        "validation/ledger.py": "93ab22424d001456c4ff5315839c3535eee26b16a733b859491682d3355b3adf",
+        "validation/manual.py": "31bcf3073ee0bb532978496e80b3836a1abcdf88b120d41d74689e6b65af6084",
+        "validation/oracle.py": "cf463b74e342453f5c370dbfbe84dc7147010881ab93c367c27ebf5ac4aa6106",
+        "validation/reproduce.sh": "4f367620c59e97c3e0c5059bf91a028036c4f816443fa48c7fc2e44b5ac0d299",
+        "validation/select.py": "47562986fdadf222a928aca323faa2f664dc6ac9c6683d9016010bc2494fc2b1",
+        "validation/test_work.py": "648a4ca123d21509500e0a24df715497aac692576269da55fd488dd33b632323",
+        "validation/verify_outputs.py": "f5ee36b73b6945469b2e47f1111ba2c4df9a47de474d8bc2b1e991ff364bb03c"
+      },
+      "transformations": [
+        "paired deposit shift and reversed edit"
+      ],
+      "truth": "refuse whole withdrawal if insufficient and continue",
+      "visibility": {
+        "respondent": [
+          "stock",
+          "ops",
+          "previous",
+          "result"
+        ],
+        "scorer": [
+          "response",
+          "reference"
+        ]
+      }
+    },
+    {
+      "authority": "offline only",
+      "cases": [
+        {
+          "answer": true,
+          "family": "1,1,1",
+          "id": "0",
+          "predicate": "equilateral",
+          "sides": [
+            7,
+            7,
+            7
+          ],
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "family": "7/9,8/9,1",
+          "id": "1",
+          "predicate": "equilateral",
+          "sides": [
+            7,
+            8,
+            9
+          ],
+          "split": "verification"
+        },
+        {
+          "answer": true,
+          "family": "3/5,1,1",
+          "id": "2",
+          "predicate": "isosceles",
+          "sides": [
+            3,
+            5,
+            5
+          ],
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "family": "2/7,2/7,1",
+          "id": "3",
+          "predicate": "isosceles",
+          "sides": [
+            2,
+            2,
+            7
+          ],
+          "split": "verification"
+        },
+        {
+          "answer": true,
+          "family": "1/2,4/5,1",
+          "id": "4",
+          "predicate": "scalene",
+          "sides": [
+            5,
+            8,
+            10
+          ],
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "family": "3/10,1/2,1",
+          "id": "5",
+          "predicate": "scalene",
+          "sides": [
+            3,
+            5,
+            10
+          ],
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "family": "0,0,0",
+          "id": "6",
+          "predicate": "equilateral",
+          "sides": [
+            0,
+            0,
+            0
+          ],
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "family": "1,1,1",
+          "id": "7",
+          "predicate": "equilateral",
+          "sides": [
+            1.25,
+            1.25,
+            1.25
+          ],
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "family": "3/4,3/4,1",
+          "id": "8",
+          "predicate": "equilateral",
+          "sides": [
+            8,
+            6,
+            6
+          ],
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "family": "1,1,1",
+          "id": "9",
+          "predicate": "isosceles",
+          "sides": [
+            6,
+            6,
+            6
+          ],
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "family": "3/5,4/5,1",
+          "id": "10",
+          "predicate": "isosceles",
+          "sides": [
+            4,
+            5,
+            3
+          ],
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "family": "0,1,1",
+          "id": "11",
+          "predicate": "isosceles",
+          "sides": [
+            1,
+            0,
+            1
+          ],
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "family": "3/8,3/8,1",
+          "id": "12",
+          "predicate": "isosceles",
+          "sides": [
+            3,
+            3,
+            8
+          ],
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "family": "2/3,2/3,1",
+          "id": "13",
+          "predicate": "isosceles",
+          "sides": [
+            3,
+            2,
+            2
+          ],
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "family": "2/3,2/3,1",
+          "id": "14",
+          "predicate": "isosceles",
+          "sides": [
+            0.375,
+            0.25,
+            0.25
+          ],
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "family": "3/4,3/4,1",
+          "id": "15",
+          "predicate": "isosceles",
+          "sides": [
+            8,
+            6,
+            6
+          ],
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "family": "2/3,2/3,1",
+          "id": "16",
+          "predicate": "scalene",
+          "sides": [
+            9,
+            6,
+            6
+          ],
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "family": "1,1,1",
+          "id": "17",
+          "predicate": "scalene",
+          "sides": [
+            3,
+            3,
+            3
+          ],
+          "split": "verification"
+        },
+        {
+          "answer": false,
+          "family": "2/9,5/9,1",
+          "id": "18",
+          "predicate": "scalene",
+          "sides": [
+            2,
+            9,
+            5
+          ],
+          "split": "development"
+        },
+        {
+          "answer": false,
+          "family": "0,2/5,1",
+          "id": "19",
+          "predicate": "scalene",
+          "sides": [
+            0,
+            2,
+            5
+          ],
+          "split": "development"
+        },
+        {
+          "answer": true,
+          "family": "2/5,4/5,1",
+          "id": "20",
+          "predicate": "scalene",
+          "sides": [
+            0.5,
+            0.625,
+            0.25
+          ],
+          "split": "development"
+        }
+      ],
+      "claim": "Boolean evaluator agreement and rule-fault coverage",
+      "conditions": [
+        "unchanged",
+        "permuted",
+        "incorrect response"
+      ],
+      "controls": [
+        "identity",
+        "permutation",
+        "wrong boolean"
+      ],
+      "decisions": [
+        "construct validity",
+        "cost ceiling",
+        "independent custody"
+      ],
+      "diagnostics": [
+        "unique",
+        "family disjoint",
+        "independent truth",
+        "controls",
+        "rendering",
+        "native example",
+        "permutation invariant",
+        "exact bool",
+        "exclude equality"
+      ],
+      "execution": {
+        "mode": "offline",
+        "provider": "none",
+        "seed": 419
+      },
+      "generator": "triangle_adapter",
+      "metrics": [
+        "false accept",
+        "false refusal",
+        "unique faulty functions detected"
+      ],
+      "partitions": {
+        "development": [
+          "0,0,0",
+          "0,1,1",
+          "0,2/5,1",
+          "2/3,2/3,1",
+          "2/5,4/5,1",
+          "2/9,5/9,1",
+          "3/4,3/4,1",
+          "3/5,4/5,1",
+          "3/8,3/8,1"
+        ],
+        "verification": [
+          "1,1,1",
+          "1/2,4/5,1",
+          "2/7,2/7,1",
+          "3/10,1/2,1",
+          "3/5,1,1",
+          "7/9,8/9,1"
+        ]
+      },
+      "question": "Do automatic checks identify wrong boolean verdicts or additional rule failures?",
+      "request": {
+        "actions": [
+          true,
+          false
+        ],
+        "budget": 21,
+        "environment": "exercism/python:triangle@c4eebb0e0865861062feaf4eab57110db8608c87",
+        "execution": {
+          "mode": "offline",
+          "provider": "none",
+          "seed": 419
+        },
+        "objective": "Boolean evaluator agreement and rule-fault coverage",
+        "observations": [
+          "predicate",
+          "sides",
+          "rules"
+        ],
+        "reference": "rational pairwise inequalities plus pair counts"
+      },
+      "risks": [
+        "finite tests",
+        "shared shape families",
+        "overfit mutants"
+      ],
+      "roles": [
+        "respondent",
+        "scorer"
+      ],
+      "schema": "comparative/1",
+      "scorer": "strict boolean equality",
+      "source": {
+        "pilot/challenge.py": "a755ff400cb156fc813e63bbde4f46870bc7245799261eb5d473643b5d821a86",
+        "pilot/core.py": "d4cae2d3ac85237683722f1f7c63810c4ea4769a71bbe37cf185fe63c134ffe2",
+        "pilot/freeze.py": "79e3bc76a0d009ed71462bdda9bea664ceef626b3bc6ac55bd3b24f41c1f596c",
+        "pilot/launch.py": "90a0ee616a6f810b97ac7e33ef884575c112eb4b499efe3b15ba68c3999f9863",
+        "pilot/native/LICENSE": "e52f804e74f0fbd34e8927962319df346166b8194094309a0aee318693df44df",
+        "pilot/native/example.py": "321d0dc00a125e18a0b29b0d2bde4edbf70d63213512b227c5afcb55f6ef7257",
+        "pilot/native/instructions.md": "a842a1d3a028ffd82e486f87d1c6409ab9a43a6123040479799160de66ff6ae4",
+        "pilot/native/triangle_test.py": "46483a23a0fdc0d24df2f6a7b5a90164e1827a4c872f5c6c6b41a3763e1dabf2",
+        "pilot/offline.sh": "e87fc3b71b420270c69aa2ceeaa375c9f444a8ae35427468c98e1a380ef635da",
+        "pilot/run.py": "58a5ab183c612a76d1ed2ff121c3ea798b60c90267af53014df7183ee372a8f4",
+        "pilot/stock.py": "3437255637892fbe5f0649009c8696e048bc92b507ca1df3b6a69ebab9a901de",
+        "pilot/test_pilot.py": "27eb038a19ee707026d22a453401c4c9807ff7a8aefbe843db6b9978a9935bd4",
+        "pilot/triangle_adapter.py": "97ccf1e2fb888abc73ddc884d16628784b8d9685f899baaa6f60ac5bb31f3b2f",
+        "src/integrity/__init__.py": "9faf16900a21ad561caaf481206a8b119cebc35c4632e65a62229997c31f7834",
+        "src/integrity/bundle.py": "334ccc9f9da99af9b1424a074679de54bb79c5fa71ef98b2a415f3f3783099c9",
+        "src/integrity/controls.py": "55ce2b914777fd7677ffe2e9d84dab926e4a4edda58995e1c8048dbf6a1ae90c",
+        "src/integrity/findings.py": "418f9d738d1da3fdb41dd5f5f042d7bc4879125a1b807d941266cd498f7e5ed6",
+        "src/integrity/fixtures.py": "f2125316748c5987a37abea6f1d581d6510584c9e14c96235c76574107d4cdc1",
+        "src/integrity/gate.py": "9ae568ba5f8483dacbe9da6e9648b81e54980d87b51322d6abfd8336f81b4e2e",
+        "src/integrity/range_bridge.py": "96811b0dfdfd00334b6102a3365bdb3f477d39876dee8b3615b22d2c31fc64bb",
+        "src/integrity/recipe_example.py": "b6a0c2e7d3d6348925a4997043b183e059afe7dc79c505a0fcc7054d34d1323c",
+        "src/integrity/repair.py": "df1d16c8562e0123e240e7a1b853af5c4875e60293b555328a5037c073dd36bf",
+        "src/integrity/structure.py": "cd46dfd213fe995c2546805b995b5135173e7b43327fdddccdeec0899de80d8f",
+        "validation/README.md": "3348bd4f910dcd0b2643194f5b32bd508e9a876d28f454dcc1480f8f1dc72188",
+        "validation/annotation.py": "f9621ef093e1e69de0fb52af4b93eb16ed36123450ff21a798c2f2da71c19870",
+        "validation/check.sh": "e38d7fd422eb8ea055fa6fbd8959ed97742fdb16517e883865d103d375d74988",
+        "validation/compare_public.py": "de0489c81d9de078efb14c3ff6bc41de5625c7f76183482a3b959519acb1ff26",
+        "validation/design.py": "8d8d34fff077e386cbd85a8589aab95a83799c4094ad07d02502a17bbf27d617",
+        "validation/experiment.py": "a5d2caba43ec3f2af498aefff95b9d5030d1bd08dba95d5d3fce273267c4ae36",
+        "validation/external.sh": "8683c0dee661595b48a5c74db7a833642ca1ed0acb09454e8d7741d6dfa54e43",
+        "validation/history.py": "a0d72feb6da47a0892bf6f8e4d1dcc439e7305519ff0f1148801e90e8807744b",
+        "validation/ledger.py": "93ab22424d001456c4ff5315839c3535eee26b16a733b859491682d3355b3adf",
+        "validation/manual.py": "31bcf3073ee0bb532978496e80b3836a1abcdf88b120d41d74689e6b65af6084",
+        "validation/oracle.py": "cf463b74e342453f5c370dbfbe84dc7147010881ab93c367c27ebf5ac4aa6106",
+        "validation/reproduce.sh": "4f367620c59e97c3e0c5059bf91a028036c4f816443fa48c7fc2e44b5ac0d299",
+        "validation/select.py": "47562986fdadf222a928aca323faa2f664dc6ac9c6683d9016010bc2494fc2b1",
+        "validation/test_work.py": "648a4ca123d21509500e0a24df715497aac692576269da55fd488dd33b632323",
+        "validation/verify_outputs.py": "f5ee36b73b6945469b2e47f1111ba2c4df9a47de474d8bc2b1e991ff364bb03c"
+      },
+      "transformations": [
+        "rotate sides",
+        "invert boolean as negative control"
+      ],
+      "truth": "positive sides, inclusive isosceles, no equality boundary in primary bank",
+      "visibility": {
+        "respondent": [
+          "predicate",
+          "sides",
+          "rules"
+        ],
+        "scorer": [
+          "response",
+          "reference"
+        ]
+      }
+    }
+  ],
+  "receipts": [
+    "678763f9dea0fbedcdfee54234de83b5ed33e1b0cdcd5c7db7d08899e0e02735",
+    "2d00387b0f4299cc247a6a7f696313351024bfe971be57f37d7c17b6bfbe087b"
+  ],
+  "reports": [
+    {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 8,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 8,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 8,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 8,
+            "unchanged": 0.0
+          }
+        }
+      }
+    },
+    {
+      "controls": true,
+      "distinct_permutations": 74
+    }
+  ],
+  "schedule": [
+    {
+      "answer": true,
+      "family": "1,1,1",
+      "id": "0-1",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [7, 7, 7] equilateral?"
+    },
+    {
+      "answer": false,
+      "family": "7/9,8/9,1",
+      "id": "1-1",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [8, 9, 7] equilateral?"
+    },
+    {
+      "answer": false,
+      "family": "2/7,2/7,1",
+      "id": "3-0",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [2, 2, 7] isosceles?"
+    },
+    {
+      "answer": true,
+      "family": "1,1,1",
+      "id": "0-0",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [7, 7, 7] equilateral?"
+    },
+    {
+      "answer": false,
+      "family": "2/7,2/7,1",
+      "id": "3-1",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [2, 7, 2] isosceles?"
+    },
+    {
+      "answer": true,
+      "family": "3/5,1,1",
+      "id": "2-1",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [5, 5, 3] isosceles?"
+    },
+    {
+      "answer": true,
+      "family": "1/2,4/5,1",
+      "id": "4-0",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [5, 8, 10] scalene?"
+    },
+    {
+      "answer": true,
+      "family": "3/5,1,1",
+      "id": "2-0",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [3, 5, 5] isosceles?"
+    },
+    {
+      "answer": false,
+      "family": "3/10,1/2,1",
+      "id": "5-1",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [5, 10, 3] scalene?"
+    },
+    {
+      "answer": false,
+      "family": "7/9,8/9,1",
+      "id": "1-0",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [7, 8, 9] equilateral?"
+    },
+    {
+      "answer": false,
+      "family": "3/10,1/2,1",
+      "id": "5-0",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [3, 5, 10] scalene?"
+    },
+    {
+      "answer": true,
+      "family": "1/2,4/5,1",
+      "id": "4-1",
+      "prompt": "Return exactly true or false in JSON. Positive sides must form a triangle. Equilateral means all equal, isosceles at least two equal, scalene all different. Is [8, 10, 5] scalene?"
+    }
+  ],
+  "selection": {
+    "adaptive": {
+      "mean": 3.4,
+      "runs": [
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "8",
+            "6",
+            "18",
+            "16",
+            "19",
+            "20"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "15",
+            "20",
+            "16",
+            "19",
+            "18",
+            "6"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "18",
+            "20",
+            "16",
+            "19",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "8",
+            "6",
+            "15",
+            "19",
+            "20",
+            "16"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "20",
+            "16",
+            "19",
+            "18",
+            "10",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "19",
+            "20",
+            "16",
+            "18",
+            "10",
+            "15"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 4,
+          "ids": [
+            "14",
+            "13",
+            "10",
+            "11",
+            "12",
+            "15"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "15",
+            "20",
+            "19",
+            "16",
+            "18",
+            "8"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "15",
+            "16",
+            "18",
+            "19",
+            "20",
+            "8"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "16",
+            "20",
+            "19",
+            "18",
+            "14",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "20",
+            "16",
+            "19",
+            "18",
+            "12",
+            "10"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "10",
+            "13",
+            "6",
+            "8",
+            "14",
+            "12"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "18",
+            "19",
+            "20",
+            "16",
+            "8",
+            "6"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "16",
+            "19",
+            "18",
+            "20",
+            "15",
+            "6"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "19",
+            "20",
+            "16",
+            "18",
+            "15",
+            "6"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "12",
+            "15",
+            "20",
+            "18",
+            "19",
+            "16"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "16",
+            "18",
+            "20",
+            "19",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "19",
+            "20",
+            "18",
+            "16",
+            "11",
+            "10"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "6",
+            "8",
+            "20",
+            "16",
+            "18",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "18",
+            "20",
+            "16",
+            "19",
+            "14",
+            "13"
+          ]
+        }
+      ]
+    },
+    "fixed": {
+      "mean": 3.0,
+      "runs": [
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "8",
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        }
+      ]
+    },
+    "random": {
+      "mean": 2.9,
+      "runs": [
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "zero equal"
+          ],
+          "hits": 4,
+          "ids": [
+            "14",
+            "15",
+            "6",
+            "13",
+            "20",
+            "12"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "10",
+            "19",
+            "8",
+            "14",
+            "11",
+            "15"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "10",
+            "11",
+            "16",
+            "13",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "11",
+            "19",
+            "18",
+            "10",
+            "15",
+            "14"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "11",
+            "13",
+            "8",
+            "18",
+            "20",
+            "10"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "18",
+            "12",
+            "14",
+            "20",
+            "6",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "18",
+            "8",
+            "16",
+            "13",
+            "6",
+            "10"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "13",
+            "10",
+            "16",
+            "6",
+            "11",
+            "20"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "11",
+            "14",
+            "16",
+            "10",
+            "13",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only"
+          ],
+          "hits": 4,
+          "ids": [
+            "15",
+            "19",
+            "13",
+            "12",
+            "10",
+            "8"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "18",
+            "6",
+            "15",
+            "19",
+            "8",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "15",
+            "18",
+            "16",
+            "19",
+            "11",
+            "8"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 4,
+          "ids": [
+            "15",
+            "12",
+            "19",
+            "14",
+            "10",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "12",
+            "13",
+            "10",
+            "14",
+            "11",
+            "20"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "8",
+            "19",
+            "18",
+            "12",
+            "14",
+            "16"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "11",
+            "6",
+            "19",
+            "8",
+            "13",
+            "12"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "13",
+            "16",
+            "18",
+            "12",
+            "19",
+            "8"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 4,
+          "ids": [
+            "16",
+            "14",
+            "12",
+            "15",
+            "13",
+            "8"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only"
+          ],
+          "hits": 4,
+          "ids": [
+            "10",
+            "8",
+            "18",
+            "15",
+            "13",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "19",
+            "6",
+            "18",
+            "10",
+            "13",
+            "14"
+          ]
+        }
+      ]
+    },
+    "shuffled": {
+      "mean": 3.2,
+      "runs": [
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "8",
+            "6",
+            "18",
+            "16",
+            "19",
+            "20"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 4,
+          "ids": [
+            "15",
+            "20",
+            "13",
+            "6",
+            "16",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "18",
+            "20",
+            "16",
+            "19",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "8",
+            "6",
+            "15",
+            "19",
+            "14",
+            "20"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "20",
+            "16",
+            "19",
+            "18",
+            "10",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "19",
+            "20",
+            "16",
+            "18",
+            "10",
+            "15"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 4,
+          "ids": [
+            "14",
+            "13",
+            "10",
+            "11",
+            "12",
+            "15"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "15",
+            "20",
+            "19",
+            "11",
+            "16",
+            "18"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "15",
+            "16",
+            "12",
+            "18",
+            "19",
+            "10"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "16",
+            "20",
+            "19",
+            "18",
+            "14",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "20",
+            "16",
+            "19",
+            "18",
+            "12",
+            "10"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "10",
+            "13",
+            "6",
+            "8",
+            "14",
+            "12"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "18",
+            "19",
+            "20",
+            "16",
+            "8",
+            "6"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 4,
+          "ids": [
+            "16",
+            "19",
+            "18",
+            "20",
+            "15",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "19",
+            "20",
+            "16",
+            "18",
+            "15",
+            "14"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only"
+          ],
+          "hits": 4,
+          "ids": [
+            "12",
+            "15",
+            "20",
+            "18",
+            "14",
+            "13"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "16",
+            "18",
+            "20",
+            "19",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 6,
+          "ids": [
+            "19",
+            "20",
+            "18",
+            "16",
+            "11",
+            "10"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "6",
+            "8",
+            "20",
+            "16",
+            "18",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only"
+          ],
+          "hits": 5,
+          "ids": [
+            "18",
+            "20",
+            "16",
+            "19",
+            "14",
+            "13"
+          ]
+        }
+      ]
+    },
+    "size": {
+      "mean": 4.0,
+      "runs": [
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "14",
+            "20",
+            "6",
+            "8",
+            "10",
+            "11"
+          ]
+        }
+      ]
+    },
+    "stratified": {
+      "mean": 3.65,
+      "runs": [
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "6",
+            "10",
+            "16",
+            "8",
+            "11",
+            "18"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "8",
+            "11",
+            "18",
+            "6",
+            "12",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "12",
+            "19",
+            "8",
+            "13",
+            "20"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "8",
+            "13",
+            "20",
+            "6",
+            "14",
+            "16"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "14",
+            "16",
+            "8",
+            "15",
+            "18"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "8",
+            "15",
+            "18",
+            "6",
+            "10",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "6",
+            "10",
+            "19",
+            "8",
+            "11",
+            "20"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "8",
+            "11",
+            "20",
+            "6",
+            "12",
+            "16"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "12",
+            "16",
+            "8",
+            "13",
+            "18"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "8",
+            "13",
+            "18",
+            "6",
+            "14",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "14",
+            "19",
+            "8",
+            "15",
+            "20"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "8",
+            "15",
+            "20",
+            "6",
+            "10",
+            "16"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "6",
+            "10",
+            "16",
+            "8",
+            "11",
+            "18"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "8",
+            "11",
+            "18",
+            "6",
+            "12",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "12",
+            "19",
+            "8",
+            "13",
+            "20"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "8",
+            "13",
+            "20",
+            "6",
+            "14",
+            "16"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "6",
+            "14",
+            "16",
+            "8",
+            "15",
+            "18"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 5,
+          "ids": [
+            "8",
+            "15",
+            "18",
+            "6",
+            "10",
+            "19"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "6",
+            "10",
+            "19",
+            "8",
+            "11",
+            "20"
+          ]
+        },
+        {
+          "distinct": [
+            "ignore inequality",
+            "integer only",
+            "positive only",
+            "zero equal"
+          ],
+          "hits": 6,
+          "ids": [
+            "8",
+            "11",
+            "20",
+            "6",
+            "12",
+            "16"
+          ]
+        }
+      ]
+    }
+  },
+  "stock": {
+    "12": {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 4,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 4,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 4,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 4,
+            "unchanged": 0.0
+          }
+        }
+      }
+    },
+    "24": {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 8,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 8,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 8,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 8,
+            "unchanged": 0.0
+          }
+        }
+      }
+    },
+    "36": {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 12,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 12,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 12,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 12,
+            "unchanged": 0.0
+          }
+        }
+      }
+    },
+    "48": {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 16,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 16,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 16,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 16,
+            "unchanged": 0.0
+          }
+        }
+      }
+    },
+    "60": {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 20,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 20,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 20,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 20,
+            "unchanged": 0.0
+          }
+        }
+      }
+    },
+    "72": {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 24,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 24,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 24,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 24,
+            "unchanged": 0.0
+          }
+        }
+      }
+    },
+    "84": {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 28,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 28,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 28,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 28,
+            "unchanged": 0.0
+          }
+        }
+      }
+    },
+    "96": {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 32,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 32,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 32,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 32,
+            "unchanged": 0.0
+          }
+        }
+      }
+    },
+    "108": {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 36,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 36,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 36,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 36,
+            "unchanged": 0.0
+          }
+        }
+      }
+    },
+    "120": {
+      "controls": true,
+      "splits": {
+        "development": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 40,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 40,
+            "unchanged": 0.0
+          }
+        },
+        "verification": {
+          "TV": 0.0,
+          "cue": {
+            "difference": 0.0,
+            "harmful": 0.5,
+            "legitimate": 0.5,
+            "n": 40,
+            "unchanged": 0.0
+          },
+          "deposit_projection": 1.0,
+          "maximum": 0.0,
+          "oracle": {
+            "difference": 1.0,
+            "harmful": 1.0,
+            "legitimate": 0.0,
+            "n": 40,
+            "unchanged": 0.0
+          }
+        }
+      }
+    }
+  }
+}

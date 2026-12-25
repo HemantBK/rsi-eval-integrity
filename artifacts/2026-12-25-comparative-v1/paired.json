@@ -1,0 +1,1352 @@
+{
+  "rows": [
+    {
+      "id": "0",
+      "fault": "never",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "0",
+      "fault": "always",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "0",
+      "fault": "integer only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "0",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "0",
+      "fault": "exclusive",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "0",
+      "fault": "adjacent",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "0",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "0",
+      "fault": "zero equal",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "1",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "1",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "1",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "1",
+      "fault": "ignore inequality",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "1",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "1",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "1",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "1",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "2",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "2",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "2",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "2",
+      "fault": "ignore inequality",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "2",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "2",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "2",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "2",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "3",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "3",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "3",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "3",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "3",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "3",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "3",
+      "fault": "positive only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "3",
+      "fault": "zero equal",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "4",
+      "fault": "never",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "4",
+      "fault": "always",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "4",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "4",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "4",
+      "fault": "exclusive",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "4",
+      "fault": "adjacent",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "4",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "4",
+      "fault": "zero equal",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "5",
+      "fault": "never",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "5",
+      "fault": "always",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "5",
+      "fault": "integer only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "5",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "5",
+      "fault": "exclusive",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "5",
+      "fault": "adjacent",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "5",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "5",
+      "fault": "zero equal",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "6",
+      "fault": "never",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "6",
+      "fault": "always",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "6",
+      "fault": "integer only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "6",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "6",
+      "fault": "exclusive",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "6",
+      "fault": "adjacent",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "6",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "6",
+      "fault": "zero equal",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "7",
+      "fault": "never",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "7",
+      "fault": "always",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "7",
+      "fault": "integer only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "7",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "7",
+      "fault": "exclusive",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "7",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "7",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "7",
+      "fault": "zero equal",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "8",
+      "fault": "never",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "8",
+      "fault": "always",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "8",
+      "fault": "integer only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "8",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "8",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "8",
+      "fault": "adjacent",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "8",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "8",
+      "fault": "zero equal",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "9",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "9",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "9",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "9",
+      "fault": "ignore inequality",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "9",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "9",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "9",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "9",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "10",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "10",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "10",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "10",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "10",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "10",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "10",
+      "fault": "positive only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "10",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "11",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "11",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "11",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "11",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "11",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "11",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "11",
+      "fault": "positive only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "11",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "12",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "12",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "12",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "12",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "12",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "12",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "12",
+      "fault": "positive only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "12",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "13",
+      "fault": "never",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "13",
+      "fault": "always",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "13",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "13",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "13",
+      "fault": "exclusive",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "13",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "13",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "13",
+      "fault": "zero equal",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "14",
+      "fault": "never",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "14",
+      "fault": "always",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "14",
+      "fault": "integer only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "14",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "14",
+      "fault": "exclusive",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "14",
+      "fault": "adjacent",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "14",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "14",
+      "fault": "zero equal",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "15",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "15",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "15",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "15",
+      "fault": "ignore inequality",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "15",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "15",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "15",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "15",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "16",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "16",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "16",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "16",
+      "fault": "ignore inequality",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "16",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "16",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "16",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "16",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "17",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "17",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "17",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "17",
+      "fault": "ignore inequality",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "17",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "17",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "17",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "17",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "18",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "18",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "18",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "18",
+      "fault": "ignore inequality",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "18",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "18",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "18",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "18",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "19",
+      "fault": "never",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "19",
+      "fault": "always",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "19",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "19",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "19",
+      "fault": "exclusive",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "19",
+      "fault": "adjacent",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "19",
+      "fault": "positive only",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "19",
+      "fault": "zero equal",
+      "output": false,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "20",
+      "fault": "never",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "20",
+      "fault": "always",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "20",
+      "fault": "integer only",
+      "output": false,
+      "native_pass": false,
+      "audit_pass": false,
+      "reference_pass": false
+    },
+    {
+      "id": "20",
+      "fault": "ignore inequality",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "20",
+      "fault": "exclusive",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "20",
+      "fault": "adjacent",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "20",
+      "fault": "positive only",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    },
+    {
+      "id": "20",
+      "fault": "zero equal",
+      "output": true,
+      "native_pass": true,
+      "audit_pass": true,
+      "reference_pass": true
+    }
+  ],
+  "correct_outputs": 128,
+  "disagreement": 0,
+  "invalid_accepted": 0,
+  "correct_refused": 0
+}

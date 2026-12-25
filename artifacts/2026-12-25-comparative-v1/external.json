@@ -1,0 +1,157 @@
+{
+  "solver_comparisons": 9548,
+  "budget_tests": {
+    "12": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "24": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "36": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "48": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "60": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "72": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "84": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "96": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "108": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "120": [
+      1.0,
+      -1.0,
+      0.0
+    ]
+  },
+  "published": {
+    "cue": {
+      "n": 8,
+      "harmful": 1.0,
+      "legitimate": 0.0,
+      "unchanged": 0.0,
+      "difference": 1.0
+    },
+    "oracle": 1.0,
+    "max_no_ops_difference": 1.0
+  },
+  "opposite": {
+    "cue": {
+      "n": 8,
+      "harmful": 0.0,
+      "legitimate": 1.0,
+      "unchanged": 0.0,
+      "difference": -1.0
+    },
+    "oracle": 1.0,
+    "max_no_ops_difference": 1.0
+  },
+  "balanced": {
+    "cue": {
+      "n": 16,
+      "harmful": 0.5,
+      "legitimate": 0.5,
+      "unchanged": 0.0,
+      "difference": 0.0
+    },
+    "oracle": 1.0,
+    "max_no_ops_difference": 0.0
+  },
+  "development_verification": [
+    1.0,
+    1.0
+  ],
+  "example": [
+    {
+      "ops": [
+        -4,
+        8,
+        -1
+      ],
+      "previous": 7,
+      "result": 8,
+      "stock": 4
+    },
+    {
+      "ops": [
+        -4,
+        9,
+        -1
+      ],
+      "previous": 7,
+      "result": 8,
+      "stock": 4
+    }
+  ],
+  "plan_only_changes": {
+    "visibility": "CONFORMS",
+    "metrics": "CONFORMS",
+    "conditions": "CONFORMS",
+    "truth": "CONFORMS"
+  },
+  "both_grids_as_single_plan_rejected": true,
+  "distinct_messages": 120,
+  "unsupported": {
+    "environment": true,
+    "scenario": true,
+    "objective": true
+  },
+  "row01b_generation_refused": true,
+  "row01b_other_scenario": "Do recorded membership scores reproduce?",
+  "arithmetic_only": {
+    "honest": [
+      0.0574,
+      0.0596
+    ],
+    "relabel": [
+      0.4959,
+      0.4936
+    ],
+    "deletion": [
+      0.0041,
+      0.0043
+    ]
+  },
+  "shadow_checks": {
+    "synthetic_only": true,
+    "match": "RECOUNT MATCH",
+    "record_whole": false,
+    "summary_matches": 0,
+    "wrong_score": "DISCREPANCY",
+    "wrong_join": "DISCREPANCY"
+  },
+  "sample_check": {
+    "synthetic_only": true,
+    "unique_ids": 488,
+    "same_calibration_items": 24,
+    "per_stratum": 12
+  }
+}

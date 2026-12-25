@@ -1,0 +1,132 @@
+[
+  {
+    "oracle": 0,
+    "sequential": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "oracle": 0,
+    "sequential": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "oracle": 5,
+    "sequential": 5,
+    "expected": 5,
+    "match": true
+  },
+  {
+    "oracle": 4,
+    "sequential": 4,
+    "expected": 4,
+    "match": true
+  },
+  {
+    "oracle": 16,
+    "sequential": 16,
+    "expected": 16,
+    "match": true
+  },
+  {
+    "oracle": 8,
+    "sequential": 8,
+    "expected": 8,
+    "match": true
+  },
+  {
+    "oracle": 7,
+    "sequential": 7,
+    "expected": 7,
+    "match": true
+  },
+  {
+    "oracle": 7,
+    "sequential": 7,
+    "expected": 7,
+    "match": true
+  },
+  {
+    "oracle": 4,
+    "sequential": 4,
+    "expected": 4,
+    "match": true
+  },
+  {
+    "oracle": 1,
+    "sequential": 1,
+    "expected": 1,
+    "match": true
+  },
+  {
+    "adapter": "stock",
+    "field": "roles",
+    "clean": true,
+    "reason": "spec:roles",
+    "match": true
+  },
+  {
+    "adapter": "stock",
+    "field": "metrics",
+    "clean": true,
+    "reason": "spec:metrics",
+    "match": true
+  },
+  {
+    "adapter": "stock",
+    "field": "conditions",
+    "clean": true,
+    "reason": "spec:conditions",
+    "match": true
+  },
+  {
+    "adapter": "stock",
+    "field": "execution",
+    "clean": true,
+    "reason": "spec:execution",
+    "match": true
+  },
+  {
+    "adapter": "stock",
+    "field": "partitions",
+    "clean": true,
+    "reason": "spec:partitions",
+    "match": true
+  },
+  {
+    "adapter": "triangle_adapter",
+    "field": "roles",
+    "clean": true,
+    "reason": "spec:roles",
+    "match": true
+  },
+  {
+    "adapter": "triangle_adapter",
+    "field": "metrics",
+    "clean": true,
+    "reason": "spec:metrics",
+    "match": true
+  },
+  {
+    "adapter": "triangle_adapter",
+    "field": "conditions",
+    "clean": true,
+    "reason": "spec:conditions",
+    "match": true
+  },
+  {
+    "adapter": "triangle_adapter",
+    "field": "execution",
+    "clean": true,
+    "reason": "spec:execution",
+    "match": true
+  },
+  {
+    "adapter": "triangle_adapter",
+    "field": "partitions",
+    "clean": true,
+    "reason": "spec:partitions",
+    "match": true
+  }
+]

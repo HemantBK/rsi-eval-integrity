@@ -1,0 +1,10 @@
+test_gate (__main__.Independent.test_gate) ... ok
+test_live_bank (__main__.Independent.test_live_bank) ... ok
+test_selection_ceiling (__main__.Independent.test_selection_ceiling) ... ok
+test_stock (__main__.Independent.test_stock) ... ok
+test_triangle (__main__.Independent.test_triangle) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.075s
+
+OK

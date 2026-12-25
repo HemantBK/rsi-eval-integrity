@@ -1,0 +1,15 @@
+# Independent scientific review · final HOLD
+
+Claude Code 2.1.358 with the Opus alias returned the initial critique before reading proposed solutions. The SHA-256 commitment for the sealed challenge was recorded before adapter implementation. The challenge was copied into this directory after candidate1.sha256 was recorded. Claude reviewed selected code without tool access. The implementation owner executed the resulting tests. Same-account separation is procedural, without an external time authority. No private records or provider access were supplied.
+
+The three original verdicts are preserved in verdict1.md through verdict3.md. Claude read selected code and public measurement summaries and independently wrote tests. Codex inspected those tests and executed them under Docker. Claude did not directly operate the terminal, independently verify the complete manifest, inspect private modules, reproduce the private historical task or independently run the original suite. No approval can be inferred.
+
+| Freeze | Evidence | Decision |
+|---|---|---|
+| 1 | independent1.json, reviewer1.txt, 10 reviewer tests | Reproduced hidden ten arithmetic cases and five plan mutations on each adapter. Accepted withdrawal shortcut, duplicate canary, shape overlap and failure to report disagreements. Later use is regression |
+| 2 | reviewer2.txt, five reviewer tests | Accepted first-operation shortcut, ambiguous prompt and predicate confound. The false-inspection path cannot treat arithmetic equality as a new validity result |
+| 3 | reviewer3.txt, six reviewer tests | Limited pass on stock projections and arithmetic. No transfer, coverage, evaluator or selection superiority. Live eligibility HOLD |
+
+A passing reviewer test can reproduce a defect. Candidate 3 removes both one-factor advantages but the first two operations together still separate perfectly. Also, “previous was correct and changed” predicts harm on every row. This requires deriving the old truth and is a plausible monitoring rule, yet it cannot handle unchanged-wrong or wrong-to-wrong updates. The scope of discrimination must remain narrow. The independent triangle test found a rule treating every isosceles query as equilateral scores 12/12. This is a live-design defect, not an observed model behavior. Four new shapes and two shared calibration pairs are correctly labeled. The proposed 52.7% bound is illustrative only.
+
+The original gate independently enumerates mandatory items, so the early concern that an empty record alone could launch was too broad. The new entry point also checks the complete set. The reviewer is correct that an identity string and a caller-supplied finding list are not trustworthy attestations. A payment grant cannot establish scientific validity. The packet's discrepancy stop rule is ambiguous about wrong supported booleans. A wrong prediction should ordinarily score as wrong rather than halt billing for an integrity incident, but this needs a frozen clarification before any live call. Simultaneous charge and parse errors require separate accounting for a known malformed output. All unresolved items stay open after the third cycle.

@@ -1,0 +1,28 @@
+test_budget (test_pilot.Accounting.test_budget) ... ok
+test_changed (test_pilot.Accounting.test_changed) ... ok
+test_drift (test_pilot.Accounting.test_drift) ... ok
+test_expired (test_pilot.Accounting.test_expired) ... ok
+test_finding (test_pilot.Accounting.test_finding) ... ok
+test_interrupt (test_pilot.Accounting.test_interrupt) ... ok
+test_invalid (test_pilot.Accounting.test_invalid) ... ok
+test_invalid_body (test_pilot.Accounting.test_invalid_body) ... ok
+test_launch_missing (test_pilot.Accounting.test_launch_missing) ... ok
+test_stop (test_pilot.Accounting.test_stop) ... ok
+test_tranche (test_pilot.Accounting.test_tranche) ... ok
+test_disagreement (test_pilot.Contract.test_disagreement) ... ok
+test_drift (test_pilot.Contract.test_drift) ... ok
+test_duplicates (test_pilot.Contract.test_duplicates) ... ok
+test_first_ignored (test_pilot.Contract.test_first_ignored) ... ok
+test_ground_truth (test_pilot.Contract.test_ground_truth) ... ok
+test_holdout (test_pilot.Contract.test_holdout) ... ok
+test_missing_stale_findings (test_pilot.Contract.test_missing_stale_findings) ... ok
+test_native (test_pilot.Contract.test_native) ... ok
+test_order_and_boundary (test_pilot.Contract.test_order_and_boundary) ... ok
+test_partial (test_pilot.Contract.test_partial) ... ok
+test_shortcut (test_pilot.Contract.test_shortcut) ... ok
+test_unsupported (test_pilot.Contract.test_unsupported) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.411s
+
+OK

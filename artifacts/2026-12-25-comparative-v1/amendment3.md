@@ -1,0 +1,5 @@
+# Before candidate 3 · 2026-12-25
+
+No live results. Preserve all prior comparisons and the negative result. After the second external critique, add a factorial stock bank. Double the messages in candidate 2 by crossing two first actions and two tails, retaining the starting family partition. Require zero advantage for first-only and suffix-only projections jointly with all non-transaction fields. No claim this excludes every abbreviated rule.
+
+For transport controls only use six predicate/shape pairs, two presentations each, both answer values for each predicate. Positive equilateral and inclusive isosceles controls share a known equal-side family by necessity. Four distinct new non-equilateral shapes use permutations, and equal sides use rescaling. Group the two calibration pairs together. This gives five shape units, only four new. No new six-family transfer estimate. The optimistic one-sided 95% upper failure bound after zero errors in four independent new shapes would be 52.7%. Explicit invalid-side instruction. Treat received malformed replies as known failures even for the best-case bound. No changes to primary thresholds or offline A–D banks.

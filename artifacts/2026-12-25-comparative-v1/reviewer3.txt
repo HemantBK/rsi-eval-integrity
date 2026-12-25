@@ -1,0 +1,11 @@
+test_bound (__main__.Independent.test_bound) ... ok
+test_gate (__main__.Independent.test_gate) ... ok
+test_schedule (__main__.Independent.test_schedule) ... ok
+test_schedule_shortcut (__main__.Independent.test_schedule_shortcut) ... ok
+test_stock (__main__.Independent.test_stock) ... ok
+test_triangle_counts (__main__.Independent.test_triangle_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.044s
+
+OK

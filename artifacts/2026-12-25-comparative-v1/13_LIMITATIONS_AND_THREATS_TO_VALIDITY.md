@@ -1,0 +1,7 @@
+# Competing explanations
+
+The public exercise is small and may be memorized. Different implementations of the same rule are not independent semantic adjudication. C starts from human-selected templates. The eight mutants are convenience probes, selected after inspecting the native tests, leaving no headroom for additional detections. More distinct ratio families can coexist with worse fault coverage. Repeated permutations and starting stocks are dependent. Development selectors optimize a proxy, and cheap size reveals decimals.
+
+Claude's first two counterexamples were discovered after seeing outputs. Their corrections are regressions. The factorial stock design still permits bespoke short rules. Test abbreviated strategies and independent operations on an untouched task before any broad claim. The original triangle arm contains a shared equal-side family. This condition cannot be an independent test of unseen mathematics. A constrained response interface also changes the benchmark from program synthesis.
+
+Prior findings remain open. V6/V6.1 assignment disclosure, canonical legacy replay, missing original participant views, membership versus meaning, incomplete historical coverage, label overlap and unmatched legitimate edits block generalization. The new path does not secure original launchers. Local hashes, a tool-free CLI verdict and a programmatically generated registration cannot establish independent custody. No original approval is transferable. No grant, live tracing, provider acceptance or independent human judgment has been demonstrated.

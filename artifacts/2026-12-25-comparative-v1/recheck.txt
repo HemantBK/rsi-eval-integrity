@@ -1,0 +1,4 @@
+1 {'A': 8, 'B': 8, 'C': 7} 11
+2 {'A': 8, 'B': 8, 'C': 7} 12
+3 {'A': 8, 'B': 8, 'C': 7} 12
+Aggregate consistency checks passed
