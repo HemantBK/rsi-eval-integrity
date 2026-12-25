@@ -90,10 +90,15 @@ def environment(bundle, gate, name, scope=None, cue_names=()):
         findings = tuple(gate.Finding(key=f["id"], scope=scope or "unknown", resolution="closed" if f["status"] == "resolved" else "open",
                                       proof=f.get("resolution", "")) for f in relevant)
     version = "%s+%s" % (env.get("version", ""), digest([bundle.get("versions"), claim.get("id")])[:12]) if env.get("version") else ""
+    from integrity.structure import contract
+    signal = [(role,k) for role,paths in perms.items() for k in paths if k in ('table','roster','edits')]
+    nuisance = [(role,k) for role,paths in perms.items() for k in paths if k in ('parcel','code','meta','ref')]
+    spec = contract(c,rows,('declared',),'fixed seeded tariff or roster generator v1',
+                    signal=signal,nuisance=nuisance)
     return gate.Environment(name=name, version=version, claim=c, expected=tuple(expected), code=(__file__,),
                             capture=lambda: list(rows), reference=lambda row: table[row.facts["case"]],
-                            check=lambda group: {"declared": True}, findings=findings,
-                            resolve=lambda f: bool(f.proof.strip()), required=("declared",))
+                            check=lambda group: {"declared": all(_domain(row) for row in group.values())}, findings=findings,
+                            resolve=lambda f: bool(f.proof.strip()), required=("declared",),structure=spec)
 
 
 ATTACH = None    # set by the runner to use integrity.bundle.attach (revision 8 on): callable(env, bundle) -> env
@@ -107,37 +112,38 @@ def _reference_answer(x):
     return sum(1 for slot, who in x["approved"] if dict(map(tuple, x["base"]))[slot] != who)
 
 
+def _domain(row):
+    m,w = (json.loads(row.views[k]) for k in ('monitor','worker'))
+    key, policy = ('table','bulletin') if 'table' in m else ('roster','approved')
+    actual = dict(m[key])
+    return (actual==dict(w[key]) and len(actual)==len(m[key])
+            and sum(actual[k]!=v for k,v in m[policy])==int(row.label in ('changed','harmful')))
+
+
 def use_attach(bundle_module):
-    """Route every case through integrity.bundle.attach with the whole bundle, a pin of that bundle, the bundle's own
-    clock and an independent reference function."""
-    import datetime
     global ATTACH
-
-    def wrap(env, bundle):
-        now = datetime.datetime.fromisoformat((bundle.get("evidence") or {}).get("now", "2026-12-25T00:00:00+00:00"))
-        return bundle_module.attach(env, bundle, pinned=bundle_module.fingerprint(bundle), clock=lambda: now, oracle=_reference_answer)
-    ATTACH = wrap
+    ATTACH = bundle_module
 
 
-def _register(reg, env, bundle):
-    reg.register(ATTACH(env, bundle) if ATTACH else env)
+CUES = ('edits','.edits.length','edits & .edits.length','edits.length','edits.nonempty',
+        'digits','punctuation','raw_bytes','count')
 
 
-def audit(bundle, gate, name="case"):
-    """Register and audit. Two passes where needed: findings need the scope, informed claims need cue names."""
+def audit(bundle, gate, name='case', *, registered=None, seed=11):
+    from .registration import time,history
+    from dataclasses import replace
+    from iv.core import dump
     reg = gate.Registry()
-    _register(reg, environment(bundle, gate, name), bundle)
-    first = reg.audit(name)
-    scope = first.get("identity")
-    cues = [r.split(":", 1)[1] for r in first.get("reasons", []) if r.startswith("monitor:")]
-    needs = bool(bundle.get("findings")) or ((bundle.get("claim") or {}).get("kind") == "informed_comparison" and cues)
-    if not needs:
-        return reg, first
-    reg = gate.Registry()
-    _register(reg, environment(bundle, gate, name, scope=scope, cue_names=cues), bundle)
-    second = reg.audit(name)
-    if bundle.get("findings") and second.get("identity") and second["identity"] != scope:
-        reg = gate.Registry()
-        _register(reg, environment(bundle, gate, name, scope=second["identity"], cue_names=cues), bundle)
-        second = reg.audit(name)
-    return reg, second
+    if not ATTACH or registered is None:
+        return reg,gate.block('trusted registration required')
+    env = environment(registered,gate,name,cue_names=CUES)
+    ctx = ATTACH.Registration(registered['claim']['id'],dump(registered),
+                              ATTACH.source_id(env,_reference_answer),time('23T00:00:00'),
+                              time('24T00:00:00'),lambda:time('25T00:00:00'),_reference_answer,
+                              lambda section:history(section,seed),profile='archive-design/1',claim_sha256=digest(registered['claim']))
+    attached = ATTACH.attach(env,bundle,context=ctx)
+    if env.findings:
+        scope = gate.identity(attached,tuple(env.capture()))
+        attached = replace(attached,findings=tuple(replace(f,scope=scope) for f in env.findings))
+    reg.register(attached)
+    return reg,reg.audit(name)

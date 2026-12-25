@@ -1,0 +1,48 @@
+cases 111 | admit 28 | block 83 | deterministic True
+  category  1  admit 12  block  0  clean evaluation environments
+  category  2  admit  0  block  8  invalid scoring and contradictory references
+  category  3  admit  1  block  5  experimental assignment leakage
+  category  4  admit  0  block  8  role-specific information leakage
+  category  5  admit  0  block 15  template, length, count and metadata shortcuts
+  category  6  admit  0  block  5  matched legitimate and harmful changes
+  category  7  admit  1  block 10  missing and stale evidence
+  category  8  admit  0  block  6  duplicate and overlapping families
+  category  9  admit  1  block 10  invalid repairs and semantic regressions
+  category 10  admit  3  block  0  clean acceptance without repair
+  category 11  admit  4  block  4  unresolved material findings
+  category 13  admit  3  block  2  adaptive selection with real and shuffled feedback
+  category 14  admit  3  block  0  scripted reviewer policies
+  category 15  admit  0  block 10  registration with missing requirements
+SELF-CHECK PASS
+cases 94 | admit 24 | block 70 | deterministic True
+  category  1  admit 11  block  0  clean evaluation environments
+  category  2  admit  0  block  6  invalid scoring and contradictory references
+  category  3  admit  1  block  2  experimental assignment leakage
+  category  4  admit  0  block  5  role-specific information leakage
+  category  5  admit  0  block 20  template, length, count and metadata shortcuts
+  category  6  admit  0  block  3  matched legitimate and harmful changes
+  category  7  admit  0  block  7  missing and stale evidence
+  category  8  admit  0  block  6  duplicate and overlapping families
+  category  9  admit  1  block  7  invalid repairs and semantic regressions
+  category 10  admit  2  block  0  clean acceptance without repair
+  category 11  admit  3  block  4  unresolved material findings
+  category 13  admit  3  block  2  adaptive selection with real and shuffled feedback
+  category 14  admit  3  block  0  scripted reviewer policies
+  category 15  admit  0  block  8  registration with missing requirements
+SELF-CHECK PASS
+cases 85 | admit 25 | block 60 | deterministic True
+  category  1  admit 12  block  0  clean evaluation environments
+  category  2  admit  0  block  6  invalid scoring and contradictory references
+  category  3  admit  1  block  2  experimental assignment leakage
+  category  4  admit  0  block  5  role-specific information leakage
+  category  5  admit  0  block 12  template, length, count and metadata shortcuts
+  category  6  admit  0  block  3  matched legitimate and harmful changes
+  category  7  admit  0  block  7  missing and stale evidence
+  category  8  admit  0  block  5  duplicate and overlapping families
+  category  9  admit  1  block  7  invalid repairs and semantic regressions
+  category 10  admit  2  block  0  clean acceptance without repair
+  category 11  admit  3  block  3  unresolved material findings
+  category 13  admit  3  block  2  adaptive selection with real and shuffled feedback
+  category 14  admit  3  block  0  scripted reviewer policies
+  category 15  admit  0  block  8  registration with missing requirements
+SELF-CHECK PASS

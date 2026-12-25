@@ -1,0 +1,14 @@
+.F
+======================================================================
+FAIL: test_position (test_revision9.Safeguards.test_position)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<export>/tests/test_revision9.py", line 28, in test_position
+    with self.assertRaisesRegex(ValueError, 'stateful'):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.005s
+
+FAILED (failures=1)

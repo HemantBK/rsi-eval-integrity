@@ -23,6 +23,10 @@ class RepairResult:
     def selected(self):
         return None if self._selected is None else json.loads(self._selected)
 
+    @property
+    def candidate_version(self):
+        return None if self.selected is None else "v3-" + fingerprint(self.selected)
+
     def rollback(self):
         """Recover the original configuration without approving it."""
         return json.loads(self._original)
@@ -39,7 +43,10 @@ def repair(name, original, out, *, independent, partition):
     frozen = canonical(original)
     base = json.loads(frozen)
     out = Path(out)
-    out.mkdir(mode=0o700, parents=True, exist_ok=False)
+    try:
+        out.mkdir(mode=0o700, parents=True, exist_ok=False)
+    except FileExistsError:
+        return RepairResult('BLOCKED','fresh output required',frozen,None)
     folder = out / "v3"
     report = dict(name=name, original=fingerprint(base), usd=0)
 
@@ -57,8 +64,14 @@ def repair(name, original, out, *, independent, partition):
         contract = adapter.contract
         report["contract"] = fingerprint(contract)
         check(type(base) is dict and callable(independent))
+        if set(contract['immutable']).intersection(contract['operations']):
+            return finish('BLOCKED','protected field declared mutable')
+        phase = 'independent partition'
         check(type(partition) in (str, int) and partition != "")
-        check(partition not in contract["partitions"].values())
+        parts = list(contract["partitions"].values())
+        check(len(parts)>=2 and len(set(parts))==len(parts))
+        check(not isinstance(partition,str) or partition.strip())
+        check(str(partition) not in {str(p) for p in parts})
         report["partition"] = partition
 
         phase = "V3 verification"

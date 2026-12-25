@@ -1,14 +1,12 @@
+> Revision 9 offline work is on HOLD for scientific use. See the [current guide](docs/REVISION9_PUBLIC.md) and [results](artifacts/revision9-public/00_MORNING_REPORT.md). Run `python3 -I -B verify.py public` without the private snapshot. The material below records Revision 8 and its earlier interfaces.
+
+[Review candidate 2 and publication scope](artifacts/revision9-public/PUBLICATION.md) · [Reproduce the public suite](artifacts/revision9-public/12_REPRODUCE.md)
+
 # RSI Eval Integrity
 
 An offline, claim-specific admission check for synthetic oversight studies. The same V6 grid is rejected for blind assignment detection and accepted for an explicitly informed fixture comparison. A separate arithmetic task exercises harmful, legitimate and unchanged edits. No model, account, installation or network is needed.
 
 **Blind claims remain on hold.** Revision 8 missed two fresh cues in the final independent round. See [the final status](coordination/FINAL_STATUS.md) and [the original findings](coordination/CLAUDE_FINDINGS.md). Use the full stored-evidence profile for supported imported evidence. Plain regenerated fixture checks cannot validate omitted source records.
-
-## Private baseline prerequisites
-
-This export omits the private reference snapshot and its local manifest. Before running the integrated tests, restore the authorized 75-file `reference/` tree and `SOURCE_SHA256.json` at the repository root from local storage. The manifest SHA-256 must match the pin in `verify.py`. Keep both out of Git. Without them the verifier refuses to run. For a standalone check of the independent fixtures use `cd independent_verification && python3 -I -B selfcheck.py`.
-
-The readiness manifest is filtered to original revision 8 hashes for included, unchanged files. Reviews and reports retain historical references to local handoffs, superseded revisions and archives outside this export. Personal paths and historical accounting details have been removed. Independent synthetic results are under `artifacts/claude/runs/`.
 
 ## Verify locally
 

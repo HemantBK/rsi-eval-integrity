@@ -1,0 +1,7 @@
+# Repair and rollback
+
+Reused the pinned V3 checked, status, allowed, deadline and trace routines. Production repair.py checks a separate partition, exact independent check keys, boolean results and sealed artifacts on both sides of verification. It now rejects protected operation conflicts and ambiguous partition identifiers, requires a fresh output location and exposes a content version for a successful candidate. A returned configuration never grants dispatch. The caller must register and audit the version afresh. Rollback returns a separate copy of the original, with no approval.
+
+Claude's repair_test.py ran under the integrated sandbox. C1 matched 29/30. C1 reproduce-repair.txt independently reproduces FileExistsError. C2 matches 30/30 in repair.ndjson, including three non-refusal rows. test_existing_output_preserved checks the old directory contents. Protected operations now have a specific reason. The original 14 tests include exhaustion, independent failure, tampering and induced regression. See c2/integrated.txt and c2/repair.ndjson. Archive record validation separately rejects unknown repair fields, contradictory counts and missing stages (rp-*).
+
+Synthetic partition names cannot establish disjoint real source families. The independent script reuses public fixture scaffolding. Its fresh assessment exercises the repair interface again. It does not test a live promotion or rollback and gives no independent signoff on c2.

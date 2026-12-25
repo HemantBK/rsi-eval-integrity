@@ -44,10 +44,13 @@ def main(argv):
         spec.loader.exec_module(mod)
         cases = cases + mod.build()
     ids = [c["id"] for c in cases]
-    assert len(ids) == len(set(ids)), "duplicate case ids"
+    if not ids or len(ids) != len(set(ids)):
+        raise ValueError("duplicate or empty case ids")
     bad, per = check(cases)
     again = catalog.build()
-    stable = [c["truth"] for c in again] == [c["truth"] for c in cases[:len(again)]] and \
+    if "--heldout" in argv:
+        again += mod.build()
+    stable = len(again)==len(cases) and [c["truth"] for c in again] == [c["truth"] for c in cases[:len(again)]] and \
         [oracle._digest(c["bundle"]) for c in again] == [oracle._digest(c["bundle"]) for c in cases[:len(again)]]
     print("cases", len(cases), "| admit", sum(c["truth"]["admit"] for c in cases), "| block", sum(not c["truth"]["admit"] for c in cases), "| deterministic", stable)
     for cat in sorted({k[0] for k in per}):

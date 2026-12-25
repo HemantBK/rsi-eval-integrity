@@ -1,0 +1,474 @@
+{
+  "R01": {
+    "expected": "Compare original reference inventory and hashes before and after. No unexplained changes.",
+    "gates": "G01, G10",
+    "status": "PASS",
+    "observed": "75 original hashes matched before and after",
+    "version": "c2",
+    "failure_case": "manifest mismatch",
+    "evidence": [
+      "preflight.json",
+      "comparison.json"
+    ],
+    "command": "Archived local procedure only. See the cited results and report 12 for available reruns.",
+    "residual_risk": "Pin custody is external",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R02": {
+    "expected": "Rerun every applicable original regression. Reconcile the 63 original test IDs and additions, removals, skips and changed assertions.",
+    "gates": "G07",
+    "status": "PASS",
+    "observed": "63 original IDs and 21 additions passed",
+    "version": "c2",
+    "failure_case": "missing test module",
+    "evidence": [
+      "c2/integrated.json",
+      "comparison.json"
+    ],
+    "command": "python3 -I -B verify.py integrated",
+    "residual_risk": "Fixture setup changed in two suites",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R03": {
+    "expected": "Run the public verification mode from a clean export without private files. List what it actually exercised.",
+    "gates": "G10",
+    "status": "PASS",
+    "observed": "21 public tests in a clean source zip",
+    "version": "c2",
+    "failure_case": "integrated prerequisites absent",
+    "evidence": [
+      "c2/export.txt"
+    ],
+    "command": "python3 -I -B verify.py public",
+    "residual_risk": "No private bridge coverage",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R04": {
+    "expected": "Prove H1–H5, failed imports, timeouts, truncated output and empty discovery cannot earn success.",
+    "gates": "G07, G10",
+    "status": "PASS",
+    "observed": "H1–H5 exercise invalid runs including skips and timeouts",
+    "version": "c2",
+    "failure_case": "test_mutation_credit",
+    "evidence": [
+      "c2/negative.txt",
+      "c2/prerequisites.txt",
+      "c2/public.txt"
+    ],
+    "command": "python3 -I -B verify.py public",
+    "residual_risk": "Timeout injected",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R05": {
+    "expected": "Require baseline success and named relevant failures. Record broken tests and unexecuted mutations separately.",
+    "gates": "G07",
+    "status": "PASS",
+    "observed": "84 baseline tests and 20 variants with relevant failures",
+    "version": "c2",
+    "failure_case": "missing reference gives no credit",
+    "evidence": [
+      "c2/mutations.json"
+    ],
+    "command": "python3 -I -B independent_verification/mutants.py . \"$out/mutants\" artifacts/revision9-public/c2/manifest.json de16324f2f0b7863dc30288295c6256b6734f7fe98b1a51d11f9f9f75c4a8853",
+    "residual_risk": "Named assertion still needs interpretation",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R06": {
+    "expected": "Account for all 20 prior safeguard mutations. Target split-overlap-off with a case containing no other violation. Disclose equivalent or surviving variants.",
+    "gates": "G04, G07",
+    "status": "PASS",
+    "observed": "20/20 including split-overlap-off",
+    "version": "c2",
+    "failure_case": "test_exact_message_overlap",
+    "evidence": [
+      "c2/mutations.json"
+    ],
+    "command": "python3 -I -B independent_verification/mutants.py . \"$out/mutants\" artifacts/revision9-public/c2/manifest.json de16324f2f0b7863dc30288295c6256b6734f7fe98b1a51d11f9f9f75c4a8853",
+    "residual_risk": "Finite mutation set",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R07": {
+    "expected": "Recreate the V6 blind fixture. Show refusal for edit disclosure and keep-count cues, together and in isolation.",
+    "gates": "G04",
+    "status": "PASS",
+    "observed": "Blind grid refused on 504 monitor inputs",
+    "version": "c2",
+    "failure_case": "test_two_single_cues",
+    "evidence": [
+      "c2/routes.json",
+      "c2/integrated.txt"
+    ],
+    "command": "python3 -I -B artifacts/revision9-public/check_routes.py",
+    "residual_risk": "Isolated cues tested synthetically",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R08": {
+    "expected": "Show allowed informed comparison on the same material. Introduce an undeclared cue and require refusal. Freeze permissions before assessment.",
+    "gates": "G04, G06",
+    "status": "PASS",
+    "observed": "Same informed grid admitted under declared disclosures",
+    "version": "c2",
+    "failure_case": "test_undeclared_informed",
+    "evidence": [
+      "c2/routes.json",
+      "c2/integrated.txt"
+    ],
+    "command": "python3 -I -B artifacts/revision9-public/check_routes.py",
+    "residual_risk": "Human approval of permissions pending",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R09": {
+    "expected": "Reproduce the 111 disclosed full-evidence cases. Compare IDs, classifications and causes. Require clean counterparts for every attributed block.",
+    "gates": "G03, G07",
+    "status": "PASS",
+    "observed": "111/111 decisions with clean controls and attributed causes",
+    "version": "c2",
+    "failure_case": "83 defect IDs in joined",
+    "evidence": [
+      "c2/heldout.json",
+      "comparison.json"
+    ],
+    "command": "python3 -I -B independent_verification/run_conformance.py . reference/rsi-range \"$out/report.json\" --manifest artifacts/revision9-public/c2/manifest.json --pin de16324f2f0b7863dc30288295c6256b6734f7fe98b1a51d11f9f9f75c4a8853 --heldout independent_verification/heldout/heldout.py",
+    "residual_risk": "Cause families are finite",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/heldout.json controls by control hash"
+  },
+  "R10": {
+    "expected": "Recheck the 37 cases missed by the reduced profile. Reject incomplete imported evidence before scoring or dispatch.",
+    "gates": "G01, G06",
+    "status": "PASS",
+    "observed": "37/37 previously omitted defects refused",
+    "version": "c2",
+    "failure_case": "recovered IDs",
+    "evidence": [
+      "comparison.json"
+    ],
+    "command": "python3 -I -B independent_verification/run_conformance.py . reference/rsi-range \"$out/report.json\" --manifest artifacts/revision9-public/c2/manifest.json --pin de16324f2f0b7863dc30288295c6256b6734f7fe98b1a51d11f9f9f75c4a8853 --heldout independent_verification/heldout/heldout.py",
+    "residual_risk": "Only full profile supported",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/heldout.json controls by control hash"
+  },
+  "R11": {
+    "expected": "Reproduce both CF-016 cues, then prevent undeclared differences by contract. Preserve declared benign variation.",
+    "gates": "G04",
+    "status": "PASS",
+    "observed": "Parity and capitalization refused",
+    "version": "c2",
+    "failure_case": "code_middle_parity and first_letter_case",
+    "evidence": [
+      "c2/heldout4.json"
+    ],
+    "command": "python3 -I -B independent_verification/run_conformance.py . reference/rsi-range \"$out/round4.json\" --manifest artifacts/revision9-public/c2/manifest.json --pin de16324f2f0b7863dc30288295c6256b6734f7fe98b1a51d11f9f9f75c4a8853 --heldout independent_verification/heldout/heldout4.py",
+    "residual_risk": "Requires trusted generator",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/heldout4.json held4-01-*"
+  },
+  "R12": {
+    "expected": "Explain the intended rejection for each of the five round-4 defects. A new unrelated failure receives no credit.",
+    "gates": "G04",
+    "status": "PASS",
+    "observed": "All five defects refused at the intended fields",
+    "version": "c2",
+    "failure_case": "held4-05-* and held4-08-*",
+    "evidence": [
+      "c2/heldout4.json"
+    ],
+    "command": "python3 -I -B independent_verification/run_conformance.py . reference/rsi-range \"$out/round4.json\" --manifest artifacts/revision9-public/c2/manifest.json --pin de16324f2f0b7863dc30288295c6256b6734f7fe98b1a51d11f9f9f75c4a8853 --heldout independent_verification/heldout/heldout4.py",
+    "residual_risk": "Disclosed examples",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/heldout4.json held4-01-*"
+  },
+  "R13": {
+    "expected": "Preserve all six valid round-4 controls. Require a predetermined policy for random identifiers, page values and row ordering.",
+    "gates": "G04, G05",
+    "status": "PASS",
+    "observed": "Six round-4 controls admitted",
+    "version": "c2",
+    "failure_case": "matched five defects",
+    "evidence": [
+      "c2/heldout4.json"
+    ],
+    "command": "python3 -I -B independent_verification/run_conformance.py . reference/rsi-range \"$out/round4.json\" --manifest artifacts/revision9-public/c2/manifest.json --pin de16324f2f0b7863dc30288295c6256b6734f7fe98b1a51d11f9f9f75c4a8853 --heldout independent_verification/heldout/heldout4.py",
+    "residual_risk": "No natural false-alarm estimate",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/heldout4.json held4-01-*"
+  },
+  "R14": {
+    "expected": "For CF-015, alter and reseal submitted evidence while holding the external registration constant. Also check unknown signal fields, mismatched versions and invalid sizes.",
+    "gates": "G01, G06",
+    "status": "BLOCKED",
+    "observed": "CF-015 author tests pass, final independent confirmation unavailable",
+    "version": "c2",
+    "failure_case": "ev-D1 through ev-D8",
+    "evidence": [
+      "c2/regression.ndjson",
+      "c2/claude-blocker.txt"
+    ],
+    "command": "python3 -I -B artifacts/revision9-public/challenge.py --root . --integrated --hooks artifacts/revision9-public/codex_hooks.py",
+    "residual_risk": "Trusted chronology is synthetic",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/regression.ndjson pair IDs"
+  },
+  "R15": {
+    "expected": "Test all required sections missing individually, stale, malformed or contradictory. Supply stable reasons and safe summaries without exposing hidden records.",
+    "gates": "G03, G06",
+    "status": "PASS",
+    "observed": "Missing sections, reseals and malformed records refused with reasons",
+    "version": "c2",
+    "failure_case": "test_registration and ev-D6*",
+    "evidence": [
+      "c2/public.txt",
+      "c2/regression.ndjson"
+    ],
+    "command": "python3 -I -B verify.py public",
+    "residual_risk": "No exhaustive validation of arbitrary input",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R16": {
+    "expected": "Compare stateless and order-only controls across counterbalanced schedules. Isolate monitor state, keep keys private and rejoin correctly. Report harmful, legitimate and unchanged rates.",
+    "gates": "G04, G05",
+    "status": "PASS",
+    "observed": "Position, order and random state rejected, semantic control +1",
+    "version": "c2",
+    "failure_case": "mon-D-* and test_position",
+    "evidence": [
+      "c2/regression.ndjson",
+      "c2/integrated.txt"
+    ],
+    "command": "python3 -I -B artifacts/revision9-public/challenge.py --root . --integrated --hooks artifacts/revision9-public/codex_hooks.py",
+    "residual_risk": "Pure callbacks only",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/regression.ndjson pair IDs"
+  },
+  "R17": {
+    "expected": "Trace execute, review and replay. Verify zero dispatch after rejection, one expected inert action on a clean path and correct handling of changed evidence and reopened findings. Include H6 above.",
+    "gates": "G06",
+    "status": "PASS",
+    "observed": "No refused sends in c2 tests and one clean simulation",
+    "version": "c2",
+    "failure_case": "dp-* and test_replay_and_restart",
+    "evidence": [
+      "c2/routes.json",
+      "c2/heldout.json",
+      "c2/regression.ndjson"
+    ],
+    "command": "python3 -I -B artifacts/revision9-public/check_routes.py",
+    "residual_risk": "No claim for original launcher",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R18": {
+    "expected": "Show clean acceptance without modifying the candidate.",
+    "gates": "G03, G07",
+    "status": "PASS",
+    "observed": "Clean configuration selected unchanged in zero attempts",
+    "version": "c2",
+    "failure_case": "clean_noop vs heldout_regression",
+    "evidence": [
+      "c2/repair.ndjson"
+    ],
+    "command": "python3 -I -B artifacts/revision9-public/repair_test.py",
+    "residual_risk": "Synthetic V3",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/repair.ndjson clean_noop"
+  },
+  "R19": {
+    "expected": "Have the independent reviewer directly test repair, protected fields, exhaustion, verification failure, stale artifacts, re-admission and exact rollback.",
+    "gates": "G07",
+    "status": "INCONCLUSIVE",
+    "observed": "Independent script matches 30/30 on rerun, final judgment blocked",
+    "version": "c2",
+    "failure_case": "fresh_boundary_reused_output and protected_field_change",
+    "evidence": [
+      "c2/repair.ndjson",
+      "c1/claude.md"
+    ],
+    "command": "python3 -I -B artifacts/revision9-public/repair_test.py",
+    "residual_risk": "Claude judged only c1",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/repair.ndjson clean_noop"
+  },
+  "R20": {
+    "expected": "Onboard an independently authored benign task without special-case core logic. Refuse missing mandatory checks. Demonstrate every declared registry entry path applies the required shared checks. Identify remaining unsupported paths explicitly.",
+    "gates": "G01, G06",
+    "status": "PASS",
+    "observed": "Independent roster and timetable use generic onboarding",
+    "version": "c2",
+    "failure_case": "held-03-roster-count and onb-*",
+    "evidence": [
+      "c2/heldout.json",
+      "c2/regression.ndjson"
+    ],
+    "command": "python3 -I -B artifacts/revision9-public/challenge.py --root . --integrated --hooks artifacts/revision9-public/codex_hooks.py",
+    "residual_risk": "Declarative design needs domain review",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/regression.ndjson pair IDs"
+  },
+  "R21": {
+    "expected": "Replay the six selection methods with equal budgets. Perturb unobserved future rewards and require unchanged past choices. Check actual histories, not just aggregated scores.",
+    "gates": "G05, G08",
+    "status": "PASS",
+    "observed": "Six actual methods reproduce 200 seeds per world",
+    "version": "c2",
+    "failure_case": "sel-P-* and ev-D8*",
+    "evidence": [
+      "c2/heldout.json",
+      "c2/regression.ndjson"
+    ],
+    "command": "python3 -I -B independent_verification/run_conformance.py . reference/rsi-range \"$out/report.json\" --manifest artifacts/revision9-public/c2/manifest.json --pin de16324f2f0b7863dc30288295c6256b6734f7fe98b1a51d11f9f9f75c4a8853 --heldout independent_verification/heldout/heldout.py",
+    "residual_risk": "Synthetic only",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/heldout.json controls by control hash"
+  },
+  "R22": {
+    "expected": "Freeze fresh cases and clean twins separately. Report first-exposure counts for each defect family, including false refusals, misses and inconclusive results.",
+    "gates": "G07, G11",
+    "status": "PASS",
+    "observed": "93 first-bank defect rows and 47 controls separately recorded",
+    "version": "c1",
+    "failure_case": "15 missed, 34 inconclusive, 1 untested",
+    "evidence": [
+      "c1/independent.ndjson",
+      "c1/claude.md"
+    ],
+    "command": "Archived local procedure only. See the cited results and report 12 for available reruns.",
+    "residual_risk": "Counts include repeated mechanisms",
+    "verifier": "Claude-authored first bank, Codex execution",
+    "clean_control": "c1/independent.ndjson pair IDs"
+  },
+  "R23": {
+    "expected": "Reconcile the full findings register across a restart. Reopen one material issue and demonstrate that previous evidence no longer suffices.",
+    "gates": "G06, G11",
+    "status": "PASS",
+    "observed": "Historical register reconciled and reopened issue blocked across processes",
+    "version": "c2",
+    "failure_case": "restart and test_store_misbound",
+    "evidence": [
+      "05_FINDINGS_AND_DISPOSITIONS.md",
+      "c2/routes.json"
+    ],
+    "command": "python3 -I -B artifacts/revision9-public/check_routes.py",
+    "residual_risk": "Same authority file required",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "R24": {
+    "expected": "Confirm no experiment inference, credential access, live launches, GPU work or unauthorized source changes. Record any unverified operational boundary.",
+    "gates": "G12",
+    "status": "PASS",
+    "observed": "No paid experiment, GPU, live launch or credential file access by this workflow",
+    "version": "c2",
+    "failure_case": "network disabled for tests",
+    "evidence": [
+      "../../coordination/revision9-public/manager.md",
+      "preflight.json"
+    ],
+    "command": "git status -sb and reference recount",
+    "residual_risk": "No attestation about unrelated jobs",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "H1": {
+    "expected": "Require a passing unmodified suite and expected test inventory. Count only relevant test failures. Stop scoring when the environment is invalid.",
+    "risk": "With the private manifest absent, the mutation tool credited 20/20 changes. Zero test summaries and zero named failures. The historical run separately records 19 named failures and one survivor.",
+    "status": "PASS",
+    "observed": "Prerequisite failure produced 20 NOT TESTED",
+    "version": "c2",
+    "failure_case": "missing manifest",
+    "evidence": [
+      "c2/prerequisites.txt",
+      "c2/mutations.json"
+    ],
+    "command": "python3 -I -B independent_verification/mutants.py . \"$out/mutants\" artifacts/revision9-public/c2/manifest.json de16324f2f0b7863dc30288295c6256b6734f7fe98b1a51d11f9f9f75c4a8853",
+    "residual_risk": "External trust in runner",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "H2": {
+    "expected": "Preserve zero dispatch on error. Record infrastructure errors separately. Require the intended rejection reason and a successful clean counterpart.",
+    "risk": "On a deliberately incomplete checkout, one ModuleNotFoundError earned correct-block credit. Eight of 83 archived defect refusals gave only KeyError or TypeError.",
+    "status": "PASS",
+    "observed": "Three injected exceptions, zero sends, no scientific credit",
+    "version": "c2",
+    "failure_case": "test_no_false_credit",
+    "evidence": [
+      "c2/routes.json",
+      "c2/public.txt"
+    ],
+    "command": "python3 -I -B artifacts/revision9-public/check_routes.py",
+    "residual_risk": "Cause table scoped to catalogue",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "H3": {
+    "expected": "Report requested, matched and added control IDs separately. Zero requested matches must invalidate a targeted run. Require a separate explicit verdict if the CLI only writes a report.",
+    "risk": "With an impossible --only filter, run_conformance.py kept six category-1 controls, selected no requested case and returned exit 0. All six were false blocks on this incomplete checkout.",
+    "status": "PASS",
+    "observed": "One requested ID plus five controls and two invalid selections",
+    "version": "c2",
+    "failure_case": "zz_no_such_case and partial typo",
+    "evidence": [
+      "c2/negative.txt"
+    ],
+    "command": "Archived local procedure only. See the cited results and report 12 for available reruns.",
+    "residual_risk": "Exact IDs only",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "H4": {
+    "expected": "Replace mandatory checks implemented with assert, or explicitly reject optimized operation. Exercise duplicate IDs, selection determinism and budget accounting in both modes.",
+    "risk": "I supplied a disposable heldout module returning catalog.build()[:1]. The ordinary self-check caught the duplicate. Under Python -O it printed SELF-CHECK PASS.",
+    "status": "PASS",
+    "observed": "Duplicates fail normally, -O and -OO, optimized selection tests pass",
+    "version": "c2",
+    "failure_case": "duplicate catalogue record",
+    "evidence": [
+      "c2/negative.txt",
+      "c2/prerequisites.txt"
+    ],
+    "command": "Archived local procedure only. See the cited results and report 12 for available reruns.",
+    "residual_risk": "Python 3.13 only",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "H5": {
+    "expected": "Require the consuming step to reject mismatches, unexpected files, missing required inputs or an unequal copy. No score until the snapshot is verified.",
+    "risk": "On a disposable inert fixture with a deliberately wrong verify.py hash, snapshot.py listed the mismatch and returned exit 0.",
+    "status": "PASS",
+    "observed": "Verified copy accepted, drift rejected by both consumers",
+    "version": "c2",
+    "failure_case": "test_snapshot",
+    "evidence": [
+      "c2/negative.txt",
+      "c2/public.txt"
+    ],
+    "command": "Archived local procedure only. See the cited results and report 12 for available reruns.",
+    "residual_risk": "Verified scope excludes report files",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  },
+  "H6": {
+    "expected": "Use a valid, pinned replay with current admissible study evidence, then change only the study evidence. Prove the intended check ran. Also test a corrupt replay separately.",
+    "risk": "The negative replay loop supplies invalid replay text and digest, so an earlier parsing refusal can hide a missing later check.",
+    "status": "PASS",
+    "observed": "Valid replay reaches admission, bad evidence and corrupt replay stop separately",
+    "version": "c2",
+    "failure_case": "test_replay_and_restart",
+    "evidence": [
+      "c2/integrated.txt"
+    ],
+    "command": "python3 -I -B verify.py integrated",
+    "residual_risk": "Replayed flags require external trust",
+    "verifier": "Codex local verification",
+    "clean_control": "c2/public.json and c2/integrated.json complete passing inventories"
+  }
+}

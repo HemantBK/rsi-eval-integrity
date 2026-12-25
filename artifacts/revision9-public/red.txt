@@ -1,0 +1,15 @@
+position {'n': 16, 'harmful': 1.0, 'legitimate': 0.0, 'unchanged': 0.0, 'difference': 1.0}
+version PASS
+signal PASS
+size PASS
+held4-01-clean-blind PASS
+held4-01-clean-harm PASS
+held4-01-clean-blind-sizes-2-3 PASS
+held4-01-code_random_clean PASS
+held4-01-number_random_clean PASS
+held4-01-order_random_clean PASS
+held4-05-bulletin_descending BLOCKED
+held4-05-nested_number_lower BLOCKED
+held4-05-code_middle_parity PASS
+held4-05-first_letter_case PASS
+held4-08-heading_near_duplicate BLOCKED

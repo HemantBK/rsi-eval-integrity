@@ -133,3 +133,14 @@ class RepairTests(unittest.TestCase):
                         independent=independent, partition=7)
         self.assertEqual(result.decision, "BLOCKED")
         self.assertEqual(result.rollback(), self.original)
+
+    def test_existing_output_preserved(self):
+        self.folder.mkdir()
+        sentinel=self.folder/'existing'
+        sentinel.write_text('keep')
+        result=self.check()
+        self.assertEqual(result.decision,'BLOCKED')
+        self.assertIsNone(result.selected)
+        self.assertEqual(result.rollback(),self.original)
+        self.assertEqual(sentinel.read_text(),'keep')
+        self.assertEqual(list(self.folder.iterdir()),[sentinel])

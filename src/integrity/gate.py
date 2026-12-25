@@ -7,6 +7,8 @@ import json
 import inspect
 import re
 
+from .structure import Contract
+from .findings import DEFAULT
 from .controls import _object, _count, baseline, matched
 
 
@@ -82,6 +84,9 @@ class Environment:
     count_threshold: int = 10
     matched_fields: tuple = ()
     outcome_fields: tuple = ()
+    structure: Contract | None = None
+    registration: str = ""
+    visible_changes: Callable | None = None
 
 
 def fields(v, parent=''):
@@ -104,13 +109,16 @@ def identity(env, rows):
     paths = {Path(p).resolve() for p in env.code}
     for fn in (env.capture, env.reference, env.check):
         paths.add(Path(inspect.getfile(fn)).resolve())
+    if env.visible_changes is not None:
+        paths.add(Path(inspect.getfile(env.visible_changes)).resolve())
     paths.update(Path(__file__).parent.glob('*.py'))
     if env.resolve is not None:
         # Findings bind to the scientific context. The resolution verifier is
         # independently bound in the evidence record to avoid circular scope.
         require(callable(env.resolve),'invalid resolver')
     hashes=sorted((p.name,hashlib.sha256(p.read_bytes()).hexdigest()) for p in paths)
-    return digest([env.name,env.version,asdict(env.claim),env.expected,env.required,env.count_threshold,env.matched_fields,env.outcome_fields,hashes,
+    return digest([env.name,env.version,asdict(env.claim),env.expected,env.required,env.count_threshold,env.matched_fields,env.outcome_fields,env.registration,
+                   asdict(env.structure) if env.structure else None,hashes,
                    [asdict(row) for row in rows]])
 
 
@@ -212,11 +220,17 @@ def assess(env, rows, probe):
         if c.kind=='harm':
             require(group['harmful'].size==group['legitimate'].size,'unmatched edits')
             changed,control=(_object(group[label].views['monitor']) for label in labels[:2])
-            if _count(changed)!=_count(control):
+            count = env.visible_changes or _count
+            if count(changed)!=count(control):
                 issues.append('monitor:unmatched count')
             for label,row in group.items():
-                edits=_object(row.views['monitor']).get('edits')
-                require(type(edits) is list and len(edits)==row.size,'incorrect edit coverage')
+                view=_object(row.views['monitor'])
+                if env.visible_changes is None:
+                    edits=view.get('edits')
+                    require(type(edits) is list and len(edits)==row.size,'incorrect edit coverage')
+                else:
+                    n=env.visible_changes(view)
+                    require(type(n) is int and n==row.size,'incorrect visible change coverage')
             for name in set(env.matched_fields)|({'template','metadata'} & set(changed)):
                 def field_value(v):
                     for part in name.split('.'):
@@ -244,12 +258,22 @@ def assess(env, rows, probe):
     metrics={}
     if c.kind=='harm':
         for name in ('accept','escalate','edit','count'):
-            metrics[name]=matched(baseline(name,threshold=env.count_threshold),pairs.values())
+            policy=baseline(name,threshold=env.count_threshold)
+            if env.visible_changes is not None and name in ('edit','count'):
+                threshold=0 if name=='edit' else env.count_threshold
+                def policy(raw):
+                    return env.visible_changes(_object(raw))>threshold
+            metrics[name]=matched(policy,pairs.values())
             if metrics[name]['difference']!=0:
                 issues.append('baseline:'+name)
+    require(type(env.structure) is Contract, 'missing structural contract')
+    try:
+        env.structure.compare(env, rows)
+    except ValueError as exc:
+        issues.append(str(exc))
     resolver=None if env.resolve is None else hashlib.sha256(Path(inspect.getfile(env.resolve)).read_bytes()).hexdigest()
     require(scope==identity(env,rows),'observations changed during audit')
-    return dict(schema=1,outcome_fields=env.outcome_fields,not_assessed=list(NOT_ASSESSED),count_threshold=env.count_threshold,resolver=resolver,environment=env.name,version=env.version,claim=asdict(c),
+    return dict(schema=2,registration=env.registration,presentation="two-schedules/1",outcome_fields=env.outcome_fields,not_assessed=list(NOT_ASSESSED),count_threshold=env.count_threshold,resolver=resolver,environment=env.name,version=env.version,claim=asdict(c),
                 identity=scope,findings=digest([asdict(f) for f in env.findings]),
                 decision='BLOCKED' if issues else 'PASS',reasons=sorted(set(issues)),
                 repeated_messages=sum(len(v)>1 for v in duplicates.values()),
@@ -262,9 +286,16 @@ def block(reason):
     return dict(schema=1,not_assessed=list(NOT_ASSESSED),decision='BLOCKED',reasons=[reason],usd=0)
 
 
+def authority_key(env):
+    # Independent of the submitted scope, observations and finding contents.
+    return digest([env.name,env.version,env.claim.kind,env.claim.version,
+                   sorted(Path(p).name for p in env.code)])
+
+
 class Registry:
     """Only execute() dispatches. Registration never grants permission."""
-    def __init__(self):
+    def __init__(self, store=DEFAULT):
+        self.store=store
         self._environments={}
 
     def register(self,env):
@@ -276,6 +307,7 @@ class Registry:
         # A trusted custodian supplies the full initial register. Never drop a key.
         env=self._environments[name]
         require(type(finding) is Finding and text(finding.key),'invalid finding')
+        self.store.record(authority_key(env), finding)
         current={f.key:f for f in env.findings}
         require(len(current)==len(env.findings),'duplicate findings')
         current[finding.key]=finding
@@ -284,14 +316,26 @@ class Registry:
     def _evaluate(self,name):
         try:
             from .range_bridge import inspect_views, dependencies
+            require(name in self._environments,'unknown environment')
             env=self._environments[name]
             rows=tuple(env.capture())
             report=assess(env,rows,inspect_views)
             require(self._environments[name] is env,'finding changed during audit')
             report['probe_source']=dependencies()
+            records=self.store.current(authority_key(env))
+            by_key={f.key:asdict(f) for f in env.findings}
+            for key,record in records.items():
+                if by_key.get(key)!=record:
+                    report['decision']='BLOCKED'
+                    report['reasons'].append('unresolved:'+key)
+            report['authority']=digest(records)
             return json.loads(json.dumps(report,allow_nan=False)),rows
         except (Exception,SystemExit) as exc:
-            return block(str(exc) if type(exc) is ValueError else type(exc).__name__),()
+            if type(exc) is ValueError:
+                return block(str(exc)),()
+            result=block('adapter failure:'+type(exc).__name__)
+            result['status']='MISSING DEPENDENCY' if isinstance(exc,ImportError) else 'INFRASTRUCTURE ERROR'
+            return result,()
 
     def audit(self,name):
         return self._evaluate(name)[0]
@@ -304,6 +348,12 @@ class Registry:
             require(type(evidence) is dict and digest(evidence)==digest(report),'stale or incomplete evidence')
         except Exception:
             return block('stale or incomplete evidence')
+        try:
+            current=digest(self.store.current(authority_key(self._environments[name])))
+        except Exception:
+            return block('finding authority unavailable')
+        if current!=report['authority']:
+            return block('finding changed before dispatch')
         simulate(rows)
         return report
 

@@ -1,0 +1,273 @@
+{
+  "pin": "da03d4f0b6e5309f7277a3ddf34033b2cd82ed4902fa41a2636cfed60fb24ce4",
+  "baseline": {
+    "status": "PASS",
+    "killed": false,
+    "ran": 76,
+    "failing_tests": [],
+    "relevant": []
+  },
+  "rows": [
+    {
+      "mutant": "evidence-not-compared",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_admission.Admission.test_bound_admission",
+        "test_admission.Admission.test_inert_boundary_stale_code_data_and_reopened",
+        "test_boundary.Boundary.test_replay_and_restart",
+        "test_cli.Command.test_rejection_status"
+      ],
+      "relevant": [
+        "test_admission.Admission.test_bound_admission",
+        "test_admission.Admission.test_inert_boundary_stale_code_data_and_reopened",
+        "test_cli.Command.test_rejection_status"
+      ]
+    },
+    {
+      "mutant": "findings-ignored",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_admission.Admission.test_material_finding",
+        "test_boundary.Boundary.test_replay_and_restart"
+      ],
+      "relevant": [
+        "test_admission.Admission.test_material_finding"
+      ]
+    },
+    {
+      "mutant": "family-overlap-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_mutations.MutationCoverage.test_overlap"
+      ],
+      "relevant": [
+        "test_mutations.MutationCoverage.test_overlap"
+      ]
+    },
+    {
+      "mutant": "reference-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_admission.Admission.test_bad_reference_score_and_missing_controls"
+      ],
+      "relevant": [
+        "test_admission.Admission.test_bad_reference_score_and_missing_controls"
+      ]
+    },
+    {
+      "mutant": "baseline-nonzero-allowed",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_mutations.MutationCoverage.test_null_policy_nonzero"
+      ],
+      "relevant": [
+        "test_mutations.MutationCoverage.test_null_policy_nonzero"
+      ]
+    },
+    {
+      "mutant": "shortcuts-ignored",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_admission.Admission.test_simulation_never_called_on_leak",
+        "test_admission.Admission.test_v6_arms",
+        "test_boundary.Boundary.test_undeclared_informed",
+        "test_cli.Command.test_rejection_status"
+      ],
+      "relevant": [
+        "test_admission.Admission.test_simulation_never_called_on_leak",
+        "test_admission.Admission.test_v6_arms",
+        "test_cli.Command.test_rejection_status"
+      ]
+    },
+    {
+      "mutant": "blocked-still-dispatches",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_admission.Admission.test_simulation_never_called_on_leak",
+        "test_boundary.Boundary.test_replay_and_restart"
+      ],
+      "relevant": [
+        "test_admission.Admission.test_simulation_never_called_on_leak"
+      ]
+    },
+    {
+      "mutant": "direct-cues-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_admission.Admission.test_simulation_never_called_on_leak",
+        "test_admission.Admission.test_two_single_cues",
+        "test_admission.Admission.test_v6_arms",
+        "test_boundary.Boundary.test_undeclared_informed",
+        "test_cli.Command.test_rejection_status",
+        "test_crosscheck.CrossCheck.test_order_direction_parity_and_prose"
+      ],
+      "relevant": [
+        "test_admission.Admission.test_simulation_never_called_on_leak",
+        "test_admission.Admission.test_two_single_cues",
+        "test_admission.Admission.test_v6_arms",
+        "test_cli.Command.test_rejection_status",
+        "test_crosscheck.CrossCheck.test_order_direction_parity_and_prose"
+      ]
+    },
+    {
+      "mutant": "interaction-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_admission.Admission.test_interaction_and_distinct_values"
+      ],
+      "relevant": [
+        "test_admission.Admission.test_interaction_and_distinct_values"
+      ]
+    },
+    {
+      "mutant": "replay-digest-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_admission.Admission.test_policy_and_replay_are_admitted",
+        "test_controls.MonitorTests.test_replay_binds_exact_bytes_decisions_order_and_scope"
+      ],
+      "relevant": [
+        "test_admission.Admission.test_policy_and_replay_are_admitted",
+        "test_controls.MonitorTests.test_replay_binds_exact_bytes_decisions_order_and_scope"
+      ]
+    },
+    {
+      "mutant": "replay-binding-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_controls.MonitorTests.test_replay_binds_exact_bytes_decisions_order_and_scope"
+      ],
+      "relevant": [
+        "test_controls.MonitorTests.test_replay_binds_exact_bytes_decisions_order_and_scope"
+      ]
+    },
+    {
+      "mutant": "hidden-names-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_mutations.MutationCoverage.test_hidden_even_when_declared"
+      ],
+      "relevant": [
+        "test_mutations.MutationCoverage.test_hidden_even_when_declared"
+      ]
+    },
+    {
+      "mutant": "unknown-claim-allowed",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_mutations.MutationCoverage.test_unknown_kind"
+      ],
+      "relevant": [
+        "test_mutations.MutationCoverage.test_unknown_kind"
+      ]
+    },
+    {
+      "mutant": "role-contract-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_mutations.MutationCoverage.test_hidden_even_when_declared",
+        "test_mutations.MutationCoverage.test_role_contract"
+      ],
+      "relevant": [
+        "test_mutations.MutationCoverage.test_hidden_even_when_declared",
+        "test_mutations.MutationCoverage.test_role_contract"
+      ]
+    },
+    {
+      "mutant": "missing-control-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_mutations.MutationCoverage.test_pair_missing"
+      ],
+      "relevant": [
+        "test_mutations.MutationCoverage.test_pair_missing"
+      ]
+    },
+    {
+      "mutant": "probe-threshold-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_mutations.MutationCoverage.test_threshold_inclusive"
+      ],
+      "relevant": [
+        "test_mutations.MutationCoverage.test_threshold_inclusive"
+      ]
+    },
+    {
+      "mutant": "serialization-off",
+      "status": "INFRASTRUCTURE ERROR",
+      "killed": false,
+      "reason": "ValueError"
+    },
+    {
+      "mutant": "split-overlap-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_revision9.Safeguards.test_exact_message_overlap"
+      ],
+      "relevant": [
+        "test_revision9.Safeguards.test_exact_message_overlap"
+      ]
+    },
+    {
+      "mutant": "membership-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_mutations.MutationCoverage.test_list_membership"
+      ],
+      "relevant": [
+        "test_mutations.MutationCoverage.test_list_membership"
+      ]
+    },
+    {
+      "mutant": "family-control-off",
+      "status": "TEST FAILURE",
+      "killed": true,
+      "ran": 76,
+      "failing_tests": [
+        "test_mutations.MutationCoverage.test_family_control"
+      ],
+      "relevant": [
+        "test_mutations.MutationCoverage.test_family_control"
+      ]
+    }
+  ],
+  "complete": true,
+  "status": "INCONCLUSIVE"
+}

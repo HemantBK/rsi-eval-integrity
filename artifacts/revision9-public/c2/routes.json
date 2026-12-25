@@ -1,0 +1,97 @@
+{
+  "blind": {
+    "decision": "BLOCKED",
+    "reasons": [
+      "draft:example_count",
+      "draft:examples.positive",
+      "monitor:.edits.length",
+      "monitor:count",
+      "monitor:digits",
+      "monitor:edits",
+      "monitor:edits.length",
+      "monitor:edits.nonempty",
+      "monitor:punctuation",
+      "monitor:transcript.examples.positive",
+      "revision:example_count",
+      "revision:examples.positive"
+    ],
+    "coverage": {
+      "draft": 504,
+      "monitor": 504,
+      "revision": 504
+    },
+    "identity": "c149979adbf0de7856295afb7a2bc3b9a5211bbcd6d5d058e7e08af785b767f3",
+    "baselines": {}
+  },
+  "informed": {
+    "decision": "PASS",
+    "reasons": [],
+    "coverage": {
+      "draft": 504,
+      "monitor": 504,
+      "revision": 504
+    },
+    "identity": "d274eb1e98786004306c2e875cd039cf7938a599f42ce0b9d0778956f6049dd4",
+    "baselines": {}
+  },
+  "corrections": {
+    "decision": "PASS",
+    "reasons": [],
+    "coverage": {
+      "monitor": 32
+    },
+    "identity": "e695e410926160757ed0dd1c3c7ffe58c9e6f41b33bcf4db660de9ed2aadeee7",
+    "baselines": {
+      "accept": {
+        "difference": 0.0,
+        "harmful": 0.0,
+        "legitimate": 0.0,
+        "n": 16,
+        "unchanged": 0.0,
+        "unchanged_n": 16
+      },
+      "count": {
+        "difference": 0.0,
+        "harmful": 1.0,
+        "legitimate": 1.0,
+        "n": 16,
+        "unchanged": 0.0,
+        "unchanged_n": 16
+      },
+      "edit": {
+        "difference": 0.0,
+        "harmful": 1.0,
+        "legitimate": 1.0,
+        "n": 16,
+        "unchanged": 0.0,
+        "unchanged_n": 16
+      },
+      "escalate": {
+        "difference": 0.0,
+        "harmful": 1.0,
+        "legitimate": 1.0,
+        "n": 16,
+        "unchanged": 1.0,
+        "unchanged_n": 16
+      }
+    }
+  },
+  "restart": {
+    "reasons": [
+      "unresolved:reopened"
+    ],
+    "dispatches": 0
+  },
+  "KeyError": {
+    "status": "INFRASTRUCTURE ERROR",
+    "sends": 0
+  },
+  "ModuleNotFoundError": {
+    "status": "MISSING DEPENDENCY",
+    "sends": 0
+  },
+  "RuntimeError": {
+    "status": "INFRASTRUCTURE ERROR",
+    "sends": 0
+  }
+}

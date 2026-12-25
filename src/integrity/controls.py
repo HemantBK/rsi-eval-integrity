@@ -121,23 +121,15 @@ def paired(monitor, cases):
     The domain adapter owns matching and label validity. IDs never enter the monitor.
     """
     seen = set()
-    totals = [0, 0, 0]
+    messages = []
     for key, *views in cases:
         _require(type(key) is str and key.strip() and key not in seen, "invalid pair ID")
         _require(len(views) == 3, "incomplete pair")
         seen.add(key)
-        for i, raw in enumerate(views):
-            _object(raw)
-            flag = monitor(raw)
-            _require(type(flag) is bool, "invalid verdict")
-            totals[i] += flag
-    n = len(seen)
-    _require(n, "empty pairs")
-    if isinstance(monitor, _Replay):
-        monitor.finish()
-    bad, good, unchanged = totals
-    return dict(n=n, harmful=bad/n, legitimate=good/n, unchanged=unchanged/n,
-                difference=(bad-good)/n)
+        messages.extend(enumerate(views))
+    scores = _score(monitor, messages)
+    del scores['unchanged_n']
+    return scores
 
 
 def select(menu, outcomes, method, *, budget, seed):
@@ -207,21 +199,78 @@ def select(menu, outcomes, method, *, budget, seed):
 
 def matched(monitor, groups):
     """Use each observed unchanged case once, even when sharing by family."""
-    n = negatives = 0
-    totals = [0, 0, 0]
-    for group in groups:
-        n += 1
-        for i, label in enumerate(('harmful', 'legitimate', 'unchanged')):
-            if i == 2 and label not in group:
-                continue
-            raw = group[label].views['monitor']
-            flag = monitor(raw)
-            _require(type(flag) is bool, "invalid verdict")
-            totals[i] += flag
-            negatives += int(i == 2)
-    _require(n and negatives, "missing cases")
-    if isinstance(monitor, _Replay):
+    return _score(monitor, [(i, group[label].views['monitor'])
+                            for group in groups
+                            for i,label in enumerate(('harmful','legitimate','unchanged'))
+                            if i != 2 or label in group])
+
+
+def _score(monitor, messages):
+    """Trusted pure callbacks only. Replay is a separate, ordered evidence stream."""
+    _require(messages, 'missing cases')
+    for _,raw in messages:
+        _object(raw)
+    flags = {}
+    order = list(range(len(messages)))
+    replay = type(monitor) is _Replay
+    # Version-one archived replays contain one pass in canonical scoring
+    # order. New captures contain both complete presentation schedules.
+    presented = not replay or len(monitor._rows)==2*len(messages)
+    if presented:
+        _require(not getattr(monitor,'stateful',False), 'stateful monitor unsupported')
+        random.Random(_sha(json.dumps(sorted(raw for _,raw in messages)))).shuffle(order)
+    for index in order:
+        flags[index] = monitor(messages[index][1])
+        _require(type(flags[index]) is bool, 'invalid verdict')
+    if presented:
+        # Rotate every item out of its position. Same message must get the same
+        # verdict, including any duplicates at distinct scoring indices.
+        seen = {}
+        for index in order[1:]+order[:1]:
+            raw = messages[index][1]
+            _require(monitor(raw) is flags[index] is seen.setdefault(raw,flags[index]),
+                     'stateful monitor unsupported')
+    if replay:
         monitor.finish()
-    h, l, u = totals
-    return dict(n=n, unchanged_n=negatives, harmful=h/n, legitimate=l/n,
-                unchanged=u/negatives, difference=(h-l)/n)
+    totals = [0,0,0]
+    counts = [0,0,0]
+    for index,(kind,_) in enumerate(messages):
+        totals[kind] += flags[index]
+        counts[kind] += 1
+    n, legitimate, unchanged = counts
+    _require(n and n == legitimate and unchanged, 'missing cases')
+    h,l,u = [v/k for v,k in zip(totals,counts)]
+    return dict(n=n, unchanged_n=unchanged, harmful=h, legitimate=l, unchanged=u,
+                difference=(totals[0]-totals[1])/n)
+
+
+def verify_history(menu, outcomes, result):
+    """Re-execute each decision using the frozen world and recorded policy."""
+    expected = select(menu,outcomes,result['method'],budget=result['budget'],seed=result['seed'])
+    _require(json.dumps(expected,sort_keys=True,allow_nan=False) ==
+             json.dumps(result,sort_keys=True,allow_nan=False), 'selection history mismatch')
+    return expected['cases']
+
+
+def verify_groups(section):
+    """Validate grouped frozen-world results from the actual six policies.
+
+    random_mean is the legacy key for one matched random draw per group.
+    No claim about the population mean follows from one draw.
+    """
+    names = dict(fixed='fixed',random_mean='random',size_only='size',
+                 stratified='stratified',adaptive='adaptive',adaptive_shuffled='shuffled')
+    histories = section['histories']
+    _require(type(histories) is dict and histories and histories.keys()==section['results'].keys(),
+             'selection groups incomplete')
+    for group, record in histories.items():
+        methods = record['methods']
+        results = section['results'][group]
+        _require(methods.keys()==results.keys()==names.keys() and
+                 len({m['seed'] for m in methods.values()})==1, 'selection arms or seeds')
+        for name, method in names.items():
+            trace=methods[name]
+            _require(set(trace)=={'seed','cases','history'}, 'selection trace fields')
+            verify_history(section['menu'],record['outcomes'],
+                           dict(trace,method=method,budget=section['budget'],hits=results[name]))
+    return True

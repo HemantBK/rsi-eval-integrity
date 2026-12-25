@@ -1,0 +1,14 @@
+F
+======================================================================
+FAIL: test_store_misbound (test_boundary.Boundary.test_store_misbound)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<export>/tests/test_boundary.py", line 76, in test_store_misbound
+    self.assertIn('unresolved:material',reg.audit(env.name)['reasons'])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'unresolved:material' not found in []
+
+----------------------------------------------------------------------
+Ran 1 test in 0.032s
+
+FAILED (failures=1)

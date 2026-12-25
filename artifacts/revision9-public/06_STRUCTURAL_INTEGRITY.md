@@ -1,0 +1,7 @@
+# Structural comparisons
+
+Each contract pins final UTF-8 role message hashes in case order including condition, partition, family and size. The domain recipe supplies expected messages. Pair invariants compare everything outside registered signal and nuisance paths. For row-shaped signals an additional integer-column rule constrains row order, length, nonnumeric cells and type. The Range probes and baselines see the original messages.
+
+C2 heldout4.json includes the 74 public regressions plus 11 round-4 rows. The six round-4 controls admit, including regenerated codes, nested pages and seeded row permutations. The five refusals identify bulletin, meta, code, notice and split overlap in heading respectively. The heading control renames the source field before comparing wording. The parity and capitalization failures in red.txt no longer admit on this adapter.
+
+The timetable challenge exposed the difference between observing a field called random and verifying how it was generated. C1's bridge pinned the submitted rows themselves. C2's Codex bridge regenerates each registered draw with the stated seed and checks the ordered stop names separately. See tt-structural-* and tt-full-* in c2/regression.ndjson. A trusted generator that itself encodes condition, or a semantic shortcut inside valid prices, can still pass. No automatic arbitrary semantic validation or guarantee of blindness follows.

@@ -1,0 +1,7 @@
+The Claude Code request for candidate 2 verification hooks exited with status 1.
+The service reported “API Error: Opus 5.5's safeguards flagged this session”
+and “Claude Code can't respond to your last message with Opus 5.5.”
+The returned category was [cyber]. No specific triggering operation was identified.
+Request identifiers, links and account guidance are omitted. No bypass was used.
+Claude did not independently verify or approve candidate 2. Codex adapted the
+interfaces and reran the disclosed cases as regressions.

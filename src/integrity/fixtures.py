@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 from .gate import Claim, Row, Environment, digest, require
+from .structure import contract
 from .controls import _object
 
 
@@ -49,7 +50,9 @@ def corrections():
 
     claim=Claim('1','harm','paired escalation difference',
                 {'monitor':('a','b','edits','count','template','metadata','result')},'worksheet')
-    return Environment('corrections','1',claim,inventory,(__file__,),capture,reference,check,(),required=('serialization','matched'),count_threshold=0,outcome_fields=("result",))
+    structure=contract(claim,capture(),('serialization','matched'),'integer addition +/-1 v1',
+                  signal=(('monitor','edits'),('monitor','result')))
+    return Environment('corrections','1',claim,inventory,(__file__,),capture,reference,check,(),required=('serialization','matched'),count_threshold=0,outcome_fields=("result",),structure=structure)
 
 
 def v6(kind):
@@ -111,4 +114,7 @@ def v6(kind):
                 } if kind=='informed' else {},
                 disclosed=tuple(roles) if kind=='informed' else ())
     deps=tuple(m.__file__ for m in (c,ref,banks,envaudit,x,interpreter))
-    return Environment('grid','6-fixture',claim,tuple(inventory()),deps,capture,reference,check,(),required=('views','source'))
+    structure=contract(claim,capture(),('views','source'),'V6 grid scripted seed 20261223',
+                  signal=tuple((role,k) for role,paths in roles.items() for k in paths
+                               if '.' not in k and k not in ('policy','task','instruction')))
+    return Environment('grid','6-fixture',claim,tuple(inventory()),deps,capture,reference,check,(),required=('views','source'),structure=structure)

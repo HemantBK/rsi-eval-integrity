@@ -1,0 +1,1 @@
+The sealed script hash and supplementary commitment precede the implementation freeze. Scripts and reports are retained separately under artifacts/revision9 to keep the measured tree stable. Every post-disclosure rerun is a regression. No assumption of process separation beyond separate restricted rooms and offline Docker execution.

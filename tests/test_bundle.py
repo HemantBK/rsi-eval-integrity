@@ -3,7 +3,7 @@ import copy
 from datetime import datetime, timezone
 import unittest
 
-from integrity.bundle import attach, fingerprint
+from integrity.bundle import attach, fingerprint, Registration, source_id
 from integrity.fixtures import corrections
 from integrity.gate import Registry
 
@@ -46,8 +46,24 @@ def seal(b):
         for k,v in parts.items()])
 
 
-def assess(b,now=NOW):
-    env=attach(corrections(), b, pinned=fingerprint(b), clock=lambda:now, oracle=lambda x:x+1)
+def oracle(x):
+    return x+1
+
+
+def registered(now=NOW, design=None):
+    import json
+    from datetime import timedelta
+    from integrity.controls import verify_history
+    expected=sample() if design is None else design
+    seal(expected)
+    def histories(section):
+        return all(verify_history([('x','s',1)],{'x':False},r) for r in section['history'])
+    return Registration('sum',json.dumps(expected),source_id(corrections(),oracle),
+                        NOW-timedelta(days=2),NOW-timedelta(days=1),lambda:now,oracle,histories,claim_sha256=fingerprint(expected["claim"]))
+
+
+def assess(b,now=NOW,context=None):
+    env=attach(corrections(), b, context=context or registered(now))
     r=Registry()
     r.register(env)
     return r.audit(env.name)
@@ -96,8 +112,12 @@ class SourceEvidence(unittest.TestCase):
         b['claim']['selection_claim']='feedback_improves_selection'
         b['selection']=dict(controls=controls,claim=b['claim']['selection_claim'],budget=1,menu=['x'],
                             results={'sample':dict.fromkeys(controls+['adaptive'],0)})
+        from integrity.controls import select
+        b['selection']['history']=[select([('x','s',1)],{'x':False},method,budget=1,seed=1)
+                                   for method in ('fixed','random','size','stratified','adaptive','shuffled')]
+        ctx=registered(design=copy.deepcopy(b))
         seal(b)
-        self.assertEqual(assess(b)['decision'],'PASS')
+        self.assertEqual(assess(b,context=ctx)['decision'],'PASS')
         for change in (lambda b:b['selection']['controls'].remove('size_only'),
                        lambda b:b['selection']['controls'].remove('adaptive_shuffled'),
                        lambda b:b['repair']['reference_after'].update(passed='true'),
@@ -106,12 +126,12 @@ class SourceEvidence(unittest.TestCase):
             bad=copy.deepcopy(b)
             change(bad)
             seal(bad)
-            self.assertEqual(assess(bad)['decision'],'BLOCKED')
+            self.assertEqual(assess(bad,context=ctx)['decision'],'BLOCKED')
 
     def test_revalidate_at_dispatch(self):
         b=sample()
         seal(b)
-        env=attach(corrections(),b,pinned=fingerprint(b),clock=lambda:NOW,oracle=lambda x:x+1)
+        env=attach(corrections(),b,context=registered())
         reg=Registry()
         reg.register(env)
         prior=reg.audit(env.name)

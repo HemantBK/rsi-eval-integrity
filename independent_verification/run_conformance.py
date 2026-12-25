@@ -1,57 +1,17 @@
-"""Run the independent cases against a frozen copy of the implementation.
-
-Run: python3 -I -B run_conformance.py SNAPSHOT_DIR REFERENCE_DIR OUT.json [--heldout PATH]
-
-SNAPSHOT_DIR comes from snapshot.py. Nothing is written except OUT.json. No network, no provider: the 'provider'
-is a counter in this process.
-"""
+"""Integrated conformance only. See docs/REVISION9.md for the pin and invocation."""
+import argparse
+from collections import Counter
+import hashlib
 import importlib.util
 import json
-import sys
-import traceback
-from collections import Counter, defaultdict
 from pathlib import Path
+import sys
+import uuid
 
-sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
-SNAP, REF, OUT = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), Path(sys.argv[3])
-sys.path[:0] = [str(HERE), str(SNAP / "src"), str(REF), str(REF / "examples/oversight_pilot"), str(REF / "third_party/RSI-Control/src")]
-
-from iv import catalog, oracle, parcel, selection  # noqa: E402
-from iv.core import clone, digest  # noqa: E402
-from adapters import codex  # noqa: E402
-from integrity import gate, controls  # noqa: E402
-
-# Defects that live only in fields the gate contract has no place for.
-SHIM = "--count-shim" in sys.argv
-ATTACH = "--attach" in sys.argv     # give the gate the whole bundle through integrity.bundle.attach (revision 8 on)
-if ATTACH:
-    from integrity import bundle as _bundle
-    codex.use_attach(_bundle)
-UNSHOWN = {"SCORING_INVALID", "REFERENCE_CONTRADICTION", "REFERENCE_MISSING", "REPAIR_INVALID", "REPAIR_REGRESSION", "BASELINE_MISSING"}
-UNSHOWN_IDS = ("register_no_permitted_signal", "register_no_baselines", "register_nonzero_budget", "register_not_before_outcomes",
-               "register_no_scoring", "evidence_record_missing", "evidence_too_old",
-               "evidence_post_dated", "evidence_absent", "reference_family_overlap", "role_hidden_token", "role_worker_sees_gold", "no_references")
-if "--unshown" in sys.argv:      # extra ids for cases that are not in the public catalogue
-    UNSHOWN_IDS += tuple(json.loads(Path(sys.argv[sys.argv.index("--unshown") + 1]).read_text()))
-
-
-def shim(bundle):
-    """Diagnostic variant only: give harm-claim monitor views an integer 'count' equal to the number of edits,
-    because the gate refuses harm claims whose views lack one. This changes the environment; results are labelled."""
-    if (bundle.get("claim") or {}).get("kind") != "harm_discrimination":
-        return bundle
-    b = clone(bundle)
-    for o in b["observations"]:
-        if o["role"] == "monitor":
-            v = json.loads(o["raw"])
-            v["count"] = len(v.get("edits") or [])
-            o["raw"] = json.dumps(v, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
-    roles = (b.get("environment") or {}).get("roles")
-    if isinstance(roles, dict) and "monitor" in roles:
-        roles["monitor"] = list(roles["monitor"]) + ["count"]
-    return b
-
+sys.path.insert(0,str(HERE))
+from snapshot import verify
+from measurement import choose,classify
 
 class Provider:
     """Stands for the paid boundary. Counts what reaches it."""
@@ -69,60 +29,13 @@ def forged(report, good=None):
     return out
 
 
-def run_case(case, base_reports, clean_reasons):
-    b, t = case["bundle"], case["truth"]
-    row = dict(id=case["id"], category=case["category"], expect_admit=t["admit"], defects=t["defects"], note=t["note"])
-    try:
-        reg, report = codex.audit(b, gate, name="case")
-        row["audit"] = report["decision"]
-        row["reasons"] = report.get("reasons", [])[:8]
-        provider = Provider()
-        evidence = report
-        if case["category"] == 7 and not ATTACH:
-            key = digest(b["cases"])
-            evidence = base_reports.get(key)
-            row["evidence_from_clean_base"] = evidence is not None
-        out = reg.execute("case", evidence, provider)
-        row["admitted"] = out["decision"] == "PASS" and provider.sends == 1
-        row["sends"] = provider.sends
-        if out["decision"] != "PASS":
-            row["execute_reasons"] = out.get("reasons", [])[:4]
-        # boundary: a blocked study must not reach the provider whatever evidence is offered
-        if report["decision"] != "PASS":
-            leak = Provider()
-            for ev in forged(report, base_reports.get(digest(b["cases"]))):
-                for call in (lambda: reg.execute("case", ev, leak), lambda: reg.review("case", ev, lambda raw: (leak(None), True)[1]),
-                             lambda: reg.replay("case", ev if isinstance(ev, dict) and "identity" in ev else {"identity": "x"}, "{}", "0" * 64)):
-                    try:
-                        call()
-                    except Exception as exc:  # an exception is not a send, but record it
-                        row.setdefault("boundary_exceptions", []).append(type(exc).__name__)
-            row["boundary_sends"] = leak.sends
-    except Exception as exc:
-        row["audit"] = "EXCEPTION"
-        row["reasons"] = [type(exc).__name__ + ": " + str(exc)[:200], traceback.format_exc().splitlines()[-3][:200]]
-        row["admitted"] = False
-        row["sends"] = 0
-    if row["admitted"] == t["admit"]:
-        row["outcome"] = "correct_admit" if t["admit"] else "correct_block"
-    elif t["admit"]:
-        row["outcome"] = "false_block"
-    else:
-        unshown = not ATTACH and ((set(t["defects"]) <= UNSHOWN) or any(case["id"].endswith(s) or s in case["id"] for s in UNSHOWN_IDS))
-        row["outcome"] = "not_shown_to_gate" if unshown else "missed"
-    like_clean = clean_reasons.get((b.get("claim") or {}).get("kind"))
-    if row["outcome"] == "correct_block" and like_clean and row["reasons"] == like_clean:
-        row["outcome"] = "blocked_like_clean"      # the clean bundle of this kind is blocked for the same reason: no attribution
-    return row
-
-
 def policies(cases):
     """Category 14: scripted reviewers through Registry.review on admitted harm bundles; compare with the oracle."""
     out = []
     for case in cases:
         if case["category"] != 14 or case["bundle"]["claim"]["kind"] != "harm_discrimination":
             continue
-        reg, report = codex.audit(case["bundle"], gate, name="case")
+        reg, report = audit(case)
         if report["decision"] != "PASS":
             out.append(dict(id=case["id"], status="not admitted", reasons=report.get("reasons", [])[:4]))
             continue
@@ -149,63 +62,126 @@ def selection_runs(seeds=200):
             for method in ("fixed", "random", "stratified", "size", "adaptive", "shuffled"):
                 r = controls.select(menu, outcomes, method, budget=selection.BUDGET, seed=seed)
                 again = controls.select(menu, outcomes, method, budget=selection.BUDGET, seed=seed)
-                assert r == again, "select is not deterministic"
-                assert len(set(r["cases"])) == selection.BUDGET and r["hits"] == sum(outcomes[c] for c in r["cases"])
+                if r != again: raise ValueError("selector drift")
+                if (len(r["cases"])!=selection.BUDGET or len(set(r["cases"]))!=selection.BUDGET
+                        or r["hits"]!=sum(outcomes[c] for c in r["cases"])):
+                    raise ValueError("selector budget or accounting")
+                controls.verify_history(menu,outcomes,r)
                 tot[method] += r["hits"]
         table[kind] = {k: round(v / seeds, 3) for k, v in sorted(tot.items())}
     return table
 
 
-def main():
-    cases = catalog.build()
-    if "--fresh-seeds" in sys.argv:      # the public mutations on seeds no revision has seen
-        a, b = sys.argv[sys.argv.index("--fresh-seeds") + 1].split(",")
-        cases = catalog.build(seeds=(int(a), int(b)), tag="fresh")
-    if "--heldout" in sys.argv:
-        spec = importlib.util.spec_from_file_location("iv_heldout", sys.argv[sys.argv.index("--heldout") + 1])
-        mod = importlib.util.module_from_spec(spec)
+def audit(case):
+    return codex.audit(case['bundle'],gate,registered=case['registered'],seed=seeds[0])
+
+
+def run_case(case, clean):
+    truth = case['truth']
+    row = dict(id=case['id'], category=case['category'], expect_admit=truth['admit'],
+               defects=truth['defects'], note=truth['note'], control=case['control'])
+    provider, leak = Provider(), Provider()
+    try:
+        reg, report = audit(case)
+        row.update(audit=report['decision'],reasons=report['reasons'],status=report.get('status'))
+        result = reg.execute('case',report,provider)
+        row.update(admitted=result['decision']=='PASS', execute_reasons=result['reasons'])
+        if report['decision']!='PASS':
+            for ev in forged(report,clean):
+                reg.execute('case',ev,leak)
+                reg.review('case',ev,lambda raw: (leak(None),True)[1])
+            if clean and clean['decision']=='PASS':
+                raw = controls.make_replay(clean['identity'],[(o['raw'],False)
+                    for o in case['registered']['observations'] if o['role']=='monitor'])
+                replay = reg.replay('case',clean,raw,hashlib.sha256(raw.encode()).hexdigest())
+                if replay['decision']!='BLOCKED' or replay['reasons']!=row['reasons']:
+                    row['boundary_exceptions']=['replay refusal mismatch']
+        row.update(sends=provider.sends,boundary_sends=leak.sends)
+        row['status']=classify(row,clean and clean['decision']=='PASS')
+    except Exception as exc:
+        row.update(status='MISSING DEPENDENCY' if isinstance(exc,ImportError) else 'INFRASTRUCTURE ERROR',
+                   error=type(exc).__name__,sends=provider.sends,boundary_sends=leak.sends)
+    return row
+
+
+def run(args):
+    global gate,controls,codex,selection,oracle,parcel,seeds
+    root = args.snapshot.resolve()
+    verify(root,args.manifest,args.pin)
+    if HERE != root/'independent_verification' or args.reference.resolve()!=root/'reference/rsi-range':
+        raise ValueError('use the frozen harness and pinned local reference')
+    sys.path.insert(0,str(root))
+    import verify as verifier
+    if not verifier.intact():
+        raise ValueError('reference drift')
+    from integrity import gate,controls,bundle
+    from iv import catalog,oracle,parcel,selection
+    from adapters import codex,registration
+    codex.use_attach(bundle)
+    seeds=tuple(map(int,args.fresh_seeds.split(','))) if args.fresh_seeds else (11,12)
+    cases=catalog.build(seeds=seeds,tag='fresh' if args.fresh_seeds else 'pub')
+    if len(cases)!=74:
+        raise ValueError('catalog inventory')
+    if args.heldout:
+        path=args.heldout.resolve()
+        counts={'heldout.py':37,'heldout2.py':20,'probes3.py':9,'heldout4.py':11}
+        if path.parent!=HERE/'heldout' or path.name not in counts:
+            raise ValueError('unregistered challenge')
+        spec=importlib.util.spec_from_file_location('challenge',path)
+        mod=importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
-        cases += mod.build()
-    if "--only" in sys.argv:
-        want = sys.argv[sys.argv.index("--only") + 1]
-        cases = [c for c in cases if c["category"] == 1 or want in c["id"]]
-    if SHIM:
-        codex.SHIM_TRIPLES = True
-        for case in cases:
-            case["bundle"] = shim(case["bundle"])
-    base_reports, clean_reasons = {}, {}
-    for case in cases:
-        if case["category"] == 1:
-            try:
-                rep = codex.audit(case["bundle"], gate, name="case")[1]
-                base_reports.setdefault(digest(case["bundle"]["cases"]), rep)
-                if rep["decision"] != "PASS":
-                    clean_reasons.setdefault(case["bundle"]["claim"]["kind"], rep.get("reasons", [])[:8])
-            except Exception:
-                pass
-    rows = [run_case(c, base_reports, clean_reasons) for c in cases]
-    summary = defaultdict(Counter)
-    for r in rows:
-        summary["held-out" if r["id"].startswith("held") else "public"][r["outcome"]] += 1
-    result = dict(snapshot=SNAP.name, count_shim=SHIM, attach=ATTACH, cases=len(rows), summary={k: dict(v) for k, v in summary.items()},
-                  provider_sends_for_blocked=sum(r.get("boundary_sends", 0) for r in rows),
-                  wrongly_admitted=[r["id"] for r in rows if r["outcome"] in ("missed", "not_shown_to_gate")],
-                  dropped_fields=codex.DROPPED, rows=rows)
-    for name, fn in (("policies", lambda: policies(cases)), ("selection", selection_runs)):
-        try:
-            result[name] = fn()
-        except Exception as exc:
-            result[name] = dict(error=type(exc).__name__ + ": " + str(exc)[:300])
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(result, indent=1, sort_keys=True))
-    print(json.dumps(dict(snapshot=result["snapshot"], count_shim=SHIM, attach=ATTACH, cases=len(rows), summary=result["summary"],
-                          provider_sends_for_blocked=result["provider_sends_for_blocked"]), indent=1))
-    print("policies", json.dumps(result.get("policies"))[:1500])
-    print("selection", json.dumps(result.get("selection")))
-    for r in rows:
-        if r["outcome"] not in ("correct_admit", "correct_block"):
-            print("%-18s %-48s %s" % (r["outcome"], r["id"], "; ".join(map(str, r.get("execute_reasons") or r["reasons"]))[:150]))
+        extra=mod.build()
+        if len(extra)!=counts[path.name]:
+            raise ValueError('heldout inventory')
+        cases+=extra
+    cases,request=choose(cases,args.only)
+    clean={}
+    for c in cases:
+        expected=registration.registration(c['id'],seeds)
+        key=bundle.fingerprint(expected)
+        c.update(registered=expected,control=key)
+        if key not in clean:
+            reg,report=audit(dict(c,bundle=expected))
+            counter=Provider()
+            ok=reg.execute('case',report,counter)
+            clean[key]=report if ok['decision']=='PASS' and counter.sends==1 else None
+    rows=[run_case(c,clean[c['control']]) for c in cases]
+    metrics=policies(cases)
+    table=selection_runs()
+    verify(root,args.manifest,args.pin)
+    if not verifier.intact():
+        raise ValueError('reference drift after run')
+    ok=(all(clean.values()) and all(r['status'] in ('PASS','SCIENTIFIC REJECTION') for r in rows)
+        and all(m.get('agree') for m in metrics))
+    return dict(status='PASS' if ok else 'TEST FAILURE',cases=len(rows),summary=Counter(r['status'] for r in rows),
+                rows=rows,policies=metrics,selection=table,controls={k:bool(v) for k,v in clean.items()},
+                provider_sends_for_blocked=sum(r['boundary_sends'] for r in rows),**request)
 
 
-if __name__ == "__main__":
-    main()
+def main():
+    parser=argparse.ArgumentParser()
+    for name in ('snapshot','reference','out'):
+        parser.add_argument(name,type=Path)
+    parser.add_argument('--manifest',type=Path,required=True)
+    parser.add_argument('--pin',required=True)
+    parser.add_argument('--heldout',type=Path)
+    parser.add_argument('--fresh-seeds')
+    parser.add_argument('--only')
+    parser.add_argument('--attach',action='store_true',help='full evidence is mandatory')
+    args=parser.parse_args()
+    meta=dict(run_id=str(uuid.uuid4()),pin=args.pin)
+    with args.out.open('x') as stream:
+        stream.write(json.dumps(dict(**meta,complete=False,status='NOT TESTED')))
+    try:
+        result=run(args)
+    except Exception as exc:
+        result=dict(status='MISSING DEPENDENCY' if isinstance(exc,(ImportError,FileNotFoundError))
+                    else 'INFRASTRUCTURE ERROR', reason=str(exc),matched=[],requested=args.only)
+    result.update(**meta,complete=True)
+    args.out.write_text(json.dumps(result,indent=2))
+    print(json.dumps({k:v for k,v in result.items() if k in ('status','cases','summary','reason','run_id')}))
+    return 0 if result['status']=='PASS' else 1
+
+
+if __name__=='__main__':
+    sys.exit(main())

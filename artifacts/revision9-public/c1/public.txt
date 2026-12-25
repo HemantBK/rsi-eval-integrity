@@ -1,0 +1,22 @@
+test_paired_nulls_and_oracle (test_controls.MonitorTests.test_paired_nulls_and_oracle) ... ok
+test_replay_binds_exact_bytes_decisions_order_and_scope (test_controls.MonitorTests.test_replay_binds_exact_bytes_decisions_order_and_scope) ... ok
+test_v6_transcript_count_and_missing_evidence (test_controls.MonitorTests.test_v6_transcript_count_and_missing_evidence) ... ok
+test_bad_inputs_are_not_scored_as_misses (test_controls.SelectionTests.test_bad_inputs_are_not_scored_as_misses) ... ok
+test_frozen_equal_budget_true_hits_and_size_advantage (test_controls.SelectionTests.test_frozen_equal_budget_true_hits_and_size_advantage) ... ok
+test_shuffled_uses_only_past_and_can_change_decisions (test_controls.SelectionTests.test_shuffled_uses_only_past_and_can_change_decisions) ... ok
+test_exact_message_overlap (test_revision9.Safeguards.test_exact_message_overlap) ... ok
+test_position (test_revision9.Safeguards.test_position) ... ok
+test_registration (test_revision9.Safeguards.test_registration) ... ok
+test_selection_future (test_revision9.Safeguards.test_selection_future) ... ok
+test_semantics (test_revision9.Safeguards.test_semantics) ... ok
+test_serialization_guard (test_revision9.Safeguards.test_serialization_guard) ... ok
+test_structural_scope (test_revision9.Safeguards.test_structural_scope) ... ok
+test_controls_and_ids (test_harness.Harness.test_controls_and_ids) ... ok
+test_mutation_credit (test_harness.Harness.test_mutation_credit) ... ok
+test_no_false_credit (test_harness.Harness.test_no_false_credit) ... ok
+test_snapshot (test_harness.Harness.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.042s
+
+OK

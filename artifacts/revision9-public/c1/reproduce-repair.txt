@@ -1,0 +1,22 @@
+E
+======================================================================
+ERROR: test_existing_output_preserved (test_repair.RepairTests.test_existing_output_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<export>/tests/test_repair.py", line 141, in test_existing_output_preserved
+    result=self.check()
+  File "<export>/tests/test_repair.py", line 51, in check
+    return repair(fixture(self.name, **kw), self.original, self.folder,
+                  independent=callback, partition=partition)
+  File "<export>/src/integrity/repair.py", line 46, in repair
+    out.mkdir(mode=0o700, parents=True, exist_ok=False)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<stdlib>/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '<scratch>/verification'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)

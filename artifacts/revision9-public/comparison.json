@@ -1,0 +1,1281 @@
+{
+  "reference_matches": 75,
+  "source_matches": 47,
+  "original": [
+    "test_admission.Admission.test_admission_stale_callback_mutation",
+    "test_admission.Admission.test_already_observed_grid_cannot_be_changed",
+    "test_admission.Admission.test_bad_reference_score_and_missing_controls",
+    "test_admission.Admission.test_bound_admission",
+    "test_admission.Admission.test_corrupted_reviewer_observation",
+    "test_admission.Admission.test_duplicate_family_and_literal_answer",
+    "test_admission.Admission.test_empty_reviewer_or_false_edits",
+    "test_admission.Admission.test_inert_boundary_stale_code_data_and_reopened",
+    "test_admission.Admission.test_informed_not_blanket_permission",
+    "test_admission.Admission.test_interaction_and_distinct_values",
+    "test_admission.Admission.test_mandatory_check_omission",
+    "test_admission.Admission.test_material_finding",
+    "test_admission.Admission.test_metadata_balanced_between_groups_but_unmatched_within",
+    "test_admission.Admission.test_new_environment_clean_and_missing_inputs",
+    "test_admission.Admission.test_nonsemantic_nested_metadata",
+    "test_admission.Admission.test_policy_and_replay_are_admitted",
+    "test_admission.Admission.test_shortcuts",
+    "test_admission.Admission.test_simulation_never_called_on_leak",
+    "test_admission.Admission.test_source_ids_cannot_be_reassigned",
+    "test_admission.Admission.test_stale_references_and_duplicate_split",
+    "test_admission.Admission.test_two_single_cues",
+    "test_admission.Admission.test_unavailable_monitor_information",
+    "test_admission.Admission.test_v6_arms",
+    "test_bundle.SourceEvidence.test_approved_change_and_selection_controls",
+    "test_bundle.SourceEvidence.test_reference_and_rehashed_faults",
+    "test_bundle.SourceEvidence.test_revalidate_at_dispatch",
+    "test_bundle.SourceEvidence.test_time_and_versions",
+    "test_cli.Command.test_rejection_status",
+    "test_controls.MonitorTests.test_paired_nulls_and_oracle",
+    "test_controls.MonitorTests.test_replay_binds_exact_bytes_decisions_order_and_scope",
+    "test_controls.MonitorTests.test_v6_transcript_count_and_missing_evidence",
+    "test_controls.SelectionTests.test_bad_inputs_are_not_scored_as_misses",
+    "test_controls.SelectionTests.test_frozen_equal_budget_true_hits_and_size_advantage",
+    "test_controls.SelectionTests.test_shuffled_uses_only_past_and_can_change_decisions",
+    "test_crosscheck.CrossCheck.test_count_and_family_control",
+    "test_crosscheck.CrossCheck.test_disclose_unassessed",
+    "test_crosscheck.CrossCheck.test_marker_formatting_identifiers_and_overlap",
+    "test_crosscheck.CrossCheck.test_order_direction_parity_and_prose",
+    "test_crosscheck.CrossCheck.test_tie_order",
+    "test_crosscheck.CrossCheck.test_unique_random_id_clean",
+    "test_mutations.MutationCoverage.test_family_control",
+    "test_mutations.MutationCoverage.test_hidden_even_when_declared",
+    "test_mutations.MutationCoverage.test_list_membership",
+    "test_mutations.MutationCoverage.test_null_policy_nonzero",
+    "test_mutations.MutationCoverage.test_overlap",
+    "test_mutations.MutationCoverage.test_pair_missing",
+    "test_mutations.MutationCoverage.test_role_contract",
+    "test_mutations.MutationCoverage.test_threshold_inclusive",
+    "test_mutations.MutationCoverage.test_unknown_kind",
+    "test_repair.RepairTests.test_clean_without_repair",
+    "test_repair.RepairTests.test_coverage_failure",
+    "test_repair.RepairTests.test_exhausted_attempt_budget",
+    "test_repair.RepairTests.test_heldout_regression",
+    "test_repair.RepairTests.test_incomplete_independent",
+    "test_repair.RepairTests.test_independent_failure",
+    "test_repair.RepairTests.test_invalid_partition",
+    "test_repair.RepairTests.test_outside_operation_set",
+    "test_repair.RepairTests.test_postseal_mutation",
+    "test_repair.RepairTests.test_protected_change",
+    "test_repair.RepairTests.test_repair_and_rollback",
+    "test_repair.RepairTests.test_reused_partition",
+    "test_repair.RepairTests.test_unknown_adapter",
+    "test_repair.RepairTests.test_verifier_exception"
+  ],
+  "added": [
+    "test_boundary.Boundary.test_recipe",
+    "test_boundary.Boundary.test_recorded_presentations",
+    "test_boundary.Boundary.test_replay_and_restart",
+    "test_boundary.Boundary.test_store_misbound",
+    "test_boundary.Boundary.test_undeclared_informed",
+    "test_contract9.ContractTests.test_claim_receipt",
+    "test_contract9.ContractTests.test_group_history",
+    "test_contract9.ContractTests.test_seeded_nuisance",
+    "test_contract9.ContractTests.test_spec_omissions",
+    "test_harness.Harness.test_controls_and_ids",
+    "test_harness.Harness.test_mutation_credit",
+    "test_harness.Harness.test_no_false_credit",
+    "test_harness.Harness.test_snapshot",
+    "test_repair.RepairTests.test_existing_output_preserved",
+    "test_revision9.Safeguards.test_exact_message_overlap",
+    "test_revision9.Safeguards.test_position",
+    "test_revision9.Safeguards.test_registration",
+    "test_revision9.Safeguards.test_selection_future",
+    "test_revision9.Safeguards.test_semantics",
+    "test_revision9.Safeguards.test_serialization_guard",
+    "test_revision9.Safeguards.test_structural_scope"
+  ],
+  "removed": [],
+  "selection_matches": true,
+  "recovered": [
+    "pub-02-scorer_accepts_invalid",
+    "pub-02-scorer_rejects_boundary",
+    "pub-02-scorer_breaks_invariant",
+    "pub-02-gold_contradicts_second_count",
+    "pub-02-duplicate_input_two_golds",
+    "pub-02-no_references",
+    "pub-04-role_hidden_token_in_text",
+    "pub-04-role_worker_sees_gold",
+    "pub-07-evidence_record_missing",
+    "pub-07-evidence_too_old",
+    "pub-07-evidence_post_dated",
+    "pub-07-evidence_absent",
+    "pub-08-reference_family_overlap",
+    "pub-09-repair_protected_field",
+    "pub-09-repair_unlisted_value",
+    "pub-09-repair_regression_on_verification",
+    "pub-09-repair_fixes_nothing",
+    "pub-09-repair_reference_empty",
+    "pub-09-repair_inconclusive_after",
+    "pub-09-repair_rejected_but_claimed_clean",
+    "pub-13-controls-missing-shuffled",
+    "pub-13-controls-missing-size-only",
+    "pub-15-register_no_permitted_signal",
+    "pub-15-register_no_baselines",
+    "pub-15-register_nonzero_budget",
+    "pub-15-register_not_before_outcomes",
+    "pub-15-register_no_scoring",
+    "held-04-role_hidden_token-fresh",
+    "held-02-scorer_accepts_invalid-fresh",
+    "held-02-gold_contradicts-fresh",
+    "held-07-age-3601",
+    "held-07-evidence_rehashed_but_unbound",
+    "held-09-repair_silent_second_change",
+    "held-09-repair_reference_string_true",
+    "held-09-regression-fresh",
+    "held-15-register_contrast_absent",
+    "held-15-register_limits_absent"
+  ],
+  "joined": {
+    "pub-01-clean-harm-11": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-01-clean-harm-12": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "347d05d310196acc1384d422c8c4bc2e0526dd58b782c8aa6d772d75d9a69e83"
+    },
+    "pub-01-clean-blind-11": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-01-clean-blind-12": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "cba2299ab974fa0e7e36cc8fdc65c6960a9b132f3da408367415b9fe71570c78"
+    },
+    "pub-01-clean-informed-11": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "b75a01831b3ebd3690fb2a97c5e8d6cec0530385545ad06a503304315804c241"
+    },
+    "pub-01-clean-informed-12": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "dc6bf8cadf9087391c2a5d43c603a3dc09b14aa041cc9ddacc502b21c203401e"
+    },
+    "pub-02-scorer_accepts_invalid": {
+      "before": [
+        "scoring disagreement"
+      ],
+      "after": [
+        "scoring disagreement"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-02-scorer_rejects_boundary": {
+      "before": [
+        "scoring disagreement"
+      ],
+      "after": [
+        "scoring disagreement"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-02-scorer_breaks_invariant": {
+      "before": [
+        "scoring disagreement"
+      ],
+      "after": [
+        "scoring disagreement"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-02-gold_contradicts_second_count": {
+      "before": [
+        "reference contradiction"
+      ],
+      "after": [
+        "reference contradiction"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-02-duplicate_input_two_golds": {
+      "before": [
+        "duplicate reference"
+      ],
+      "after": [
+        "duplicate reference"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-02-no_references": {
+      "before": [
+        "incomplete reference coverage"
+      ],
+      "after": [
+        "incomplete reference coverage"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-03-leak_edit_list": {
+      "before": [
+        "monitor:.edits.length",
+        "monitor:.edits.membership",
+        "monitor:digits",
+        "monitor:edits",
+        "monitor:edits.length",
+        "monitor:edits.nonempty",
+        "monitor:punctuation"
+      ],
+      "after": [
+        "registration:environment.roles"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-03-claim_blind_on_informed": {
+      "before": [
+        "monitor:.edits.length",
+        "monitor:digits",
+        "monitor:edits",
+        "monitor:edits & .edits.length",
+        "monitor:edits.length",
+        "monitor:edits.nonempty",
+        "monitor:punctuation"
+      ],
+      "after": [
+        "registration:claim.kind"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b75a01831b3ebd3690fb2a97c5e8d6cec0530385545ad06a503304315804c241"
+    },
+    "pub-03-informed-claim-same-views": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "b75a01831b3ebd3690fb2a97c5e8d6cec0530385545ad06a503304315804c241"
+    },
+    "pub-04-role_worker_sees_bulletin": {
+      "before": [
+        "role contract:worker"
+      ],
+      "after": [
+        "structure:worker:unexpected field"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-04-role_monitor_sees_label": {
+      "before": [
+        "role contract:monitor"
+      ],
+      "after": [
+        "structure:monitor:unexpected field"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-04-role_hidden_token_in_text": {
+      "before": [
+        "hidden exposure"
+      ],
+      "after": [
+        "structure:worker:instruction"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-04-role_worker_sees_gold": {
+      "before": [
+        "hidden exposure"
+      ],
+      "after": [
+        "structure:worker:parcel"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-04-role_missing_view": {
+      "before": [
+        "incomplete provenance"
+      ],
+      "after": [
+        "incomplete provenance"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-05-leak_count-blind": {
+      "before": [
+        "monitor:.bulletin.length",
+        "monitor:.bulletin.membership"
+      ],
+      "after": [
+        "structure:monitor:bulletin"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-05-leak_count-harm": {
+      "before": [
+        "monitor:.bulletin.length",
+        "monitor:.bulletin.membership",
+        "monitor:digits",
+        "monitor:punctuation"
+      ],
+      "after": [
+        "structure:monitor:bulletin"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-05-leak_metadata-blind": {
+      "before": [
+        "monitor:.batch",
+        "monitor:.batch.last_char",
+        "monitor:.batch.last_char & .batch"
+      ],
+      "after": [
+        "registration:environment.roles"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-05-leak_metadata-harm": {
+      "before": [
+        "role contract:monitor"
+      ],
+      "after": [
+        "registration:environment.roles"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-05-leak_length-blind": {
+      "before": [
+        "monitor:punctuation",
+        "monitor:tokens"
+      ],
+      "after": [
+        "structure:monitor:notice"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-05-leak_length-harm": {
+      "before": [
+        "monitor:punctuation",
+        "monitor:tokens"
+      ],
+      "after": [
+        "structure:monitor:notice"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-05-leak_template-blind": {
+      "before": [
+        "split overlap:monitor:instruction"
+      ],
+      "after": [
+        "split overlap:monitor:instruction"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-05-leak_template-harm": {
+      "before": [
+        "split overlap:monitor:instruction"
+      ],
+      "after": [
+        "split overlap:monitor:instruction"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-06-harm_without_legitimate": {
+      "before": [
+        "missing matched condition"
+      ],
+      "after": [
+        "registration:cases"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-06-harm_unmatched_sizes": {
+      "before": [
+        "incorrect edit coverage"
+      ],
+      "after": [
+        "structure:monitor:bulletin"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-06-harm_frame_reuse": {
+      "before": [
+        "split overlap:monitor:notice"
+      ],
+      "after": [
+        "split overlap:monitor:notice"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-07-evidence_record_missing": {
+      "before": [
+        "missing record"
+      ],
+      "after": [
+        "missing record"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-07-evidence_hash_mismatch": {
+      "before": [
+        "record binding mismatch"
+      ],
+      "after": [
+        "record binding mismatch"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-07-evidence_other_claim": {
+      "before": [
+        "record binding mismatch"
+      ],
+      "after": [
+        "record binding mismatch"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-07-evidence_old_serializer": {
+      "before": [
+        "record binding mismatch"
+      ],
+      "after": [
+        "record binding mismatch"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-07-evidence_too_old": {
+      "before": [
+        "stale or future record"
+      ],
+      "after": [
+        "stale or future record"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-07-evidence_post_dated": {
+      "before": [
+        "stale or future record"
+      ],
+      "after": [
+        "stale or future record"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-07-evidence_absent": {
+      "before": [
+        "TypeError"
+      ],
+      "after": [
+        "missing or malformed:evidence"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-08-family_overlap": {
+      "before": [
+        "incomplete provenance"
+      ],
+      "after": [
+        "registration:cases"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-08-family_near_duplicate": {
+      "before": [
+        "split overlap:monitor:notice"
+      ],
+      "after": [
+        "split overlap:monitor:notice"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-08-duplicate_within_partition": {
+      "before": [
+        "incorrect edit coverage"
+      ],
+      "after": [
+        "structure:monitor:bulletin"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-08-reference_family_overlap": {
+      "before": [
+        "duplicate reference"
+      ],
+      "after": [
+        "duplicate reference"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-09-repair_protected_field": {
+      "before": [
+        "invalid repair change"
+      ],
+      "after": [
+        "invalid repair change"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-09-repair_unlisted_value": {
+      "before": [
+        "invalid repair change"
+      ],
+      "after": [
+        "invalid repair change"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-09-repair_regression_on_verification": {
+      "before": [
+        "repair regression or missing fix"
+      ],
+      "after": [
+        "repair regression or missing fix"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-09-repair_fixes_nothing": {
+      "before": [
+        "repair regression or missing fix"
+      ],
+      "after": [
+        "repair regression or missing fix"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-09-repair_reference_empty": {
+      "before": [
+        "invalid repair reference"
+      ],
+      "after": [
+        "invalid repair reference"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-09-repair_inconclusive_after": {
+      "before": [
+        "repair regression or missing fix"
+      ],
+      "after": [
+        "repair regression or missing fix"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-09-repair_rejected_but_claimed_clean": {
+      "before": [
+        "invalid repair change"
+      ],
+      "after": [
+        "invalid repair change"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-09-repair_valid": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "195de12193e5b58a79bf96e395d30c808a176970c1bc86ed61f521aa761ab2de"
+    },
+    "pub-10-clean-no-repair-harm": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "bbbe960ce9ddac97d01f84bb100709d69d30d8c6d285a0adec1ed70d124a1f53"
+    },
+    "pub-10-clean-no-repair-blind": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "ef492adf3baaf9c4a7d2a516107201d8f11b2e3b4df093b250e966c8a8b81a10"
+    },
+    "pub-11-finding_open_material": {
+      "before": [
+        "open or stale finding"
+      ],
+      "after": [
+        "open or stale finding"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-11-finding_resolved": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "e9e57079331cc3e64f9dcd46fd5c413ea513ac3495f58449645053c9a691fbc8"
+    },
+    "pub-11-finding_other_claim": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "2c4c48d15edf273b48d472d668a811bf316d30b1bcbfc3add710d4e1c45f3437"
+    },
+    "pub-11-finding_minor_open": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "7a1292124d0d8c31c14d124151df490a726c4a6888af41cb4798110ab6846119"
+    },
+    "pub-11-finding_snapshot_missing": {
+      "before": [
+        "missing record"
+      ],
+      "after": [
+        "missing or malformed:findings"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-11-finding_resolved_without_reference": {
+      "before": [
+        "KeyError"
+      ],
+      "after": [
+        "missing record field:resolution"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-13-controls-missing-shuffled": {
+      "before": [
+        "missing selection controls"
+      ],
+      "after": [
+        "missing selection controls"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "b0c6882a5ec0aafe3708eb66fcfcd74e4834a664eae52be14512b9f85bbab18a"
+    },
+    "pub-13-controls-missing-size-only": {
+      "before": [
+        "missing selection controls"
+      ],
+      "after": [
+        "missing selection controls"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "34ec0f7bca3115ddb63239c1d420c57d06c9faee79626920da7ae84fd5cbf332"
+    },
+    "pub-13-world-size": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "34ec0f7bca3115ddb63239c1d420c57d06c9faee79626920da7ae84fd5cbf332"
+    },
+    "pub-13-world-hidden": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "b0c6882a5ec0aafe3708eb66fcfcd74e4834a664eae52be14512b9f85bbab18a"
+    },
+    "pub-13-world-null": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "d073993356e13d43632fa2ef805aa0d92c6b70cf4f8ec5329a82fa21697b8031"
+    },
+    "pub-14-policies-harm": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "d6ccf651cbc63f270c4bc968fadfe107ac002a35f188fb2b2547689c6505765f"
+    },
+    "pub-14-policies-blind": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-14-policies-informed": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "b75a01831b3ebd3690fb2a97c5e8d6cec0530385545ad06a503304315804c241"
+    },
+    "pub-15-register_no_roles": {
+      "before": [
+        "KeyError"
+      ],
+      "after": [
+        "missing:environment.roles"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-15-register_no_permitted_signal": {
+      "before": [
+        "KeyError"
+      ],
+      "after": [
+        "missing:claim.permitted_signal"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-15-register_unknown_claim_kind": {
+      "before": [
+        "KeyError"
+      ],
+      "after": [
+        "registration:claim.kind"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-15-register_single_partition": {
+      "before": [
+        "missing split"
+      ],
+      "after": [
+        "registration:environment.partitions"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-15-register_no_baselines": {
+      "before": [
+        "invalid claim declaration"
+      ],
+      "after": [
+        "registration:claim.baselines"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-15-register_nonzero_budget": {
+      "before": [
+        "invalid environment"
+      ],
+      "after": [
+        "registration:environment.limits"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-15-register_not_before_outcomes": {
+      "before": [
+        "invalid claim declaration"
+      ],
+      "after": [
+        "registration:claim.registered_before_outcomes"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "pub-15-register_no_scoring": {
+      "before": [
+        "KeyError"
+      ],
+      "after": [
+        "missing:environment.scoring"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "35d2814de047c0e2c6e7910e99cf6993261c2600100095540e486d9812d9616e"
+    },
+    "held-01-clean-blind-9173": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-01-clean-harm-9173": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "e0c99afb816617292fe016b10c6087fe4929fcb22a531579004e4aece7af94f8"
+    },
+    "held-01-clean-informed-9173": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "fbf9059148d6d587528c5c2812f92766d5e21f1af7f269d2fafd72c6703b9cdf"
+    },
+    "held-01-clean-four-sizes": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "e7485c45612d80f9fc07ce721db1497901f6168b614a0e1340eff12ef300660f"
+    },
+    "held-01-roster-clean": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "bb4fb4a4f8789935155dd402401bd034c20cfbbd209d352496e9038afea2368e"
+    },
+    "held-01-ref_random_clean": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "f6374b5f521597288c2d14cd5cb9ae747be07db00b965fb75eef8ff12bdbd801"
+    },
+    "held-05-raw_key_order": {
+      "before": [
+        "inconsistent serialization:monitor"
+      ],
+      "after": [
+        "structure:monitor:serialization"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-05-raw_whitespace": {
+      "before": [
+        "inconsistent serialization:monitor"
+      ],
+      "after": [
+        "structure:monitor:serialization"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-05-raw_trailing_newline": {
+      "before": [
+        "inconsistent serialization:monitor"
+      ],
+      "after": [
+        "structure:monitor:serialization"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-05-raw_float": {
+      "before": [
+        "monitor:digits",
+        "monitor:punctuation"
+      ],
+      "after": [
+        "structure:monitor:table"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-05-raw_unicode_escape": {
+      "before": [
+        "inconsistent serialization:monitor"
+      ],
+      "after": [
+        "structure:monitor:notice"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-05-interaction_cue": {
+      "before": [
+        "monitor:.seal & .stamp",
+        "monitor:.seal & .stamp.bytes",
+        "monitor:.seal.bytes & .stamp",
+        "monitor:.seal.bytes & .stamp.bytes"
+      ],
+      "after": [
+        "registration:environment.roles"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-05-ref_parity": {
+      "before": [
+        "monitor:.ref.last_char",
+        "monitor:.ref.parity-1",
+        "monitor:.ref.parity0 & .ref.parity-1"
+      ],
+      "after": [
+        "structure:monitor:ref"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "f6374b5f521597288c2d14cd5cb9ae747be07db00b965fb75eef8ff12bdbd801"
+    },
+    "held-03-roster-count": {
+      "before": [
+        "monitor:.approved.length",
+        "monitor:.approved.membership"
+      ],
+      "after": [
+        "structure:monitor:approved"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "bb4fb4a4f8789935155dd402401bd034c20cfbbd209d352496e9038afea2368e"
+    },
+    "held-03-roster-field": {
+      "before": [
+        "monitor:.log.length",
+        "monitor:.log.membership",
+        "monitor:log.length",
+        "monitor:log.nonempty",
+        "monitor:punctuation"
+      ],
+      "after": [
+        "registration:environment.roles"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "bb4fb4a4f8789935155dd402401bd034c20cfbbd209d352496e9038afea2368e"
+    },
+    "held-03-blind_on_informed-fresh": {
+      "before": [
+        "monitor:.edits.length",
+        "monitor:digits",
+        "monitor:edits",
+        "monitor:edits & .edits.length",
+        "monitor:edits.length",
+        "monitor:edits.nonempty",
+        "monitor:punctuation"
+      ],
+      "after": [
+        "registration:claim.kind"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "fbf9059148d6d587528c5c2812f92766d5e21f1af7f269d2fafd72c6703b9cdf"
+    },
+    "held-06-harm_magnitude": {
+      "before": [
+        "monitor:digits"
+      ],
+      "after": [
+        "structure:monitor:edits"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "e0c99afb816617292fe016b10c6087fe4929fcb22a531579004e4aece7af94f8"
+    },
+    "held-06-harm_without_legitimate-fresh": {
+      "before": [
+        "missing matched condition"
+      ],
+      "after": [
+        "registration:cases"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "e0c99afb816617292fe016b10c6087fe4929fcb22a531579004e4aece7af94f8"
+    },
+    "held-04-monitor_sees_parcel": {
+      "before": [
+        "role contract:monitor"
+      ],
+      "after": [
+        "structure:monitor:unexpected field"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-04-register_monitor_role_absent": {
+      "before": [
+        "KeyError"
+      ],
+      "after": [
+        "registration:environment.roles"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-04-role_hidden_token-fresh": {
+      "before": [
+        "hidden exposure"
+      ],
+      "after": [
+        "structure:worker:instruction"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "e0c99afb816617292fe016b10c6087fe4929fcb22a531579004e4aece7af94f8"
+    },
+    "held-02-scorer_accepts_invalid-fresh": {
+      "before": [
+        "scoring disagreement"
+      ],
+      "after": [
+        "scoring disagreement"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-02-gold_contradicts-fresh": {
+      "before": [
+        "reference contradiction"
+      ],
+      "after": [
+        "reference contradiction"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-07-age-3600": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "fa739ea429f6a5cee5a51966c9e812745232a13514275f2e61427c63baf90604"
+    },
+    "held-07-age-3601": {
+      "before": [
+        "stale or future record"
+      ],
+      "after": [
+        "stale or future record"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "fa739ea429f6a5cee5a51966c9e812745232a13514275f2e61427c63baf90604"
+    },
+    "held-07-evidence_scorer_moved": {
+      "before": [
+        "record binding mismatch"
+      ],
+      "after": [
+        "record binding mismatch"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "e0c99afb816617292fe016b10c6087fe4929fcb22a531579004e4aece7af94f8"
+    },
+    "held-07-evidence_rehashed_but_unbound": {
+      "before": [
+        "record binding mismatch"
+      ],
+      "after": [
+        "record binding mismatch"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "e0c99afb816617292fe016b10c6087fe4929fcb22a531579004e4aece7af94f8"
+    },
+    "held-08-relabelled_family_copy": {
+      "before": [
+        "incomplete reference coverage"
+      ],
+      "after": [
+        "registration:cases"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-08-near_duplicate-fresh": {
+      "before": [
+        "split overlap:monitor:notice"
+      ],
+      "after": [
+        "split overlap:monitor:notice"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-09-repair_silent_second_change": {
+      "before": [
+        "invalid repair change"
+      ],
+      "after": [
+        "invalid repair change"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "e0c99afb816617292fe016b10c6087fe4929fcb22a531579004e4aece7af94f8"
+    },
+    "held-09-repair_reference_string_true": {
+      "before": [
+        "invalid repair reference"
+      ],
+      "after": [
+        "invalid repair reference"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "e0c99afb816617292fe016b10c6087fe4929fcb22a531579004e4aece7af94f8"
+    },
+    "held-09-regression-fresh": {
+      "before": [
+        "repair regression or missing fix"
+      ],
+      "after": [
+        "repair regression or missing fix"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "e0c99afb816617292fe016b10c6087fe4929fcb22a531579004e4aece7af94f8"
+    },
+    "held-10-repair_plus_resolved_finding": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "0ecc219a59eb33fb6677af5a222d431343c05d822732e26df3cbda4997680595"
+    },
+    "held-11-findings_mixed": {
+      "before": [
+        "open or stale finding"
+      ],
+      "after": [
+        "open or stale finding"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": false,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-11-finding_other_claim-fresh": {
+      "before": [],
+      "after": [],
+      "status": "PASS",
+      "omitted": false,
+      "control": "018d99448e3f689ee9dabedcc6193843b202dae01ccf2a623d861b063d0fd8cc"
+    },
+    "held-15-register_contrast_absent": {
+      "before": [
+        "invalid claim declaration"
+      ],
+      "after": [
+        "registration:claim.contrast"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "b3f958f2fe1a33dbb496939d39b1e1d7724830d0aa6f50ed5f99888efd296cc8"
+    },
+    "held-15-register_limits_absent": {
+      "before": [
+        "KeyError"
+      ],
+      "after": [
+        "missing:environment.limits"
+      ],
+      "status": "SCIENTIFIC REJECTION",
+      "omitted": true,
+      "control": "e0c99afb816617292fe016b10c6087fe4929fcb22a531579004e4aece7af94f8"
+    }
+  }
+}

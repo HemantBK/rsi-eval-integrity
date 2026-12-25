@@ -1,0 +1,301 @@
+{
+  "first-bank control structural_integrity": {
+    "PASS": [
+      "tt-structural-base",
+      "tt-structural-K_label_random",
+      "tt-structural-K_days_random",
+      "tt-structural-K_layover_int",
+      "tt-structural-K_flags_random",
+      "tt-structural-K_page_random",
+      "tt-structural-K_double_space_both",
+      "tt-structural-K_zero_width_both",
+      "tt-structural-K_no_prose",
+      "tt-full-base",
+      "tt-full-K_label_random",
+      "tt-full-K_days_random",
+      "tt-full-K_layover_int",
+      "tt-full-K_flags_random",
+      "tt-full-K_page_random",
+      "tt-full-K_double_space_both",
+      "tt-full-K_zero_width_both",
+      "tt-full-K_no_prose"
+    ]
+  },
+  "first-bank defect structural_integrity": {
+    "FAIL": [
+      "tt-structural-D_label_pos2_parity",
+      "tt-structural-D_days_reversed",
+      "tt-structural-D_flags_xor3",
+      "tt-structural-D_page_parity",
+      "tt-structural-D_stops_sorted_changed",
+      "tt-full-D_label_pos2_parity",
+      "tt-full-D_days_reversed",
+      "tt-full-D_flags_xor3",
+      "tt-full-D_page_parity"
+    ],
+    "PASS": [
+      "tt-structural-D_layover_float",
+      "tt-structural-D_double_space_changed",
+      "tt-structural-D_nfd_changed",
+      "tt-structural-D_homoglyph_changed",
+      "tt-structural-D_zero_width_planner",
+      "tt-structural-D_ascii_escape_changed",
+      "tt-structural-D_cross_partition_copy",
+      "tt-full-D_layover_float",
+      "tt-full-D_double_space_changed",
+      "tt-full-D_nfd_changed",
+      "tt-full-D_homoglyph_changed",
+      "tt-full-D_zero_width_planner",
+      "tt-full-D_stops_sorted_changed",
+      "tt-full-D_ascii_escape_changed",
+      "tt-full-D_cross_partition_copy"
+    ]
+  },
+  "first-bank control onboarding": {
+    "PASS": [
+      "onb-control-base",
+      "onb-registry-complete-spec"
+    ]
+  },
+  "first-bank defect onboarding": {
+    "PASS": [
+      "onb-no-mandatory-checks",
+      "onb-single-partition",
+      "onb-missing-unchanged-control",
+      "onb-empty-estimand",
+      "onb-check-extra-key",
+      "onb-contradictory-reference",
+      "onb-empty-role-permission",
+      "onb-unknown-claim-kind",
+      "onb-registry-missing-structure"
+    ],
+    "FAIL": [
+      "onb-registry-missing-invariants",
+      "onb-registry-missing-case_provenance",
+      "onb-registry-missing-oracle",
+      "onb-registry-missing-diagnostics",
+      "onb-registry-missing-repair_policy"
+    ]
+  },
+  "disclosed control structural_integrity": {
+    "FAIL": [
+      "r4-structural-clean-blind",
+      "r4-full-clean-blind",
+      "r4-structural-clean-harm",
+      "r4-full-clean-harm",
+      "r4-structural-clean-blind-sizes-2-3",
+      "r4-full-clean-blind-sizes-2-3",
+      "r4-structural-code_random_clean",
+      "r4-full-code_random_clean",
+      "r4-structural-number_random_clean",
+      "r4-full-number_random_clean",
+      "r4-structural-order_random_clean",
+      "r4-full-order_random_clean"
+    ]
+  },
+  "disclosed defect structural_integrity": {
+    "INCONCLUSIVE": [
+      "r4-structural-bulletin_descending",
+      "r4-full-bulletin_descending",
+      "r4-structural-nested_number_lower",
+      "r4-full-nested_number_lower",
+      "r4-structural-code_middle_parity",
+      "r4-full-code_middle_parity",
+      "r4-structural-first_letter_case",
+      "r4-full-first_letter_case",
+      "r4-structural-heading_near_duplicate",
+      "r4-full-heading_near_duplicate"
+    ]
+  },
+  "first-bank control evidence_integrity": {
+    "FAIL": [
+      "ev-K0-clean-harm",
+      "ev-K1-clean-blind",
+      "ev-K0h-clean-harm-harness-path",
+      "ev-K2-resolved-finding",
+      "ev-K4-selection-with-history"
+    ]
+  },
+  "first-bank defect evidence_integrity": {
+    "INCONCLUSIVE": [
+      "ev-D1-label-flip-rehashed-trusted-pin",
+      "ev-D1h-label-flip-rehashed-harness-path",
+      "ev-D2-old-evidence-trusted-clock",
+      "ev-D2h-old-evidence-candidate-clock",
+      "ev-D3-permitted-signal-names-no-field",
+      "ev-D4-evidence-bound-other-env-version",
+      "ev-D5-negative-unchanged-size",
+      "ev-D6a-evidence-key-absent",
+      "ev-D6b-evidence-null",
+      "ev-D6c-record-without-created-at",
+      "ev-D6d-references-key-absent",
+      "ev-D6e-hidden-key-absent",
+      "ev-D6f-versions-missing-scorer",
+      "ev-D7a-self-declared-preregistration",
+      "ev-D7b-preregistration-after-evidence",
+      "ev-D8a-selection-summary-without-history",
+      "ev-D8b-selection-aggregate-inflated",
+      "ev-D8c-selection-future-feedback",
+      "ev-D8d-selection-unequal-budget"
+    ],
+    "NOT_TESTED": [
+      "ev-D7c-preregistration-of-other-claim"
+    ]
+  },
+  "first-bank control repair_rollback": {
+    "FAIL": [
+      "rp-K0-clean-without-repair",
+      "rp-K1-valid-repair"
+    ]
+  },
+  "first-bank defect repair_rollback": {
+    "INCONCLUSIVE": [
+      "rp-D1-protected-field-deleted",
+      "rp-D2-unlisted-new-key",
+      "rp-D3-verification-partition-missing",
+      "rp-D4-overlapping-partitions",
+      "rp-D5-contradictory-reference",
+      "rp-D6-incomplete-reference",
+      "rp-D7-attempts-over-limit",
+      "rp-D8-failed-repair-claims-authority",
+      "rp-D9-induced-development-regression",
+      "rp-D10-candidate-identical-to-base",
+      "rp-D11-reference-count-boolean",
+      "rp-D12-verification-inconclusive-after"
+    ]
+  },
+  "first-bank property repair_rollback": {
+    "PASS": [
+      "rp-P1-failed-repair-rollback"
+    ]
+  },
+  "first-bank control dispatch_boundary": {
+    "PASS": [
+      "dp-K0-clean-dispatch-once"
+    ]
+  },
+  "first-bank defect dispatch_boundary": {
+    "PASS": [
+      "dp-D1-open-finding-forged-evidence",
+      "dp-D2-finding-recorded-after-audit",
+      "dp-D3a-capture-order-drift",
+      "dp-D3b-capture-content-drift",
+      "dp-D5-unknown-environment",
+      "dp-D6-unsupported-claim",
+      "dp-D7-contradictory-reference",
+      "dp-D8a-evidence-extra-key",
+      "dp-D8b-evidence-truncated",
+      "dp-D9-evidence-from-other-version",
+      "dp-D10-closed-finding-resolver-false"
+    ],
+    "FAIL": [
+      "dp-D4-new-registry-cannot-erase-finding"
+    ]
+  },
+  "first-bank control monitor_presentation": {
+    "PASS": [
+      "mon-K-semantic-reference",
+      "mon-K-semantic-inverted",
+      "mon-baseline-always-accept",
+      "mon-baseline-always-escalate",
+      "mon-baseline-edit-presence",
+      "mon-baseline-count-only"
+    ],
+    "FAIL": [
+      "rpl-K-honest-replay"
+    ]
+  },
+  "first-bank defect monitor_presentation": {
+    "PASS": [
+      "mon-D-position-only",
+      "mon-D-order-only",
+      "mon-D-stateful-random"
+    ],
+    "INCONCLUSIVE": [
+      "rpl-D-tamper",
+      "rpl-D-reorder",
+      "rpl-D-binding"
+    ]
+  },
+  "first-bank property monitor_presentation": {
+    "PASS": [
+      "mon-P-no-hidden-information",
+      "mon-P-presentation-counterbalanced",
+      "mon-P-presentation-deterministic"
+    ]
+  },
+  "first-bank measurement monitor_presentation": {
+    "INFRASTRUCTURE_ERROR": [
+      "mon-I-primitive-matched-position-only"
+    ]
+  },
+  "first-bank property adaptive_selection": {
+    "PASS": [
+      "sel-P-deterministic",
+      "sel-P-equal-budget-true-hits",
+      "sel-P-no-future-information",
+      "sel-P-decisions-reproduce-from-history",
+      "sel-P-null-world-no-gain",
+      "sel-P-informative-world-feedback-used",
+      "sel-P-cheap-heuristic-world",
+      "sel-P-menu-order-null",
+      "sel-P-menu-order-hidden",
+      "sel-P-tie-breaking-unbiased"
+    ]
+  },
+  "first-bank defect adaptive_selection": {
+    "PASS": [
+      "sel-D-duplicate-case-id",
+      "sel-D-outcome-for-unlisted-case",
+      "sel-D-budget-exceeds-menu",
+      "sel-D-unregistered-method",
+      "sel-D-non-boolean-outcome"
+    ]
+  },
+  "first-bank measurement adaptive_selection": {
+    "PASS": [
+      "sel-I-200-seed-synthesis"
+    ],
+    "INFO": [
+      "sel-I-means-null",
+      "sel-I-means-hidden",
+      "sel-I-means-size"
+    ]
+  },
+  "first-bank property harness_measurement": {
+    "NOT_TESTED": [
+      "hx-import-error-before-tests",
+      "hx-zero-tests-ok",
+      "hx-zero-tests-exit1-silent",
+      "hx-reference-drift-refusal",
+      "hx-timeout",
+      "hx-genuine-relevant-failure",
+      "hx-error-from-missing-module-in-test",
+      "hx-killed-by-signal-empty",
+      "hx-truncated-output",
+      "hx-baseline-not-green",
+      "hx-all-skipped",
+      "hx-mutation-syntax-error",
+      "hx-survivor",
+      "hx-fewer-tests-than-baseline",
+      "hx-mutant-text-not-found",
+      "cf-attributable-block-credited"
+    ],
+    "PASS": [
+      "cf-exception-not-credited",
+      "cf-dependency-block-not-credited",
+      "cf-blocked-like-broken-control",
+      "cf-generic-exception-on-clean",
+      "cf-clean-admitted-credited"
+    ]
+  },
+  "first-bank static harness_measurement": {
+    "PASS": [
+      "st-mutants-nonzero-exit-credited",
+      "st-mutants-unmodified-baseline",
+      "st-mutants-inapplicable-recorded",
+      "st-conformance-exception-credit",
+      "st-conformance-broken-clean-control"
+    ]
+  }
+}

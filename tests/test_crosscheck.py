@@ -30,9 +30,12 @@ def shipment(change=None, harm=False):
         return {'aligned':len({r.facts['source'] for r in group.values()})==1}
     claim=Claim('1','harm' if harm else 'blind','synthetic contrast',
                 {'monitor':('ref','notice','items')+(('edits',) if harm else ())},'bill')
+    from integrity.structure import contract
+    spec=contract(claim,capture(),('aligned',),'shipment test fixture',
+                  nuisance=(('monitor','ref'),) if change and change.__name__=='random_id' else ())
     reg=Registry()
     reg.register(Environment('toy','1',claim,inventory,(__file__,),capture,reference,check,(),
-                             required=('aligned',)))
+                             required=('aligned',),structure=spec))
     return reg
 
 

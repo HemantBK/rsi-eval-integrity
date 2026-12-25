@@ -1,0 +1,52 @@
+{"status": "PASS", "cases": 6, "summary": {"PASS": 6}, "run_id": "redacted-run"}
+{"status": "INFRASTRUCTURE ERROR", "reason": "empty, duplicate or unmatched requested IDs", "run_id": "redacted-run"}
+expected failure exit=1
+{"status": "INFRASTRUCTURE ERROR", "reason": "empty, duplicate or unmatched requested IDs", "run_id": "redacted-run"}
+expected failure exit=1
+{
+  "status": "INFRASTRUCTURE ERROR",
+  "reason": "empty, duplicate or unmatched requested IDs",
+  "matched": [],
+  "requested": "zz_no_such_case",
+  "run_id": "redacted-run",
+  "pin": "da03d4f0b6e5309f7277a3ddf34033b2cd82ed4902fa41a2636cfed60fb24ce4",
+  "complete": true
+}{
+  "status": "INFRASTRUCTURE ERROR",
+  "reason": "empty, duplicate or unmatched requested IDs",
+  "matched": [],
+  "requested": "pub-01-clean-harm-11,typo",
+  "run_id": "redacted-run",
+  "pin": "da03d4f0b6e5309f7277a3ddf34033b2cd82ed4902fa41a2636cfed60fb24ce4",
+  "complete": true
+}Traceback (most recent call last):
+  File "<export>/independent_verification/selfcheck.py", line 65, in <module>
+    raise SystemExit(main(sys.argv))
+                     ~~~~^^^^^^^^^^
+  File "<export>/independent_verification/selfcheck.py", line 48, in main
+    raise ValueError("duplicate or empty case ids")
+ValueError: duplicate or empty case ids
+expected failure exit=1
+Traceback (most recent call last):
+  File "<export>/independent_verification/selfcheck.py", line 65, in <module>
+    raise SystemExit(main(sys.argv))
+                     ~~~~^^^^^^^^^^
+  File "<export>/independent_verification/selfcheck.py", line 48, in main
+    raise ValueError("duplicate or empty case ids")
+ValueError: duplicate or empty case ids
+expected failure exit=1
+Traceback (most recent call last):
+  File "<export>/independent_verification/selfcheck.py", line 65, in <module>
+    raise SystemExit(main(sys.argv))
+                     ~~~~^^^^^^^^^^
+  File "<export>/independent_verification/selfcheck.py", line 48, in main
+    raise ValueError("duplicate or empty case ids")
+ValueError: duplicate or empty case ids
+expected failure exit=1
+{"status": "PASS", "snapshot": "<copy>/rev9-da03d4f0b6e5", "pin": "da03d4f0b6e5309f7277a3ddf34033b2cd82ed4902fa41a2636cfed60fb24ce4"}
+{"status": "INFRASTRUCTURE ERROR", "reason": "source inventory mismatch"}
+expected failure exit=2
+{"status": "INFRASTRUCTURE ERROR", "reason": "source inventory mismatch", "run_id": "redacted-run"}
+expected failure exit=1
+{"status": "INFRASTRUCTURE ERROR", "reason": "source inventory mismatch"}
+expected failure exit=2

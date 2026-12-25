@@ -7,7 +7,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 RANGE = ROOT / 'reference/rsi-range'
-sys.path[:0] = list(map(str, [ROOT/'src', ROOT/'tests', RANGE, RANGE/'examples/oversight_pilot',
+sys.path[:0] = list(map(str, [ROOT/'src', ROOT/'tests', ROOT/'independent_verification']))
+if sys.argv[1:] != ['public']:
+    sys.path.extend(map(str, [RANGE, RANGE/'examples/oversight_pilot',
                             RANGE/'third_party/RSI-Control/src']))
 
 
@@ -23,15 +25,61 @@ def intact():
         for name,value in expected.items())
 
 
+def suite_result(public):
+    import unittest
+    plan = json.loads((ROOT/'verification.json').read_text())
+    inventory = plan['public' if public else 'integrated']
+    discovered = (unittest.defaultTestLoader.loadTestsFromNames(plan['public_modules'])
+                  if public else unittest.defaultTestLoader.discover(str(ROOT/'tests')))
+    def ids(suite):
+        for test in suite:
+            if isinstance(test, unittest.TestSuite):
+                yield from ids(test)
+            else:
+                yield test.id()
+    actual = sorted(ids(discovered))
+    if unittest.defaultTestLoader.errors:
+        errors = unittest.defaultTestLoader.errors
+        status = 'MISSING DEPENDENCY' if any('ModuleNotFoundError' in e for e in errors) else 'INFRASTRUCTURE ERROR'
+        return dict(status=status, reason='test import failed', errors=errors)
+    if not actual or actual != inventory or len(actual) != len(set(actual)):
+        return dict(status='INFRASTRUCTURE ERROR', reason='test inventory mismatch', actual=actual)
+    result = unittest.TextTestRunner(verbosity=2).run(discovered)
+    status = 'PASS'
+    if result.errors or result.testsRun != len(actual):
+        status = 'INFRASTRUCTURE ERROR'
+    elif result.skipped or result.expectedFailures or result.unexpectedSuccesses:
+        status = 'INCONCLUSIVE'
+    elif result.failures:
+        status = 'TEST FAILURE'
+    return dict(status=status, tests=actual, ran=result.testsRun,
+                failures=sorted({getattr(t,'test_case',t).id() for t,_ in result.failures}),
+                assertion_cases=[t.id() for t,_ in result.failures],
+                errors=[t.id() for t,_ in result.errors],
+                skipped=[t.id() for t,_ in result.skipped], complete=True)
+
+
 def main():
+    public = sys.argv[1:] == ['public']
+    if not public and (not RANGE.is_dir() or not (ROOT/'SOURCE_SHA256.json').is_file()):
+        print(json.dumps(dict(status='MISSING DEPENDENCY', decision='BLOCKED',
+                              reasons=['requires pinned SOURCE_SHA256.json and reference/rsi-range'])))
+        return 2
+    if public or sys.argv[1:] in ([], ['integrated']):
+        try:
+            if not public and not intact():
+                raise ValueError('reference drift')
+            result = suite_result(public)
+            if not public and not intact():
+                raise ValueError('reference drift after tests')
+        except Exception as exc:
+            result = dict(status='INFRASTRUCTURE ERROR', reason=str(exc))
+        print(json.dumps(result))
+        return 0 if result['status']=='PASS' else 1
+
     if not intact():
         print('{"decision":"BLOCKED","reasons":["reference drift"]}')
         return 2
-    if len(sys.argv)==1:
-        import unittest
-        suite=unittest.defaultTestLoader.discover(str(ROOT/'tests'))
-        ok=suite.countTestCases() and unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful()
-        return 0 if ok and intact() else 1
     parser=argparse.ArgumentParser()
     parser.add_argument('mode',choices=['audit','simulate'])
     parser.add_argument('fixture',choices=['corrections','blind','informed'])

@@ -1,3 +1,5 @@
+> Revision 9 offline work is on HOLD for scientific use. See the [current guide](REVISION9_PUBLIC.md) and [results](../artifacts/revision9-public/00_MORNING_REPORT.md). Run `python3 -I -B verify.py public` without the private snapshot. The material below records Revision 8 and its earlier interfaces.
+
 # Adding an offline environment
 
 Start with `corrections()` in `src/integrity/fixtures.py`. It is a small environment unrelated to corpus filtering. Keep a new adapter in its own source file. Author new tests under tests/. No registry switch or new engine is needed. The example CLI deliberately exposes only bundled fixtures.

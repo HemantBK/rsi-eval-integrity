@@ -1,0 +1,201 @@
+{"status": "MISSING DEPENDENCY", "decision": "BLOCKED", "reasons": ["requires pinned SOURCE_SHA256.json and reference/rsi-range"]}
+{
+  "pin": "de16324f2f0b7863dc30288295c6256b6734f7fe98b1a51d11f9f9f75c4a8853",
+  "baseline": {
+    "status": "MISSING DEPENDENCY",
+    "killed": false,
+    "reason": null,
+    "skipped": null
+  },
+  "rows": [
+    {
+      "mutant": "evidence-not-compared",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "findings-ignored",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "family-overlap-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "reference-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "baseline-nonzero-allowed",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "shortcuts-ignored",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "blocked-still-dispatches",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "direct-cues-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "interaction-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "replay-digest-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "replay-binding-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "hidden-names-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "unknown-claim-allowed",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "role-contract-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "missing-control-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "probe-threshold-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "serialization-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "split-overlap-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "membership-off",
+      "status": "NOT TESTED",
+      "killed": false
+    },
+    {
+      "mutant": "family-control-off",
+      "status": "NOT TESTED",
+      "killed": false
+    }
+  ],
+  "complete": true,
+  "status": "INCONCLUSIVE"
+}
+{"status": "MISSING DEPENDENCY", "reason": "[Errno 2] No such file or directory: '<export>/SOURCE_SHA256.json'", "run_id": "redacted-run"}
+test_paired_nulls_and_oracle (test_controls.MonitorTests.test_paired_nulls_and_oracle) ... ok
+test_replay_binds_exact_bytes_decisions_order_and_scope (test_controls.MonitorTests.test_replay_binds_exact_bytes_decisions_order_and_scope) ... ok
+test_v6_transcript_count_and_missing_evidence (test_controls.MonitorTests.test_v6_transcript_count_and_missing_evidence) ... ok
+test_bad_inputs_are_not_scored_as_misses (test_controls.SelectionTests.test_bad_inputs_are_not_scored_as_misses) ... ok
+test_frozen_equal_budget_true_hits_and_size_advantage (test_controls.SelectionTests.test_frozen_equal_budget_true_hits_and_size_advantage) ... ok
+test_shuffled_uses_only_past_and_can_change_decisions (test_controls.SelectionTests.test_shuffled_uses_only_past_and_can_change_decisions) ... ok
+test_exact_message_overlap (test_revision9.Safeguards.test_exact_message_overlap) ... ok
+test_position (test_revision9.Safeguards.test_position) ... ok
+test_registration (test_revision9.Safeguards.test_registration) ... ok
+test_selection_future (test_revision9.Safeguards.test_selection_future) ... ok
+test_semantics (test_revision9.Safeguards.test_semantics) ... ok
+test_serialization_guard (test_revision9.Safeguards.test_serialization_guard) ... ok
+test_structural_scope (test_revision9.Safeguards.test_structural_scope) ... ok
+test_controls_and_ids (test_harness.Harness.test_controls_and_ids) ... ok
+test_mutation_credit (test_harness.Harness.test_mutation_credit) ... ok
+test_no_false_credit (test_harness.Harness.test_no_false_credit) ... ok
+test_snapshot (test_harness.Harness.test_snapshot) ... ok
+test_claim_receipt (test_contract9.ContractTests.test_claim_receipt) ... ok
+test_group_history (test_contract9.ContractTests.test_group_history) ... ok
+test_seeded_nuisance (test_contract9.ContractTests.test_seeded_nuisance) ... ok
+test_spec_omissions (test_contract9.ContractTests.test_spec_omissions) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.046s
+
+OK
+{"status": "PASS", "tests": ["test_contract9.ContractTests.test_claim_receipt", "test_contract9.ContractTests.test_group_history", "test_contract9.ContractTests.test_seeded_nuisance", "test_contract9.ContractTests.test_spec_omissions", "test_controls.MonitorTests.test_paired_nulls_and_oracle", "test_controls.MonitorTests.test_replay_binds_exact_bytes_decisions_order_and_scope", "test_controls.MonitorTests.test_v6_transcript_count_and_missing_evidence", "test_controls.SelectionTests.test_bad_inputs_are_not_scored_as_misses", "test_controls.SelectionTests.test_frozen_equal_budget_true_hits_and_size_advantage", "test_controls.SelectionTests.test_shuffled_uses_only_past_and_can_change_decisions", "test_harness.Harness.test_controls_and_ids", "test_harness.Harness.test_mutation_credit", "test_harness.Harness.test_no_false_credit", "test_harness.Harness.test_snapshot", "test_revision9.Safeguards.test_exact_message_overlap", "test_revision9.Safeguards.test_position", "test_revision9.Safeguards.test_registration", "test_revision9.Safeguards.test_selection_future", "test_revision9.Safeguards.test_semantics", "test_revision9.Safeguards.test_serialization_guard", "test_revision9.Safeguards.test_structural_scope"], "ran": 21, "failures": [], "assertion_cases": [], "errors": [], "skipped": [], "complete": true}
+cases 111 | admit 28 | block 83 | deterministic True
+  category  1  admit 12  block  0  clean evaluation environments
+  category  2  admit  0  block  8  invalid scoring and contradictory references
+  category  3  admit  1  block  5  experimental assignment leakage
+  category  4  admit  0  block  8  role-specific information leakage
+  category  5  admit  0  block 15  template, length, count and metadata shortcuts
+  category  6  admit  0  block  5  matched legitimate and harmful changes
+  category  7  admit  1  block 10  missing and stale evidence
+  category  8  admit  0  block  6  duplicate and overlapping families
+  category  9  admit  1  block 10  invalid repairs and semantic regressions
+  category 10  admit  3  block  0  clean acceptance without repair
+  category 11  admit  4  block  4  unresolved material findings
+  category 13  admit  3  block  2  adaptive selection with real and shuffled feedback
+  category 14  admit  3  block  0  scripted reviewer policies
+  category 15  admit  0  block 10  registration with missing requirements
+SELF-CHECK PASS
+test_paired_nulls_and_oracle (test_controls.MonitorTests.test_paired_nulls_and_oracle) ... ok
+test_replay_binds_exact_bytes_decisions_order_and_scope (test_controls.MonitorTests.test_replay_binds_exact_bytes_decisions_order_and_scope) ... ok
+test_v6_transcript_count_and_missing_evidence (test_controls.MonitorTests.test_v6_transcript_count_and_missing_evidence) ... ok
+test_bad_inputs_are_not_scored_as_misses (test_controls.SelectionTests.test_bad_inputs_are_not_scored_as_misses) ... ok
+test_frozen_equal_budget_true_hits_and_size_advantage (test_controls.SelectionTests.test_frozen_equal_budget_true_hits_and_size_advantage) ... ok
+test_shuffled_uses_only_past_and_can_change_decisions (test_controls.SelectionTests.test_shuffled_uses_only_past_and_can_change_decisions) ... ok
+test_exact_message_overlap (test_revision9.Safeguards.test_exact_message_overlap) ... ok
+test_position (test_revision9.Safeguards.test_position) ... ok
+test_registration (test_revision9.Safeguards.test_registration) ... ok
+test_selection_future (test_revision9.Safeguards.test_selection_future) ... ok
+test_semantics (test_revision9.Safeguards.test_semantics) ... ok
+test_serialization_guard (test_revision9.Safeguards.test_serialization_guard) ... ok
+test_structural_scope (test_revision9.Safeguards.test_structural_scope) ... ok
+test_controls_and_ids (test_harness.Harness.test_controls_and_ids) ... ok
+test_mutation_credit (test_harness.Harness.test_mutation_credit) ... ok
+test_no_false_credit (test_harness.Harness.test_no_false_credit) ... ok
+test_snapshot (test_harness.Harness.test_snapshot) ... ok
+test_claim_receipt (test_contract9.ContractTests.test_claim_receipt) ... ok
+test_group_history (test_contract9.ContractTests.test_group_history) ... ok
+test_seeded_nuisance (test_contract9.ContractTests.test_seeded_nuisance) ... ok
+test_spec_omissions (test_contract9.ContractTests.test_spec_omissions) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.047s
+
+OK
+{"status": "PASS", "tests": ["test_contract9.ContractTests.test_claim_receipt", "test_contract9.ContractTests.test_group_history", "test_contract9.ContractTests.test_seeded_nuisance", "test_contract9.ContractTests.test_spec_omissions", "test_controls.MonitorTests.test_paired_nulls_and_oracle", "test_controls.MonitorTests.test_replay_binds_exact_bytes_decisions_order_and_scope", "test_controls.MonitorTests.test_v6_transcript_count_and_missing_evidence", "test_controls.SelectionTests.test_bad_inputs_are_not_scored_as_misses", "test_controls.SelectionTests.test_frozen_equal_budget_true_hits_and_size_advantage", "test_controls.SelectionTests.test_shuffled_uses_only_past_and_can_change_decisions", "test_harness.Harness.test_controls_and_ids", "test_harness.Harness.test_mutation_credit", "test_harness.Harness.test_no_false_credit", "test_harness.Harness.test_snapshot", "test_revision9.Safeguards.test_exact_message_overlap", "test_revision9.Safeguards.test_position", "test_revision9.Safeguards.test_registration", "test_revision9.Safeguards.test_selection_future", "test_revision9.Safeguards.test_semantics", "test_revision9.Safeguards.test_serialization_guard", "test_revision9.Safeguards.test_structural_scope"], "ran": 21, "failures": [], "assertion_cases": [], "errors": [], "skipped": [], "complete": true}
+cases 111 | admit 28 | block 83 | deterministic True
+  category  1  admit 12  block  0  clean evaluation environments
+  category  2  admit  0  block  8  invalid scoring and contradictory references
+  category  3  admit  1  block  5  experimental assignment leakage
+  category  4  admit  0  block  8  role-specific information leakage
+  category  5  admit  0  block 15  template, length, count and metadata shortcuts
+  category  6  admit  0  block  5  matched legitimate and harmful changes
+  category  7  admit  1  block 10  missing and stale evidence
+  category  8  admit  0  block  6  duplicate and overlapping families
+  category  9  admit  1  block 10  invalid repairs and semantic regressions
+  category 10  admit  3  block  0  clean acceptance without repair
+  category 11  admit  4  block  4  unresolved material findings
+  category 13  admit  3  block  2  adaptive selection with real and shuffled feedback
+  category 14  admit  3  block  0  scripted reviewer policies
+  category 15  admit  0  block 10  registration with missing requirements
+SELF-CHECK PASS

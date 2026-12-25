@@ -1,3 +1,5 @@
+> Revision 9 offline work is on HOLD for scientific use. See the [current guide](REVISION9_PUBLIC.md) and [results](../artifacts/revision9-public/00_MORNING_REPORT.md). Run `python3 -I -B verify.py public` without the private snapshot. The material below records Revision 8 and its earlier interfaces.
+
 # Architecture and evidence boundaries
 
 ## The decision path

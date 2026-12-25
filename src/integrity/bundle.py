@@ -4,10 +4,12 @@ The custodian supplies an independent pin, clock and reference function.
 This module validates incoming observations before ordinary claim admission.
 It does not infer authorship or reproduce a repair or selection experiment.
 """
-from dataclasses import replace
+from dataclasses import dataclass, replace, asdict
+from pathlib import Path
 from datetime import datetime
 from hashlib import sha256
 import inspect
+import re
 import json
 
 from .gate import require, text
@@ -40,7 +42,9 @@ def _records(bundle, now):
         name = record['name']
         require(name in PARTS and name not in names, 'duplicate or unknown record')
         names.add(name)
-        age = (now - datetime.fromisoformat(record['created_at'])).total_seconds()
+        created = datetime.fromisoformat(record['created_at'])
+        require(created.utcoffset() is not None,'invalid record clock')
+        age = (now - created).total_seconds()
         require(0 <= age <= ttl, 'stale or future record')
         require(record['bound'] == bindings and
                 record['sha256'] == fingerprint(bundle[PARTS[name]]), 'record binding mismatch')
@@ -74,6 +78,8 @@ def _repair(record):
     if record is None:
         return
     from rsi_range.environment_audit.v3.engine import allowed
+    require(set(record)=={'base','candidate','protected','allowed','development','verification',
+                          'reference_after','decision_claimed'}, 'invalid repair fields')
     base, candidate = record['base'], record['candidate']
     protected = {k:base[k] for k in record['protected']}
     operations = record['allowed']
@@ -83,7 +89,7 @@ def _repair(record):
             and allowed(dict(immutable=protected,operations=operations),base,candidate),
             'invalid repair change')
     evidence = record['reference_after']
-    require(evidence['passed'] is True and type(evidence['n']) is int and evidence['n']>0,
+    require(set(evidence)=={'passed','n'} and evidence['passed'] is True and type(evidence['n']) is int and evidence['n']>0,
             'invalid repair reference')
     keys = set(record['development']['before'])
     for stage in ('development','verification'):
@@ -132,12 +138,18 @@ def _link(bundle, rows, env):
     for row in rows:
         case = cases[row.pair,row.label]
         key = case['case']
+        require(type(case['size']) is int and case['size'] >= 0, 'invalid case size')
         require((row.family,row.split)==(case['family'],case['partition'])
                 and (row.label=='unchanged' or row.size==case['size']), 'case join failed')
         require(type(hidden[key]) is list and hidden[key] and all(map(text,hidden[key])),
                 'missing hidden values')
         for role, raw in row.views.items():
-            require(raw==messages[key,role], 'message join failed')
+            if raw!=messages[key,role]:
+                left, right = _object(raw), _object(messages[key,role])
+                fields = [k for k in sorted(left) if k not in right or
+                          fingerprint(left[k])!=fingerprint(right[k])]
+                reason = fields[0] if fields else ('unexpected field' if left.keys()!=right.keys() else 'serialization')
+                raise ValueError('structure:'+role+':'+reason)
             decoded = json.dumps(_object(raw),ensure_ascii=False)
             require(not any(token in raw or token in decoded for token in hidden[key]), 'hidden exposure')
     relevant = {}
@@ -151,18 +163,141 @@ def _link(bundle, rows, env):
     require(relevant=={f.key:f.proof for f in env.findings}, 'finding register mismatch')
 
 
-def attach(env, bundle, *, pinned, clock, oracle):
-    """Return a new environment. Only register the attached version for stored inputs."""
-    def capture():
-        require(fingerprint(bundle)==pinned, 'untrusted bundle')
-        _design(bundle,env)
-        _records(bundle,clock())
-        rows = tuple(env.capture())
-        _link(bundle,rows,env)
-        _references(bundle,{(r.family,r.split) for r in rows},oracle)
-        _repair(bundle['repair'])
-        require(fingerprint(bundle)==pinned, 'bundle changed')
-        return rows
+@dataclass(frozen=True)
+class Registration:
+    """Held by a trusted offline custodian, never parsed out of the submission."""
+    study: str
+    design: str
+    source: str
+    registered_at: datetime
+    outcomes_at: datetime
+    clock: object
+    oracle: object
+    history: object = None
+    profile: str = 'synthetic/1'
+    claim_sha256: str = ''
 
-    return replace(env,capture=capture,version=env.version+'+'+pinned,
-                   code=env.code+(inspect.getfile(env.capture),inspect.getfile(oracle)))
+
+def source_id(env, oracle):
+    files = {Path(p).resolve() for p in env.code}
+    files.update(Path(inspect.getfile(f)).resolve() for f in
+                 (env.capture,env.reference,env.check,oracle))
+    files.update(Path(__file__).parent.glob('*.py'))
+    return fingerprint([env.name,env.version,asdict(env.claim),env.expected,env.required,
+                        asdict(env.structure),sorted((p.name,sha256(p.read_bytes()).hexdigest()) for p in files)])
+
+
+def _sections(bundle):
+    required = dict(schema=str, environment=dict, claim=dict, versions=dict, cases=list,
+                    observations=list, references=list, findings=list, hidden=list, evidence=dict)
+    require(type(bundle) is dict,'invalid bundle')
+    for key, kind in required.items():
+        require(key in bundle and type(bundle[key]) is kind,'missing or malformed:'+key)
+    for key in ('repair','selection'):
+        require(key in bundle and (bundle[key] is None or type(bundle[key]) is dict),
+                'missing or malformed:'+key)
+    require(set(bundle)==set(required)|{'repair','selection'},'unknown section')
+    for key in ('observations','cases','references','hidden','findings'):
+        require(all(type(row) is dict for row in bundle[key]), 'malformed:'+key)
+    for key in ('environment','claim'):
+        fields = (('roles','scoring','limits','version','unit','objective','invariants')
+                  if key=='environment' else ('kind','version','id','estimand','contrast','disclosed',
+                                             'registered_before_outcomes','permitted_signal','baselines'))
+        for field in fields:
+            require(field in bundle[key], 'missing:'+key+'.'+field)
+    require(type(bundle['evidence'].get('records')) is list,'missing:evidence.records')
+
+
+def _selection(bundle, ctx):
+    section = bundle['selection']
+    if section is None:
+        return
+    if 'histories' in section:
+        from .controls import verify_groups
+        require('history' not in section, 'ambiguous selection history')
+        verify_groups(section)
+        return
+    if 'history' in section:
+        traces = section['history']
+        require(type(traces) is list and len(traces)==6 and
+                {r['method'] for r in traces}=={'fixed','size','random','stratified','adaptive','shuffled'}
+                and all(r['budget']==section['budget'] and len(r['history'])==r['budget'] for r in traces),
+                'selection history incomplete')
+    else:
+        require(ctx.profile=='archive-design/1','selection history required')
+    require(callable(ctx.history) and ctx.history(section) is True, 'selection history missing or inconsistent')
+
+
+def _validate(env, bundle, ctx):
+    require(type(ctx) is Registration and ctx.profile in ('synthetic/1','archive-design/1') and text(ctx.study),
+            'trusted registration required')
+    now = ctx.clock()
+    require(ctx.registered_at < ctx.outcomes_at <= now, 'registration chronology')
+    require(source_id(env,ctx.oracle)==ctx.source, 'registration:source')
+    expected = _object(ctx.design)
+    require(ctx.claim_sha256==fingerprint(expected['claim']), 'registration:claim digest')
+    _sections(bundle)
+    _records(bundle,now)
+    if bundle['claim']['kind']!=expected['claim']['kind']:
+        raise ValueError('registration:claim.kind')
+    for part in ('environment','claim','versions'):
+        for key in sorted(set(expected[part]) | set(bundle[part])):
+            require(key in expected[part] and key in bundle[part] and
+                    fingerprint(expected[part][key])==fingerprint(bundle[part][key]),
+                    'registration:'+part+'.'+key)
+    require(bundle['environment']['version']==env.version.split('+',1)[0], 'registration:environment.version')
+    signals = bundle['claim']['permitted_signal']
+    require(type(signals) is list and signals and all(text(s) and
+            all(path in env.claim.permissions['monitor'] for path in s.split(' versus '))
+            for s in signals), 'registration:claim.permitted_signal')
+    _design(bundle,env)
+    require(fingerprint(bundle['cases'])==fingerprint(expected['cases']), 'registration:cases')
+    # Detect cross-partition reuse even after a field rename and case change.
+    partitions={c['case']:c['partition'] for c in bundle['cases']}
+    frames={}
+    for obs in bundle['observations']:
+        for field,value in _object(obs['raw']).items():
+            if type(value) is str and len(value.split())>=3:
+                normalized=re.sub(r'\d+', '#', ' '.join(value.casefold().split()))
+                bank=frames.setdefault((obs['role'],field),{})
+                bank.setdefault(normalized,set()).add(partitions.get(obs['case']))
+    for (role,field),bank in frames.items():
+        if len(bank)>1 and any(len(parts)>1 for parts in bank.values()):
+            raise ValueError('split overlap:'+role+':'+field)
+    rows = tuple(env.capture())
+    _link(bundle,rows,env)
+    _references(bundle,{(r.family,r.split) for r in rows},ctx.oracle)
+    _repair(bundle['repair'])
+    _selection(bundle,ctx)
+    for part in ('observations','references','hidden','findings','repair','selection','evidence'):
+        require(fingerprint(bundle[part])==fingerprint(expected[part]),'registration:'+part)
+    return rows
+
+
+def attach(env, bundle, *, context=None, **legacy):
+    """Only registrar-supplied designs authorize fixture intake. Old pins fail closed."""
+    def capture():
+        require(not legacy, 'trusted registration required')
+        try:
+            start = fingerprint(bundle)
+            rows = _validate(env,bundle,context)
+            require(start==fingerprint(bundle),'bundle changed')
+            return rows
+        except KeyError as exc:
+            field = exc.args[0]
+            if field in {'resolution','records','bound','name','sha256','created_at','max_age_seconds',
+                         'case','role','raw','pair','condition','partition','family','size','values',
+                         'item','input','gold','independent','probes','kind','scorer','expect','answer',
+                         'protected','candidate','base','passed','allowed','verification','development',
+                         'reference_after','controls','budget','menu','results','claim','id','status',
+                         'versions','claims','severity','usd','selection_claim'}:
+                raise ValueError('missing record field:'+field) from None
+            raise
+        except (TypeError,IndexError) as exc:
+            raise ValueError('malformed evidence record') from exc
+    if type(context) is not Registration:
+        return replace(env,capture=capture)
+    binding = fingerprint([context.profile,context.study,context.source,context.design,
+                           context.registered_at.isoformat(),context.outcomes_at.isoformat()])
+    return replace(env,capture=capture,registration=binding,
+                   code=env.code+(inspect.getfile(env.capture),inspect.getfile(context.oracle)))

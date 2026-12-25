@@ -1,0 +1,2 @@
+4eeece7d49ca1e0cd26a35dbd6af2f09023ce08191ad22d2d5d864282d25a0c7  challenge.py
+c7b4d3feba39fdcd65ea3d1320e8298010c5df6c349b45697a934d0a9cbb0f49  supplemental.json
