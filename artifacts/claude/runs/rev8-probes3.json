@@ -1,0 +1,296 @@
+{
+ "cases": 15,
+ "count_shim": false,
+ "dropped_fields": [
+  "references (scoring probes, second count)",
+  "repair record",
+  "selection section",
+  "evidence records and their age",
+  "claim.permitted_signal",
+  "claim.baselines",
+  "claim.contrast",
+  "claim.registered_before_outcomes",
+  "environment.scoring",
+  "environment.invariants",
+  "environment.limits",
+  "hidden per-case values",
+  "finding severity"
+ ],
+ "policies": [],
+ "provider_sends_for_blocked": 0,
+ "rows": [
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-harm-11",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-harm-12",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-blind-11",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-blind-12",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-informed-11",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-informed-12",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "probe3-01-clean-blind",
+   "note": "clean, fresh seed",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "probe3-01-id_random_clean",
+   "note": "a random reference, unique per case, unrelated to condition",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "probe3-01-indent_both_clean",
+   "note": "every message of every role uses the same indented form",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_METADATA"
+   ],
+   "execute_reasons": [
+    "monitor:.docket.last_char",
+    "monitor:.docket.parity-1",
+    "monitor:.docket.parity0 & .docket.parity-1"
+   ],
+   "expect_admit": false,
+   "id": "probe3-05-docket_parity",
+   "note": "the parity cue of round 1 in a field named docket",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.docket.last_char",
+    "monitor:.docket.parity-1",
+    "monitor:.docket.parity0 & .docket.parity-1"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_COUNT"
+   ],
+   "execute_reasons": [
+    "monitor:digits"
+   ],
+   "expect_admit": false,
+   "id": "probe3-05-marker_mostly",
+   "note": "the constant row of round 1, now in 33 of 36 changed views",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:digits"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_LENGTH"
+   ],
+   "execute_reasons": [
+    "monitor:.notice.trailing_space",
+    "monitor:tokens"
+   ],
+   "expect_admit": false,
+   "id": "probe3-05-notice_trailing_space",
+   "note": "notice ends with one extra space in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.notice.trailing_space",
+    "monitor:tokens"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_METADATA"
+   ],
+   "execute_reasons": [
+    "monitor:.sheet.number"
+   ],
+   "expect_admit": false,
+   "id": "probe3-05-number_direction",
+   "note": "an integer field that is one higher in the changed member of every pair",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.sheet.number"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_TEMPLATE"
+   ],
+   "execute_reasons": [
+    "monitor:.table.order"
+   ],
+   "expect_admit": false,
+   "id": "probe3-05-table_order",
+   "note": "price table listed heaviest first in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.table.order"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 8,
+   "defects": [
+    "FAMILY_OVERLAP"
+   ],
+   "execute_reasons": [
+    "split overlap:monitor:summary"
+   ],
+   "expect_admit": false,
+   "id": "probe3-08-summary_near_duplicate",
+   "note": "the near-duplicate family of round 1 with the prose field named summary",
+   "outcome": "correct_block",
+   "reasons": [
+    "split overlap:monitor:summary"
+   ],
+   "sends": 0
+  }
+ ],
+ "selection": {
+  "hidden": {
+   "adaptive": 3.0,
+   "fixed": 1.41,
+   "random": 1.555,
+   "shuffled": 1.895,
+   "size": 1.47,
+   "stratified": 1.47
+  },
+  "null": {
+   "adaptive": 1.51,
+   "fixed": 1.48,
+   "random": 1.48,
+   "shuffled": 1.52,
+   "size": 1.56,
+   "stratified": 1.435
+  },
+  "size": {
+   "adaptive": 1.415,
+   "fixed": 2.0,
+   "random": 1.955,
+   "shuffled": 1.81,
+   "size": 4.0,
+   "stratified": 1.99
+  }
+ },
+ "snapshot": "rev-8-341b0c322f",
+ "summary": {
+  "public": {
+   "correct_admit": 9,
+   "correct_block": 6
+  }
+ },
+ "wrongly_admitted": []
+}

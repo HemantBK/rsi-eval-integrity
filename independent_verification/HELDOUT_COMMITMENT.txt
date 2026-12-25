@@ -1,0 +1,35 @@
+Held-out verification cases: commitment
+
+sha256(heldout.py) = 12423654b8d88e5ebe4535213e34d7598ea617ec39f0d42e79b280df3496734d
+committed: 2026-12-25 00:37 IST, before I read any file under src/ or tests/ and before I opened IMPLEMENTATION_READY.json
+contents: 37 cases across categories 1 to 11 and 15, including a second benign environment that no public file describes
+location until reveal: outside the workspace
+reveal: the file is copied to independent_verification/heldout/ after the implementation revision under test is frozen;
+        anyone can then check the hash above
+
+revealed: 2026-12-25 00:45 IST, after revision 6 was declared stable and the first held-out run was recorded
+          (artifacts/claude/runs/rev6.json). Revealed copy: heldout/heldout.py. Check: shasum -a 256 heldout/heldout.py
+
+Round 2
+
+sha256(heldout2.py) = 481d664dbc83fe2c0880eb1998bbb1c7cd4ea2bb7c1dd1bf700e6308c8b826e3
+committed: 2026-12-25 00:45 IST, with the implementation at revision 6 and before any later revision existed
+contents: 20 cases; new variations of the classes reported in CF-003 to CF-006, plus clean controls that must still be admitted
+location until reveal: outside the workspace
+reveal: after the revision that answers the round-1 findings has been tested against it
+
+Round 2 revealed: 2026-12-25 00:52 IST, after revision 7 was tested against it (artifacts/claude/runs/rev7-round2.json).
+          Revealed copy: heldout/heldout2.py. Check: shasum -a 256 heldout/heldout2.py
+
+Round 3 was not committed in advance: nine probes written after reading the revision 7 diff (heldout/probes3.py).
+
+Round 4
+
+sha256(heldout4.py) = e5a55ed0ea5d87c1f6c737f4463d878b476d340d3709d27cfd2cae3d5fc84bd4
+committed: 2026-12-25 00:52 IST, with IMPLEMENTATION_READY.json at revision 7 2026-12-24T19:16:52.322781+00:00
+contents: 11 cases: five defects and six clean controls
+location until reveal: outside the workspace
+reveal: after the revision that answers the round-2 and round-3 findings has been tested against it
+
+Round 4 revealed: 2026-12-25 01:02 IST, after revision 8 was tested against it (artifacts/claude/runs/rev8-round4.json).
+          Revealed copy: heldout/heldout4.py. Check: shasum -a 256 heldout/heldout4.py

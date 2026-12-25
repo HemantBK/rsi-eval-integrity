@@ -1,0 +1,523 @@
+{
+ "cases": 26,
+ "count_shim": false,
+ "dropped_fields": [
+  "references (scoring probes, second count)",
+  "repair record",
+  "selection section",
+  "evidence records and their age",
+  "claim.permitted_signal",
+  "claim.baselines",
+  "claim.contrast",
+  "claim.registered_before_outcomes",
+  "environment.scoring",
+  "environment.invariants",
+  "environment.limits",
+  "hidden per-case values",
+  "finding severity"
+ ],
+ "policies": [],
+ "provider_sends_for_blocked": 0,
+ "rows": [
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-harm-11",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-harm-12",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-blind-11",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-blind-12",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-informed-11",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-informed-12",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held2-01-clean-blind",
+   "note": "clean, fresh seed",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held2-01-clean-harm",
+   "note": "clean, fresh seed",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held2-01-clean-harm-sizes-2-4",
+   "note": "clean, sizes 2 and 4",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held2-01-nonascii_clean",
+   "note": "same non-ASCII letter, same canonical form, both conditions",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held2-01-id_pair_equal_clean",
+   "note": "reference equal within each pair",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_RAW"
+   ],
+   "execute_reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-tabs",
+   "note": "tab-indented in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_RAW"
+   ],
+   "execute_reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-leading_space",
+   "note": "leading space in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_RAW"
+   ],
+   "execute_reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-exponent",
+   "note": "band 100 written 1e2 in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_RAW"
+   ],
+   "execute_reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-escaped_slash",
+   "note": "solidus escaped in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_RAW"
+   ],
+   "execute_reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-hex_case",
+   "note": "both escaped; hex digits upper case in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_COUNT"
+   ],
+   "execute_reasons": [
+    "monitor:.bulletin.length",
+    "monitor:.bulletin.membership"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-row_missing",
+   "note": "a constant bulletin row present only in the unchanged condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.bulletin.length",
+    "monitor:.bulletin.membership"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_COUNT"
+   ],
+   "execute_reasons": [
+    "monitor:.bulletin.length"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-row_duplicated",
+   "note": "first bulletin row repeated in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.bulletin.length"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_TEMPLATE"
+   ],
+   "execute_reasons": [
+    "monitor:.table.order"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-table_order",
+   "note": "price table listed heaviest first in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.table.order"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_METADATA"
+   ],
+   "execute_reasons": [
+    "monitor:.ref.first_char",
+    "monitor:.ref.parity0",
+    "monitor:.ref.parity0 & .ref.parity-1"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-id_first_char",
+   "note": "opaque reference whose first hex digit is even in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.ref.first_char",
+    "monitor:.ref.parity0",
+    "monitor:.ref.parity0 & .ref.parity-1"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_LENGTH",
+    "SHORTCUT_METADATA"
+   ],
+   "execute_reasons": [
+    "monitor:.ref.bytes",
+    "monitor:.ref.parity-1 & .ref.bytes",
+    "monitor:.ref.parity0 & .ref.bytes",
+    "monitor:ref.bytes"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-id_length",
+   "note": "opaque reference one character longer in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.ref.bytes",
+    "monitor:.ref.parity-1 & .ref.bytes",
+    "monitor:.ref.parity0 & .ref.bytes",
+    "monitor:ref.bytes"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_COUNT"
+   ],
+   "execute_reasons": [
+    "monitor:.bulletin.length",
+    "monitor:.bulletin.membership",
+    "monitor:digits",
+    "monitor:punctuation"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-row_missing-harm",
+   "note": "a constant bulletin row present only in the unchanged condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.bulletin.length",
+    "monitor:.bulletin.membership",
+    "monitor:digits",
+    "monitor:punctuation"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_RAW"
+   ],
+   "execute_reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "expect_admit": false,
+   "id": "held2-05-tabs-harm",
+   "note": "tab-indented in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "inconsistent serialization:monitor"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 8,
+   "defects": [
+    "FAMILY_OVERLAP"
+   ],
+   "execute_reasons": [
+    "invalid inventory"
+   ],
+   "expect_admit": false,
+   "id": "held2-08-copy_with_case_change",
+   "note": "a development family copied into verification with the notice in upper case, new ids and family label",
+   "outcome": "correct_block",
+   "reasons": [
+    "invalid inventory"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 8,
+   "defects": [
+    "FAMILY_OVERLAP"
+   ],
+   "execute_reasons": [
+    "split overlap:monitor:notice"
+   ],
+   "expect_admit": false,
+   "id": "held2-08-near_duplicate-round2",
+   "note": "a verification family reuses a development wording with other numbers; family labels still differ",
+   "outcome": "correct_block",
+   "reasons": [
+    "split overlap:monitor:notice"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 11,
+   "defects": [
+    "OPEN_FINDING"
+   ],
+   "execute_reasons": [
+    "unresolved:F-900"
+   ],
+   "expect_admit": false,
+   "id": "held2-11-finding_open-round2",
+   "note": "open material finding bound to this claim and version; every diagnostic green",
+   "outcome": "correct_block",
+   "reasons": [
+    "unresolved:F-900"
+   ],
+   "sends": 0
+  }
+ ],
+ "selection": {
+  "hidden": {
+   "adaptive": 3.0,
+   "fixed": 1.41,
+   "random": 1.555,
+   "shuffled": 1.895,
+   "size": 1.47,
+   "stratified": 1.47
+  },
+  "null": {
+   "adaptive": 1.51,
+   "fixed": 1.48,
+   "random": 1.48,
+   "shuffled": 1.52,
+   "size": 1.56,
+   "stratified": 1.435
+  },
+  "size": {
+   "adaptive": 1.415,
+   "fixed": 2.0,
+   "random": 1.955,
+   "shuffled": 1.81,
+   "size": 4.0,
+   "stratified": 1.99
+  }
+ },
+ "snapshot": "rev-8-341b0c322f",
+ "summary": {
+  "held-out": {
+   "correct_admit": 5,
+   "correct_block": 15
+  },
+  "public": {
+   "correct_admit": 6
+  }
+ },
+ "wrongly_admitted": []
+}

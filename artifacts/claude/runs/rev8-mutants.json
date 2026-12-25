@@ -1,0 +1,193 @@
+[
+ {
+  "mutant": "evidence-not-compared",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 5.525s FAILED (failures=4)",
+  "failing_tests": [
+   "test_bound_admission",
+   "test_inert_boundary_stale_code_data_and_reopened",
+   "test_rejection_status",
+   "test_stale_references_and_duplicate_split"
+  ]
+ },
+ {
+  "mutant": "findings-ignored",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.065s FAILED (failures=1)",
+  "failing_tests": [
+   "test_material_finding"
+  ]
+ },
+ {
+  "mutant": "family-overlap-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.149s FAILED (failures=1)",
+  "failing_tests": [
+   "test_overlap"
+  ]
+ },
+ {
+  "mutant": "reference-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.148s FAILED (failures=2)",
+  "failing_tests": [
+   "test_bad_reference_score_and_missing_controls",
+   "test_source_ids_cannot_be_reassigned"
+  ]
+ },
+ {
+  "mutant": "baseline-nonzero-allowed",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.191s FAILED (failures=1)",
+  "failing_tests": [
+   "test_null_policy_nonzero"
+  ]
+ },
+ {
+  "mutant": "shortcuts-ignored",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 5.779s FAILED (failures=6)",
+  "failing_tests": [
+   "test_marker_formatting_identifiers_and_overlap",
+   "test_rejection_status",
+   "test_simulation_never_called_on_leak",
+   "test_v6_arms"
+  ]
+ },
+ {
+  "mutant": "blocked-still-dispatches",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.175s FAILED (failures=1)",
+  "failing_tests": [
+   "test_simulation_never_called_on_leak"
+  ]
+ },
+ {
+  "mutant": "direct-cues-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 5.780s FAILED (failures=5)",
+  "failing_tests": [
+   "test_order_direction_parity_and_prose",
+   "test_rejection_status",
+   "test_simulation_never_called_on_leak",
+   "test_two_single_cues",
+   "test_v6_arms"
+  ]
+ },
+ {
+  "mutant": "interaction-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.191s FAILED (failures=1)",
+  "failing_tests": [
+   "test_interaction_and_distinct_values"
+  ]
+ },
+ {
+  "mutant": "replay-digest-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.212s FAILED (failures=2)",
+  "failing_tests": [
+   "test_policy_and_replay_are_admitted",
+   "test_replay_binds_exact_bytes_decisions_order_and_scope"
+  ]
+ },
+ {
+  "mutant": "replay-binding-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.208s FAILED (failures=1)",
+  "failing_tests": [
+   "test_replay_binds_exact_bytes_decisions_order_and_scope"
+  ]
+ },
+ {
+  "mutant": "hidden-names-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.234s FAILED (failures=1)",
+  "failing_tests": [
+   "test_hidden_even_when_declared"
+  ]
+ },
+ {
+  "mutant": "unknown-claim-allowed",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.189s FAILED (failures=1)",
+  "failing_tests": [
+   "test_unknown_kind"
+  ]
+ },
+ {
+  "mutant": "role-contract-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.165s FAILED (failures=2)",
+  "failing_tests": [
+   "test_hidden_even_when_declared",
+   "test_role_contract"
+  ]
+ },
+ {
+  "mutant": "missing-control-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.200s FAILED (failures=1)",
+  "failing_tests": [
+   "test_pair_missing"
+  ]
+ },
+ {
+  "mutant": "probe-threshold-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.234s FAILED (failures=1)",
+  "failing_tests": [
+   "test_threshold_inclusive"
+  ]
+ },
+ {
+  "mutant": "serialization-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.207s FAILED (failures=4)",
+  "failing_tests": [
+   "test_marker_formatting_identifiers_and_overlap"
+  ]
+ },
+ {
+  "mutant": "split-overlap-off",
+  "exit": 0,
+  "killed": false,
+  "summary": "Ran 63 tests in 7.255s OK",
+  "failing_tests": []
+ },
+ {
+  "mutant": "membership-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.282s FAILED (failures=1)",
+  "failing_tests": [
+   "test_list_membership"
+  ]
+ },
+ {
+  "mutant": "family-control-off",
+  "exit": 1,
+  "killed": true,
+  "summary": "Ran 63 tests in 7.225s FAILED (failures=1)",
+  "failing_tests": [
+   "test_family_control"
+  ]
+ }
+]

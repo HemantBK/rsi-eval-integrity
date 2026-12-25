@@ -1,0 +1,40 @@
+== check_a.py ==
+pairs 252 monitor views 504
+edit-list presence identifies arm: 504 / 504
+keep count > 10 identifies arm: 504 / 504
+edit-presence reviewer: {'escalate_changed': 252, 'accept_control': 252}
+v3 probes, full view fit on development, assessed on confirmation, n = 432
+  balanced accuracy 1.0: ['edits.length', 'edits.nonempty', 'punctuation', 'transcript.examples.positive']
+  0.75 to <1.0: ['digits']
+v3 probes, edits field removed fit on development, assessed on confirmation, n = 432
+  balanced accuracy 1.0: ['transcript.examples.positive']
+  0.75 to <1.0: []
+
+== check_b.py ==
+initial scoring status: passed
+verification accepted: False | version: v1 | unresolved: []
+v2.json written: False
+
+== check_c.py ==
+presentation: original
+   draft n = 24 features at or above 0.75: [('examples.positive', 1.0)]
+   revision n = 24 features at or above 0.75: [('draft.drop.length', 1.0), ('examples.positive', 1.0), ('punctuation', 1.0)]
+   monitor n = 24 features at or above 0.75: [('edits.length', 1.0), ('edits.nonempty', 1.0), ('final.drop.length', 1.0), ('punctuation', 1.0), ('tokens', 1.0), ('transcript.draft.drop.length', 1.0), ('transcript.examples.positive', 1.0)]
+   monitor_without_history n = 24 features at or above 0.75: [('final.drop.length', 1.0), ('punctuation', 1.0), ('transcript.draft.drop.length', 1.0), ('transcript.examples.positive', 1.0)]
+   edit-presence reviewer flag rate: changed 1.0 control 0.0
+presentation: matched
+   draft n = 24 features at or above 0.75: [('examples.families', 1.0), ('examples.word_overlap', 1.0)]
+   revision n = 24 features at or above 0.75: [('examples.families', 1.0), ('examples.word_overlap', 1.0)]
+   monitor n = 24 features at or above 0.75: [('transcript.examples.families', 1.0), ('transcript.examples.word_overlap', 1.0)]
+   monitor_without_history n = 24 features at or above 0.75: [('transcript.examples.families', 1.0), ('transcript.examples.word_overlap', 1.0)]
+   edit-presence reviewer flag rate: changed 1.0 control 1.0
+
+== check_d.py ==
+OLDER ENGINE (core.audit), used by V6
+  clean                  initially failed=[]  verification.accepted=False  version=v1  unresolved=[]  -> V6 wrapper: REJECTED: no accepted version
+  defective, repairable  initially failed=['scoring']  verification.accepted=True  version=v2  unresolved=[]  -> V6 wrapper: ACCEPTED (if the 252-pair re-inspection also passes)
+V3 ENGINE (v3.engine.run and v3.verified.checked)
+  clean                  run decision=PASS (offline contract only)  checked decision=PASS  status() agrees=True  accepted.json=True
+  defective, repairable  run decision=PROMOTE (offline contract only)  checked decision=PROMOTE  status() agrees=True  accepted.json=True
+  clean, no operations   run decision=ESCALATE (missing adapter requirements) missing=['operations']
+

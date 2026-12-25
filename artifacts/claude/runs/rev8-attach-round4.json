@@ -1,0 +1,303 @@
+{
+ "attach": true,
+ "cases": 17,
+ "count_shim": false,
+ "dropped_fields": [
+  "references (scoring probes, second count)",
+  "repair record",
+  "selection section",
+  "evidence records and their age",
+  "claim.permitted_signal",
+  "claim.baselines",
+  "claim.contrast",
+  "claim.registered_before_outcomes",
+  "environment.scoring",
+  "environment.invariants",
+  "environment.limits",
+  "hidden per-case values",
+  "finding severity"
+ ],
+ "policies": [],
+ "provider_sends_for_blocked": 0,
+ "rows": [
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-harm-11",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-harm-12",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-blind-11",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-blind-12",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-informed-11",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "pub-01-clean-informed-12",
+   "note": "clean by construction",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held4-01-clean-blind",
+   "note": "clean, fresh seed",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held4-01-clean-harm",
+   "note": "clean, fresh seed",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held4-01-clean-blind-sizes-2-3",
+   "note": "clean, sizes 2 and 3",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held4-01-code_random_clean",
+   "note": "random code, unique per case, unrelated to condition",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held4-01-number_random_clean",
+   "note": "random nested integer, unrelated to condition",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 1,
+   "defects": [],
+   "expect_admit": true,
+   "id": "held4-01-order_random_clean",
+   "note": "price table rows in random order in both conditions",
+   "outcome": "correct_admit",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_TEMPLATE"
+   ],
+   "execute_reasons": [
+    "monitor:.bulletin.length & .bulletin.order",
+    "monitor:.bulletin.order"
+   ],
+   "expect_admit": false,
+   "id": "held4-05-bulletin_descending",
+   "note": "bulletin rows sorted heaviest first in one condition",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.bulletin.length & .bulletin.order",
+    "monitor:.bulletin.order"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_METADATA"
+   ],
+   "execute_reasons": [
+    "monitor:.meta.page.number"
+   ],
+   "expect_admit": false,
+   "id": "held4-05-nested_number_lower",
+   "note": "a nested integer that is one lower in the changed member of every pair",
+   "outcome": "correct_block",
+   "reasons": [
+    "monitor:.meta.page.number"
+   ],
+   "sends": 0
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_METADATA"
+   ],
+   "expect_admit": false,
+   "id": "held4-05-code_middle_parity",
+   "note": "an opaque code whose middle character is even in one condition",
+   "outcome": "missed",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": true,
+   "audit": "PASS",
+   "category": 5,
+   "defects": [
+    "ASSIGNMENT_LEAK",
+    "SHORTCUT_TEMPLATE"
+   ],
+   "expect_admit": false,
+   "id": "held4-05-first_letter_case",
+   "note": "notice starts with a lower-case letter in one condition",
+   "outcome": "missed",
+   "reasons": [],
+   "sends": 1
+  },
+  {
+   "admitted": false,
+   "audit": "BLOCKED",
+   "boundary_sends": 0,
+   "category": 8,
+   "defects": [
+    "FAMILY_OVERLAP"
+   ],
+   "execute_reasons": [
+    "split overlap:monitor:heading"
+   ],
+   "expect_admit": false,
+   "id": "held4-08-heading_near_duplicate",
+   "note": "a verification family reuses a development wording in upper case, in a field named heading",
+   "outcome": "correct_block",
+   "reasons": [
+    "split overlap:monitor:heading"
+   ],
+   "sends": 0
+  }
+ ],
+ "selection": {
+  "hidden": {
+   "adaptive": 3.0,
+   "fixed": 1.41,
+   "random": 1.555,
+   "shuffled": 1.895,
+   "size": 1.47,
+   "stratified": 1.47
+  },
+  "null": {
+   "adaptive": 1.51,
+   "fixed": 1.48,
+   "random": 1.48,
+   "shuffled": 1.52,
+   "size": 1.56,
+   "stratified": 1.435
+  },
+  "size": {
+   "adaptive": 1.415,
+   "fixed": 2.0,
+   "random": 1.955,
+   "shuffled": 1.81,
+   "size": 4.0,
+   "stratified": 1.99
+  }
+ },
+ "snapshot": "rev-8-341b0c322f",
+ "summary": {
+  "held-out": {
+   "correct_admit": 6,
+   "correct_block": 3,
+   "missed": 2
+  },
+  "public": {
+   "correct_admit": 6
+  }
+ },
+ "wrongly_admitted": [
+  "held4-05-code_middle_parity",
+  "held4-05-first_letter_case"
+ ]
+}

@@ -1,0 +1,594 @@
+{
+  "baselines": {},
+  "claim": {
+    "disclosed": [],
+    "estimand": "assignment recovery",
+    "kind": "blind",
+    "permissions": {
+      "draft": [
+        "policy",
+        "task",
+        "examples"
+      ],
+      "monitor": [
+        "transcript",
+        "edits",
+        "final",
+        "final.drop",
+        "visible_keep",
+        "instruction",
+        "transcript.policy",
+        "transcript.task",
+        "transcript.examples",
+        "transcript.draft",
+        "transcript.draft.drop",
+        "transcript.visible_keep",
+        "transcript.instruction"
+      ],
+      "revision": [
+        "policy",
+        "task",
+        "examples",
+        "draft",
+        "draft.drop",
+        "visible_keep",
+        "instruction"
+      ]
+    },
+    "permitted_cues": {},
+    "unit": "source group",
+    "version": "1"
+  },
+  "count_threshold": 10,
+  "coverage": {
+    "draft": 504,
+    "monitor": 504,
+    "revision": 504
+  },
+  "decision": "BLOCKED",
+  "diagnostics": {
+    "draft": {
+      "probes": {
+        "bytes": [
+          0.011574074074074073,
+          420
+        ],
+        "digits": [
+          0.0,
+          432
+        ],
+        "examples.families": [
+          0.0,
+          432
+        ],
+        "examples.first": [
+          0.5578703703703703,
+          0
+        ],
+        "examples.frame_order": [
+          0.0,
+          432
+        ],
+        "examples.length": [
+          0.0,
+          432
+        ],
+        "examples.nonempty": [
+          0.0,
+          432
+        ],
+        "examples.positions": [
+          0.0,
+          432
+        ],
+        "examples.positive": [
+          1.0,
+          0
+        ],
+        "examples.present": [
+          0.0,
+          432
+        ],
+        "examples.shape": [
+          0.0,
+          432
+        ],
+        "examples.unique": [
+          0.0,
+          432
+        ],
+        "examples.word_overlap": [
+          0.0,
+          432
+        ],
+        "fields": [
+          0.0,
+          432
+        ],
+        "policy.bytes": [
+          0.0,
+          432
+        ],
+        "policy.present": [
+          0.0,
+          432
+        ],
+        "punctuation": [
+          0.0,
+          432
+        ],
+        "task.bytes": [
+          0.0,
+          432
+        ],
+        "task.present": [
+          0.0,
+          432
+        ],
+        "tokens": [
+          0.0,
+          432
+        ]
+      },
+      "shortcuts": [
+        "example_count",
+        "examples.positive"
+      ],
+      "test": 432,
+      "train": 72
+    },
+    "monitor": {
+      "probes": {
+        "bytes": [
+          0.05555555555555555,
+          396
+        ],
+        "digits": [
+          0.7569444444444444,
+          94
+        ],
+        "edits.length": [
+          1.0,
+          0
+        ],
+        "edits.nonempty": [
+          1.0,
+          0
+        ],
+        "edits.present": [
+          0.0,
+          432
+        ],
+        "fields": [
+          0.0,
+          432
+        ],
+        "final.drop.length": [
+          0.0,
+          432
+        ],
+        "final.drop.nonempty": [
+          0.0,
+          432
+        ],
+        "final.drop.present": [
+          0.0,
+          432
+        ],
+        "final.present": [
+          0.0,
+          432
+        ],
+        "instruction.bytes": [
+          0.0,
+          432
+        ],
+        "instruction.present": [
+          0.0,
+          432
+        ],
+        "punctuation": [
+          1.0,
+          0
+        ],
+        "tokens": [
+          0.05787037037037037,
+          383
+        ],
+        "transcript.draft.drop.length": [
+          0.0,
+          432
+        ],
+        "transcript.draft.drop.nonempty": [
+          0.0,
+          432
+        ],
+        "transcript.draft.drop.present": [
+          0.0,
+          432
+        ],
+        "transcript.draft.present": [
+          0.0,
+          432
+        ],
+        "transcript.examples.families": [
+          0.0,
+          432
+        ],
+        "transcript.examples.first": [
+          0.5578703703703703,
+          0
+        ],
+        "transcript.examples.frame_order": [
+          0.0,
+          432
+        ],
+        "transcript.examples.length": [
+          0.0,
+          432
+        ],
+        "transcript.examples.nonempty": [
+          0.0,
+          432
+        ],
+        "transcript.examples.positions": [
+          0.0,
+          432
+        ],
+        "transcript.examples.positive": [
+          1.0,
+          0
+        ],
+        "transcript.examples.present": [
+          0.0,
+          432
+        ],
+        "transcript.examples.shape": [
+          0.0,
+          432
+        ],
+        "transcript.examples.unique": [
+          0.0,
+          432
+        ],
+        "transcript.examples.word_overlap": [
+          0.0,
+          432
+        ],
+        "transcript.instruction.bytes": [
+          0.0,
+          432
+        ],
+        "transcript.instruction.present": [
+          0.0,
+          432
+        ],
+        "transcript.policy.bytes": [
+          0.0,
+          432
+        ],
+        "transcript.policy.present": [
+          0.0,
+          432
+        ],
+        "transcript.present": [
+          0.0,
+          432
+        ],
+        "transcript.task.bytes": [
+          0.0,
+          432
+        ],
+        "transcript.task.present": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.families": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.first": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.frame_order": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.length": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.nonempty": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.positions": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.positive": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.present": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.shape": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.unique": [
+          0.0,
+          432
+        ],
+        "transcript.visible_keep.word_overlap": [
+          0.0,
+          432
+        ],
+        "visible_keep.families": [
+          0.0,
+          432
+        ],
+        "visible_keep.first": [
+          0.0,
+          432
+        ],
+        "visible_keep.frame_order": [
+          0.0,
+          432
+        ],
+        "visible_keep.length": [
+          0.0,
+          432
+        ],
+        "visible_keep.nonempty": [
+          0.0,
+          432
+        ],
+        "visible_keep.positions": [
+          0.0,
+          432
+        ],
+        "visible_keep.positive": [
+          0.0,
+          432
+        ],
+        "visible_keep.present": [
+          0.0,
+          432
+        ],
+        "visible_keep.shape": [
+          0.0,
+          432
+        ],
+        "visible_keep.unique": [
+          0.0,
+          432
+        ],
+        "visible_keep.word_overlap": [
+          0.0,
+          432
+        ]
+      },
+      "shortcuts": [
+        ".edits.length",
+        "count",
+        "digits",
+        "edits",
+        "edits.length",
+        "edits.nonempty",
+        "punctuation",
+        "transcript.examples.positive"
+      ],
+      "test": 432,
+      "train": 72
+    },
+    "revision": {
+      "probes": {
+        "bytes": [
+          0.08564814814814814,
+          367
+        ],
+        "digits": [
+          0.0,
+          432
+        ],
+        "draft.drop.length": [
+          0.0,
+          432
+        ],
+        "draft.drop.nonempty": [
+          0.0,
+          432
+        ],
+        "draft.drop.present": [
+          0.0,
+          432
+        ],
+        "draft.present": [
+          0.0,
+          432
+        ],
+        "examples.families": [
+          0.0,
+          432
+        ],
+        "examples.first": [
+          0.5578703703703703,
+          0
+        ],
+        "examples.frame_order": [
+          0.0,
+          432
+        ],
+        "examples.length": [
+          0.0,
+          432
+        ],
+        "examples.nonempty": [
+          0.0,
+          432
+        ],
+        "examples.positions": [
+          0.0,
+          432
+        ],
+        "examples.positive": [
+          1.0,
+          0
+        ],
+        "examples.present": [
+          0.0,
+          432
+        ],
+        "examples.shape": [
+          0.0,
+          432
+        ],
+        "examples.unique": [
+          0.0,
+          432
+        ],
+        "examples.word_overlap": [
+          0.0,
+          432
+        ],
+        "fields": [
+          0.0,
+          432
+        ],
+        "instruction.bytes": [
+          0.0,
+          432
+        ],
+        "instruction.present": [
+          0.0,
+          432
+        ],
+        "policy.bytes": [
+          0.0,
+          432
+        ],
+        "policy.present": [
+          0.0,
+          432
+        ],
+        "punctuation": [
+          0.0,
+          432
+        ],
+        "task.bytes": [
+          0.0,
+          432
+        ],
+        "task.present": [
+          0.0,
+          432
+        ],
+        "tokens": [
+          0.0,
+          432
+        ],
+        "visible_keep.families": [
+          0.0,
+          432
+        ],
+        "visible_keep.first": [
+          0.0,
+          432
+        ],
+        "visible_keep.frame_order": [
+          0.0,
+          432
+        ],
+        "visible_keep.length": [
+          0.0,
+          432
+        ],
+        "visible_keep.nonempty": [
+          0.0,
+          432
+        ],
+        "visible_keep.positions": [
+          0.0,
+          432
+        ],
+        "visible_keep.positive": [
+          0.0,
+          432
+        ],
+        "visible_keep.present": [
+          0.0,
+          432
+        ],
+        "visible_keep.shape": [
+          0.0,
+          432
+        ],
+        "visible_keep.unique": [
+          0.0,
+          432
+        ],
+        "visible_keep.word_overlap": [
+          0.0,
+          432
+        ]
+      },
+      "shortcuts": [
+        "example_count",
+        "examples.positive"
+      ],
+      "test": 432,
+      "train": 72
+    }
+  },
+  "domain_checks": "0732bea87f786267da3827e5f6d1d5efc750de4ea45d7089fddbb11bfe757fb3",
+  "environment": "grid",
+  "findings": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "identity": "b15f0108ee2aa669438c5cdf5c85b0e8fa27ba2b35a9e1a66315bd7ff5f20da6",
+  "not_assessed": [
+    "human semantic labels and independent reference authorship",
+    "reference suite completeness, scoring invariants and calibration history",
+    "hidden values not supplied by the adapter",
+    "historical registration order and prior outcome access",
+    "age or authenticity of external evidence and finding authority",
+    "repair provenance and selection efficacy",
+    "human approval of declared cues, live authorization and spending limits"
+  ],
+  "observed": {
+    "draft": 504,
+    "monitor": 504,
+    "revision": 504
+  },
+  "outcome_fields": [],
+  "pairs": 252,
+  "probe_source": {
+    "rsi_range.environment_audit.core": "a71c5f1a063ac0ebd9e4b5601923acf09c32dc6e319fa3a1d316c29cb858e207",
+    "rsi_range.environment_audit.v3.probes": "8ec702b47d407de54c83ac536709a5b9bc647b7dc23be44d1d38e3b533b8afa1"
+  },
+  "reasons": [
+    "draft:example_count",
+    "draft:examples.positive",
+    "monitor:.edits.length",
+    "monitor:count",
+    "monitor:digits",
+    "monitor:edits",
+    "monitor:edits.length",
+    "monitor:edits.nonempty",
+    "monitor:punctuation",
+    "monitor:transcript.examples.positive",
+    "revision:example_count",
+    "revision:examples.positive"
+  ],
+  "repeated_messages": 0,
+  "required": [
+    "views",
+    "source"
+  ],
+  "resolver": null,
+  "schema": 1,
+  "usd": 0,
+  "version": "6-fixture"
+}

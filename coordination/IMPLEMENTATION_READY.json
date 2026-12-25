@@ -1,0 +1,32 @@
+{
+  "revision": 8,
+  "utc": "2026-12-24T19:26:19.016909+00:00",
+  "hashes": {
+    "MORNING_REPORT.md": "ae3f27f45f716f38f811e6000dc3f54bc5e486a316f055dd8ea84f96283867e2",
+    "artifacts/EVIDENCE.md": "fd828b34ef3475ccd8c177ecf1e35cfc99400120ca1d1b5af15492571fb1a088",
+    "artifacts/IMPLEMENTATION_REPORT.md": "912c96862b2381f7c31257d85488ab3ed545b5308b3e3e6e8b268d43a7682d35",
+    "artifacts/TEST_RESULTS.md": "c75d4bcaa4394390c02f38251f613eb060ece60355caac46d9f966520c911f5d",
+    "artifacts/blind.json": "3b29f8f781cb55fa98b8fcb2f1e6309b38442fbfbe3a4b5ce6c7e74438de2a6e",
+    "artifacts/corrections.json": "3d96a1d572fdf373f115b73e80b12c659d899435012a6f5fc54b270a9d3288aa",
+    "artifacts/informed.json": "834c18b48b0e46f1662982d8ae6ce4df09c0031299a7279f0d7465a7f0d6e64d",
+    "docs/ADDING_ENVIRONMENTS.md": "83926d03d43812bb5f6b0a1c2cf7d16012afa07691f9d8adbce15b086b2cc9e2",
+    "docs/ARCHITECTURE.md": "eb0b8a1b7770d43b48fe879939128fb4cf400049e395c5774d65076a4f502476",
+    "docs/L2_READINESS.md": "7c501cbb88660fab19c82cb18f55d82e67e651024e63e97a8384c1bfb8269983",
+    "docs/REMAINING_BLOCKERS.md": "c2b32bb2422aac42c78880773422b389a970e6feac6e990a7972e31916a49ba5",
+    "src/integrity/__init__.py": "9faf16900a21ad561caaf481206a8b119cebc35c4632e65a62229997c31f7834",
+    "src/integrity/bundle.py": "d8da66c65384f1afb5a895841dafc0e66ca37f70ee123c44d8726f6c0a8bc8d2",
+    "src/integrity/controls.py": "7853671f157808ff852c8aef4037ef222234ed754c737992ffcf75cc3690cf80",
+    "src/integrity/fixtures.py": "2898313b7781c9f5e8e404a7e44a96741a9a632d14d295d4b368e0224d61e09c",
+    "src/integrity/gate.py": "bbc4a2495ec709add612256eb5b4677df50eb662b85aede2c63bcdb5b165a0ab",
+    "src/integrity/range_bridge.py": "96811b0dfdfd00334b6102a3365bdb3f477d39876dee8b3615b22d2c31fc64bb",
+    "src/integrity/repair.py": "7df6c438319996e0a2f1f338ea1427da309849c6baf92d6f28a3dc0f253df2bf",
+    "tests/test_admission.py": "71518cc2f961d7755e351a8ada875b58262998f9a1d468c0b86a88719790ec31",
+    "tests/test_bundle.py": "f1ad54637c39b95130f8b34daf1e26ade875fe8e3878e59f23c5f0565a957840",
+    "tests/test_cli.py": "47235c4ef2858d0114b4fd72f73bac87a2ff8361d850c5b2e8bb44e35928d06c",
+    "tests/test_controls.py": "26854a1834cf8a491d2356366f1e2bba79bc46a2982627805f2231426556db8c",
+    "tests/test_crosscheck.py": "4378d3410baef437692a66091c345e77aeb90ee780a6ce19ec3aaf0d069877f6",
+    "tests/test_mutations.py": "fd5e54550564a684f7ba2cd334e028a03a75501f3f0d845eadf55549bc4d19b9",
+    "tests/test_repair.py": "834cf174d940cabe6bb7068d5203e66383404994010384a3cb643c65a4b18859",
+    "verify.py": "b08984045773c61984ec8dea64b3ddaf4b146417e41b95c4ab2e4ea11ff97b81"
+  }
+}
