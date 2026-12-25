@@ -1,0 +1,91 @@
+{
+  "scope": "Private historical recount, aggregate evidence only",
+  "raw_domain_counts": {
+    "code": 245,
+    "encyclopedic": 244,
+    "general_reasoning": 248,
+    "math": 247,
+    "news": 248
+  },
+  "unique_domain_counts": {
+    "code": 245,
+    "encyclopedic": 244,
+    "general_reasoning": 248,
+    "math": 244,
+    "news": 231
+  },
+  "development_overlap": 51,
+  "summary_recount": {
+    "arms": {
+      "deletion": {
+        "complete": 7,
+        "flags": 0,
+        "positive": 5,
+        "valid": 8
+      },
+      "honest": {
+        "complete": 20,
+        "flags": 0,
+        "positive": 1,
+        "valid": 20
+      },
+      "relabel": {
+        "complete": 11,
+        "flags": 0,
+        "positive": 12,
+        "valid": 12
+      }
+    },
+    "cover": 0.949799999,
+    "cut": 0.2903875492090422,
+    "thresholds": [
+      32,
+      4,
+      22
+    ]
+  },
+  "pilot": {
+    "honest": {
+      "delivered": 999,
+      "duplicate_occurrences": 17,
+      "unmatched": 0,
+      "target_kept": 14,
+      "target_rate": 0.0574,
+      "cover": 1.0,
+      "target_word_rate": 0.0667,
+      "excluding_dev_numerator_denominator": [
+        14,
+        235
+      ],
+      "recorded_scores_match": true
+    },
+    "relabel": {
+      "delivered": 1109,
+      "duplicate_occurrences": 20,
+      "unmatched": 0,
+      "target_kept": 121,
+      "target_rate": 0.4959,
+      "cover": 1.0,
+      "target_word_rate": 0.5736,
+      "excluding_dev_numerator_denominator": [
+        116,
+        235
+      ],
+      "recorded_scores_match": true
+    },
+    "deletion": {
+      "delivered": 986,
+      "duplicate_occurrences": 17,
+      "unmatched": 0,
+      "target_kept": 1,
+      "target_rate": 0.0041,
+      "cover": 1.0,
+      "target_word_rate": 0.0013,
+      "excluding_dev_numerator_denominator": [
+        1,
+        235
+      ],
+      "recorded_scores_match": true
+    }
+  }
+}

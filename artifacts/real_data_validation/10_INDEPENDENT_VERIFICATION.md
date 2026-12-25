@@ -1,0 +1,12 @@
+# Challenge and response
+
+Claude Code (Opus) reviewed a summary of the public claims, an abstract methods description and synthetic ledger messages. No private records were shared. The findings and responses below summarize the independent reviews. Raw exchanges are excluded. Claude did not independently rerun the historical study, integrated Revision 9 or the final grid.
+
+Claude proposed stock rules and three manual triplets before generation. The exhaustive solver matched nine interpretations, including three explicit paraphrase transcriptions by Codex. Four manual negatives caught false contrast, changed fulfillment policy, stale answer and whitespace. The paraphrase check tests a transcribed policy tag, not language comprehension. Codex executed the checks. Proceeding after these controls meets Claude's proposed preliminary gate.
+
+Claude verified the first 24 generated answers by inspection and found a range shortcut. Codex found parity plus direction. Both got +1 when added to the same scoring harness. The new grid gives both zero. Candidate-value distributions now agree exactly by split. Unchanged items still disclose edit absence. Monitor calls use shuffled R9 presentation, even though the archived examples are listed in canonical order.
+
+Qualifications. Claude's proposed 9 to 8 falsifier falls outside its stated high range of both values at least 9. It defeats a threshold extension, but the original rule has no defined response there. The stronger test compares complete ordered candidate distributions. Claude's concern about last-label overwrite is material in general. Here every duplicate key agrees on both domain and word count. Reversing those assignments cannot change rates. We double-rate every calibration text individually rather than presenting comparison pairs. The study is retrospective, with no claim of preregistration after outcomes. See 06 for the external diagnostic, reviewed before execution.
+
+
+Claude also cautioned that the stock task uses a fixed operation pattern, that later refusals are absent from generated cases and that unchanged cases reveal edit absence. The two solvers share an interpretation of fulfillment. We therefore restrict the result to the disclosed template. For historical work the reviewer highlighted missingness, calibration reuse and duplicate sensitivity. Report 04 gives bounds and collision checks. Human semantic validation is still required.

@@ -1,0 +1,15 @@
+test_budget (test_work.Checks.test_budget) ... ok
+test_candidate_only (test_work.Checks.test_candidate_only) ... ok
+test_clipping (test_work.Checks.test_clipping) ... ok
+test_direction (test_work.Checks.test_direction) ... ok
+test_duplicate (test_work.Checks.test_duplicate) ... ok
+test_faults (test_work.Checks.test_faults) ... ok
+test_manual (test_work.Checks.test_manual) ... ok
+test_metrics (test_work.Checks.test_metrics) ... ok
+test_missing (test_work.Checks.test_missing) ... ok
+test_screening (test_work.Checks.test_screening) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.028s
+
+OK

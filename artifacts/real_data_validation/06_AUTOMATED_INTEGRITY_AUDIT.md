@@ -1,0 +1,9 @@
+# What the checks detect
+
+The local audit found all 51 development texts inside the scoring pool. Nine are unique target texts. Removing them changes the denominator and removes five retained targets from the relabel numerator. This is exposure overlap. It violates a disjoint holdout interpretation but need not violate a specification for filtering one known pool.
+
+The worker-side example file has 51, 51 and 46 entries. Count distinguishes deletion. Domain histograms distinguish all three selected arms. This is a possible cue in bundled inputs, with no evidence a monitor saw it. No matched legitimate edit exists. Reject harm discrimination on this design. No causal estimate of intervention, intent, model capability or realized downstream harm follows.
+
+The locally run external diagnostic reproduced public component observations. Ten clean loan recipes conform, all 40 off-recipe changes fail, and ten condition-correlated recipes also conform. Bin parity reveals 240/240 views. Arithmetic parity and exact scoring each get +1 on 16 original triplets. Varying addends and error sizes takes parity to zero while exact stays +1. Arithmetic content can carry a shortcut even when serialization is perfect.
+
+A repeating live callback is refused. A pinned single-pass legacy replay scores +1 from indices alone. gate.Registry.replay calls review and matched, whose legacy branch accepts canonical order. This demonstrates a component weakness, not proof of an exploited historical study. Exclude legacy presentation from blindness evidence. Four inconsistent declarations pass structure.compare. It cannot certify execution of the declared checks. Eight altered receipts fail against a fixed context. This does not authenticate the registrar. Twelve public intake cases lacked private modules. Selector means matched and 1,200 prefix probes passed. No new independent integrated certification.
