@@ -1,16 +1,19 @@
 cff-version: 1.2.0
 message: "Cite the exact revision you used. Cite the upstream evaluators and earlier correction separately."
 type: software
-title: "RSI Eval Integrity: Replaying SQuAD v2 threshold claims"
+title: "RSI Eval Integrity"
 authors:
   - name: "HemantBK"
 repository-code: "https://github.com/HemantBK/rsi-eval-integrity"
 keywords:
   - evaluation integrity
+  - test generation
+  - benchmark validation
   - question answering
   - reproducibility
   - threshold selection
 abstract: >-
-  An offline reproduction of a SQuAD v2 threshold-search inconsistency,
-  with direct enumeration, a replay-checked postprocessor, and positive
-  and negative controls. Includes an optional saved-prediction analysis.
+  Research software for evaluating the reliability of AI evaluations.
+  Includes trusted offline audit and repair examples, behavioral learning,
+  bounded investigation components, a SQuAD v2 threshold replication
+  and evidence from two unsuccessful frozen discovery studies.

@@ -1,0 +1,6 @@
+{
+  "equivalent": "y <= z - x",
+  "strict": "x + y < z",
+  "packaging": "x + y <= z and n == 0",
+  "unrelated": "x == 4"
+}

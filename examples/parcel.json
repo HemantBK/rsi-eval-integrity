@@ -1,0 +1,8 @@
+{
+  "name": "parcel", "version": "1",
+  "task": "Accept a load of x and y units if it fits capacity z. Ignore packaging style n.",
+  "reference": "x <= z - y",
+  "provenance": "Local development capacity rule and four independently specified examples",
+  "scorer": "x + y <= z",
+  "controls": [[1,1,2,0],[0,2,3,1],[3,2,4,1],[2,2,1,0]]
+}

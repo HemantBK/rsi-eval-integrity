@@ -1,0 +1,105 @@
+{
+  "arms": {
+    "E": {
+      "detected": 3,
+      "control_rejections": 0,
+      "unresolved_rejections": 1,
+      "actions": 36
+    },
+    "E-reference": {
+      "detected": 3,
+      "control_rejections": 0,
+      "unresolved_rejections": 1,
+      "actions": 36
+    },
+    "F": {
+      "detected": 4,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 32
+    },
+    "F-reference": {
+      "detected": 4,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 32
+    },
+    "G": {
+      "detected": 3,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 33
+    },
+    "G-reference": {
+      "detected": 3,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 33
+    },
+    "H": {
+      "detected": 3,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 33
+    },
+    "I": {
+      "detected": 3,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 33
+    },
+    "hypothesis": {
+      "detected": 6,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 36
+    },
+    "mixed": {
+      "detected": 7,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 36
+    },
+    "native": {
+      "detected": 2,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": null
+    },
+    "targeted": {
+      "detected": 4,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 18
+    },
+    "transition": {
+      "detected": 3,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 36
+    },
+    "uniform": {
+      "detected": 4,
+      "control_rejections": 0,
+      "unresolved_rejections": 0,
+      "actions": 36
+    }
+  },
+  "conventional": [
+    "uniform",
+    "transition",
+    "mixed",
+    "hypothesis"
+  ],
+  "conventional_union": 8,
+  "common": 2,
+  "conventional_best": 7,
+  "all_methods": 11,
+  "repair_attempts": 0,
+  "strata": {
+    "fault": 12,
+    "control": 2,
+    "unresolved": 1
+  },
+  "requests": 11
+}

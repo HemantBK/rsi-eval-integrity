@@ -15,6 +15,13 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.11'
+      - name: Check the offline research components
+        run: |
+          python -I -S -B check.py
+          python -I -S -B demo.py
+          python -I -S -B demo.py --json > "$RUNNER_TEMP/parcel.json"
+          python -I -S -B behavior_example.py
+          python -I -S -B research/recount.py
       - name: Install the scorer dependency
         run: |
           python -m pip install --only-binary=:all: numpy==2.4.6

@@ -1,72 +1,81 @@
 # RSI Eval Integrity
 
-**Can an evaluator report 100% when every threshold scores 50%?** Yes. On two constructed questions, the Stanford SQuAD v2 script and Hugging Face’s derived scorer both report a perfect best score. Run either at its own chosen cutoff and it gets one question right.
+**Can we tell when an evaluation rewards the wrong behavior?** A model can pass every test by exploiting a shortcut. A reviewer can catch every harmful change by rejecting every legitimate correction too. A scoring program can report a result no allowed setting achieves. All three can mislead a decision about which system to trust.
 
-**Research preview · RC1.** This is a replication of a failure already described in [Hugging Face PR #926](https://github.com/huggingface/evaluate/pull/926). [Read the inspection and reuse terms](THIRD_PARTY.md#project-material).
+**The offline tools can generate tests, detect specific errors and check bounded repairs on supplied contracts.** Two frozen investigations produced **zero verified autonomous discoveries**, one on a natural evaluator and one on a synthetic exercise. A separate FilterStore pilot found **3/12** seeded faults with multiple roles and **7/12** with a mixed conventional suite. The frozen investigations had insufficient conventional coverage for a fair ranking.
 
-[Reproduce the results](docs/reproduce.md) · [Inspect the evidence](evidence/README.md) · [Read the method](docs/method.md) · [Challenge the finding](CONTRIBUTING.md)
+Our research goal is an autonomous, adaptive, multi-agent evaluation designer, self-auditor and repair system for unfamiliar environments. The public implementation still relies on people to supply the semantics. It runs without a model. [Original code is available for inspection under the existing terms.](THIRD_PARTY.md#project-material)
+
+[Architecture](ARCHITECTURE.md) · [Evidence by objective](research/CAPABILITIES.md) · [Experiments](research/RECORD.md) · [Failure analysis](research/DIAGNOSIS.md) · [Roadmap](ROADMAP.md)
+
+## Run the offline system
+
+Use CPython 3.11 on Linux or macOS. No installation, credentials, downloads or model calls are needed for this demonstration.
+
+```sh
+git clone https://github.com/HemantBK/rsi-eval-integrity.git
+cd rsi-eval-integrity
+python3 -I -S -B demo.py
+```
+
+From the repository root the last line runs two experiments with **developer-supplied semantics**.
+
+* **Audit a capacity rule.** The investigator inspects a Python interface. Search procedures propose and execute new inputs. The audit compares five scorers on all 250 allowed inputs. Two pass, including a differently written rule. A strict inequality rejects 30 valid loads. The repair procedure proposes `x + y <= z`, checks it on separate inputs, repeats admission and restores the original. Two other defects remain blocked. A four-call endpoint check already found all three defects.
+* **Audit a monitor.** Across 16 groups, an edit-only monitor flags every harmful edit and every legitimate correction. Its false alarm rate looks like zero if we test only unchanged controls. Matched corrections expose the failure. An arithmetic check separates the edits on this fixture. Injecting a metadata cue blocks dispatch.
+
+[Read the protocol and interpret the output](ARCHITECTURE.md#two-audits). These are deliberately constructed engineering examples. No system learned their intended rules from scratch.
+
+```sh
+python3 -I -S -B demo.py --json
+python3 -I -S -B check.py
+python3 -I -S -B research/recount.py
+```
+
+To run the [behavior learner](research/RECORD.md#behavior-learning) on a trusted stateful class, use `python3 -I -S -B behavior_example.py`. It adds a test input and checks an alternate implementation. A separate three-state example shows how the learner can accuse a correct program. Optional comparisons use [AALpy](compare_behavior.py) and [Hypothesis](research/generate.py).
+
+The JSON includes the search traces. The tests exercise both acceptance and rejection paths. The recount computes published aggregates, checks input eligibility and runs the exposed semantic controls. It cannot reproduce the private historical runs or authenticate their provenance.
+
+## What the system is meant to do
+
+1. Understand an unfamiliar environment’s intended capabilities, rules and behavior.
+2. Inspect its evaluations and benchmarks.
+3. Design new executable evaluations and benchmarks.
+4. Discover loopholes, shortcuts, leakage and misleading measurements.
+5. Generate adversarial and counterfactual challenges.
+6. Adapt investigation using execution feedback.
+7. Repair defective evaluations.
+8. Independently verify repairs.
+9. Improve evaluation reliability across environments.
+
+Our [capability matrix](research/CAPABILITIES.md) separates code that runs here, historical model execution, manually assisted investigations and unanswered questions. The [system diagram](ARCHITECTURE.md#execution-boundaries) marks which pieces are integrated.
+
+## What the evidence adds
+
+| Question | Observation | Limit |
+|---|---|---|
+| Can a test suite reward a shortcut? | An incorrect triangle rule passes 12/12 original prompts and 12/12 after doubling the sides. [A distinguishing control rejects it.](docs/research.md#a-shortcut-that-survives-doubling) | The panel was constructed for development. |
+| Does adding designer roles help? | [FilterStore](research/RECORD.md#filterstore) found 3/12 seeded faults with multiple roles and 7/12 with a mixed conventional suite. Repair abstained. | Different realized budgets, one environment, protected primary cases. |
+| Can the frozen investigator find an unfamiliar discrepancy? | [Both trials missed](research/DIAGNOSIS.md). In the synthetic trial it questioned 21 correct outcomes and nominated two invalid inputs. | Weak conventional coverage precludes a ranking. |
+| Does a second check prevent false alarms? | Across [32 exposed pairs repeated for three seeds](research/DIAGNOSIS.md#when-a-guard-hides-mistakes), requiring symmetry violations removed both false alarms but cut true escalations from 35/36 to 15/36. | Repeated decisions share forecasts. Equal answers can both be wrong. |
 
 ## Run the two real scorers
 
-From the repository root, with [uv](https://docs.astral.sh/uv/) installed, run
+**SQuAD v2 case study.** Both the original Stanford evaluator and its Hugging Face derivative report **100%** on two constructed questions. Every legal shared cutoff scores **50%**. Replaying the selected cutoff also gives **50%** for exact match and F1.
 
 ```sh
 uv run reproduce.py
 ```
 
-The first run may download Python and NumPy. The example needs no account, dataset download or model access. [A standard Python installation also works](docs/reproduce.md#using-python-and-pip). The command runs the pinned programs, checks every distinct decision pattern and replays both the original and corrected cutoffs.
+The first run may download Python and NumPy. [Python and pip instructions](docs/reproduce.md#using-python-and-pip) are available. The pinned evaluators remain unchanged. The investigation was assisted by researchers and coding agents. [Hugging Face PR #926](https://github.com/huggingface/evaluate/pull/926) already described the tie-handling problem and proposed grouping equal probabilities.
 
-| Same questions and predicted text | Reported best | Chosen cutoff | Replay | Attainable best | Corrected |
-|---|---:|---:|---:|---:|---:|
-| A then B, both at 0.2 | **100%** | 0.2 | **50%** | 50% | 50% |
-| B then A, both at 0.2 | 50% | 0 | 50% | 50% | 50% |
-| A at 0.2, B at 0.3 | 100% | 0.2 | 100% | 100% | 100% |
+### Why the perfect score disappears
 
-Each row holds for **both exact match and token F1**, evaluated separately. The first two rows change only the order of keys in the probability file. The third changes one probability. [Full output](evidence/primary.json)
-
-## Why the perfect score disappears
-
-A asks what flies over a field. The answer **red kite** is correct. B asks for the length of its string. The passage never gives that information, so **blue** is wrong. Both predictions assign a 0.2 probability to the question being unanswerable.
-
-SQuAD abstains when this probability is **strictly greater** than the cutoff. Below 0.2, it abstains on both and gets B right. At or above 0.2, it submits both and gets A right. Those are the only two possibilities.
-
-The search counts A as submitted while B is still abstained. That intermediate state scores two out of two. A single cutoff cannot produce it. [See the inputs](squad/inputs/) and [the exact scoring paths](docs/method.md#where-the-search-diverges).
-
-## What the evidence adds
-
-- **Prior work.** [Hugging Face PR #926](https://github.com/huggingface/evaluate/pull/926) already described this failure and proposed grouping ties. Its pinned correction passed every unrestricted-threshold control here. This is a replication and an audit of the claim.
-- **A second failure.** A reported 50% can replay perfectly while a different cutoff achieves 100%. A replay tests one point. [Enumeration tests optimality](docs/method.md#why-replay-alone-can-miss-an-error).
-- **A limit on historical claims.** On one public set of saved predictions, six probability assignments reproduce the same 13 scorer fields. The reported maximum is unattainable under one assignment and attainable under five. The historical probabilities are unknown. [Reconstruct the cases](docs/results.md#one-report-two-explanations).
-
-## What runs today
-
-```mermaid
-flowchart TD
-    A["Public inputs"] --> B["Unchanged upstream CLI"]
-    B --> C["Reported score and cutoff"]
-    C --> D["Replay in the same CLI"]
-    A --> E["Direct enumeration"]
-    A --> F["Grouped search"]
-    F --> D
-    E --> G{"Do the scores agree?"}
-    D --> G
-    G --> H["Evidence and counterexamples"]
-    X["Experimental · saved predictions"] -.-> A
-    P["Planned · autonomous discovery"] -.-> A
-    classDef live fill:#E8F3F0,stroke:#267467,color:#123D36
-    classDef study fill:#FEF4D9,stroke:#916109,color:#573B04
-    classDef future fill:#F1F3F7,stroke:#586779,color:#20354E,stroke-dasharray: 4 3
-    class A,B,C,D,E,F,G,H live
-    class X study
-    class P future
-```
-
-The public tool checks submitted scores and proposes a reversible correction to the best-score fields. The scorer files stay unchanged. Researchers and coding assistants selected the target, interpreted the rule, wrote the inputs and implemented the checks. The tool did not discover this benchmark autonomously.
-
-The wider research goal is to build an adaptive multi-agent system that can understand unfamiliar environments, design executable evaluations, audit them and verify repairs. [The roadmap and earlier results](docs/research.md) include a triangle shortcut and a negative multi-agent comparison. No result here establishes general autonomy, improved leaderboard rankings or reduced AI risk.
+Tied questions must switch together. The search can temporarily credit a decision that splits them. [Replay, enumeration and counterexamples](SQUAD.md) show why replay alone can also miss an error. The case establishes no historical leaderboard impact or reduction in AI risk.
 
 ## Reuse and review
 
-Try the [audit on your own question files](docs/reproduce.md#audit-your-own-files). We welcome a counterexample, a cheaper test that catches more failures, or independent evidence about which decision settings a benchmark permits.
+We welcome [reproductions and counterexamples](CONTRIBUTING.md). Which legal implementation would our checks reject? What inexpensive test reaches a missed behavior with the same information? Which independent source settles an ambiguous expected answer? A useful submission gives the decision, a minimal input, the contract, the observed result and a legitimate control.
 
-[Sources and rights](THIRD_PARTY.md) · [Citation metadata](CITATION.cff) · [Contribution guidelines](CONTRIBUTING.md) · [Historical context](docs/research.md#earlier-work)
+[Reproduction guide](docs/reproduce.md) · [SQuAD evidence](evidence/README.md) · [Earlier work](docs/research.md#earlier-work) · [Sources and rights](THIRD_PARTY.md) · [Citation](CITATION.cff)
+
+This is a public research preview for inspection. Original project material has no general reuse license. Existing third-party terms remain in effect.

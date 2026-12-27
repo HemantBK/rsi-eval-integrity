@@ -1,12 +1,14 @@
-# Where this fits in the research program
+# Earlier case studies in the research program
 
 The long-term aim is a general-purpose, adaptive multi-agent system that designs, audits and repairs evaluations in unfamiliar environments. A practical user would be a benchmark maintainer deciding whether a reported improvement justifies accepting a change. The first task is to make that claim checkable.
 
-This release covers a much narrower question about score attainability. An AI-assisted investigation selected the target after reading the evaluator. The team supplied the semantics, wrote a counterexample and implemented the adapter. The running programs validate files, compute witness scores, enumerate alternatives and check corrections automatically. The upstream scorer and a conventional patch already supply much of what is needed.
+The [RC1 replication](../SQUAD.md) covers a narrower question about score attainability. The [system preview](../README.md) adds executable audit, search and repair components. An AI-assisted investigation selected the target after reading the evaluator. The team supplied the semantics, wrote a counterexample and implemented the adapter. The running programs validate files, compute witness scores, enumerate alternatives and check corrections automatically. The upstream scorer and a conventional patch already supply much of what is needed.
 
 ## Evidence by capability
 
-| Research objective | Executed evidence in this distribution | Open question |
+This table describes the original RC1 case studies. See the [current capability matrix](../research/CAPABILITIES.md) for the full project.
+
+| Research objective | Evidence in the original RC1 distribution | Open question |
 |---|---|---|
 | 1. Understand unfamiliar environments | Two answer formats handled by explicit adapters | Can a system infer the intended rule from public evidence and recognize ambiguity? |
 | 2. Inspect existing evaluations | Two pinned programs and the full Evaluate interface exercised | Can the inspection transfer to unrelated graders? |
@@ -36,11 +38,11 @@ The original prompts were generated as feasibility examples. The doubling and ei
 
 ## Negative result from a separate pilot
 
-**Aggregate research note.** An earlier FilterStore pilot tested a multi-role designer against 12 resolved seeded faults. The integrated design detected **3/12** with 33 actions. A mixed conventional method detected **7/12** with 36 actions. Combining three conventional methods detected **8/12** using 108 action slots. The union measures combined coverage at a larger budget.
+**Aggregate research note.** An earlier FilterStore pilot tested a multi-role designer against 12 resolved seeded faults. The integrated design detected **3/12** with 33 actions. A mixed conventional method detected **7/12** with 36 actions. The union of three conventional source pools and a mixed selection from them detected **8/12** using 108 original action slots. The union measures combined coverage at a larger budget.
 
 One integrated detection lay outside the union. A conventional boundary check reproduced that mechanism after the fact. Auditing and repair added no detections in this run. Single-agent static and feedback variants found 3 and 4 respectively. The comparison is small, interventions and budgets differ and scientific objections remain. Nothing here establishes a multi-agent benefit.
 
-This aggregate comes from prior internal execution. The protected per-case records are excluded, so outside readers cannot independently reproduce those counts from this release. They carry no weight in the public SQuAD demonstration. A future external study needs a separately releasable panel.
+This aggregate comes from prior internal execution. [Recalculate the public projection](../research/RECORD.md#filterstore). The protected per-case records are excluded, so outside readers cannot independently reproduce those counts from this release. They carry no weight in the public SQuAD demonstration. A future external study needs a separately releasable panel.
 
 ## Earlier work
 

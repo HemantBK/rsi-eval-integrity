@@ -4,6 +4,13 @@
 
 HemantBK publishes this research preview for inspection. No general reuse license is granted for the project's original code, examples or writing. The third-party licenses below continue to govern their respective files. See [GitHub's licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 
+## System source and provenance
+
+* The original admission, finite search, behavioral learning, role-view checks and investigator code are drawn from this project's research implementations. The public integration uses local imports and explicitly supplied demonstration data. The project-material notice above applies to these original contributions.
+* [The Range subset](src/integrity/_range/) comes from an MIT-licensed RSI Range development snapshot. This distribution includes only the needed registry, contract, primitives, probes, rule verification and engine code. Imports are local and several modules are excerpts. Keep the [MIT license](src/integrity/_range/LICENSE) and [original notice](src/integrity/_range/NOTICE). The [public Range revision](https://github.com/HemantBK/rsi-range/tree/78b474b05284a68ff0082156e11271851749f580) corroborates the license and original registry and contract, but does not contain all the later development files. The notice describes the parent project. We preserve the [RSI-Control license](src/integrity/_range/third_party/RSI-Control/LICENSE) and [notice](src/integrity/_range/third_party/RSI-Control/NOTICE) for attribution. The tasks, agent prompts and scorers named in the parent notice are not included.
+* [Hypothesis 6.179.0](https://pypi.org/project/hypothesis/6.179.0/) (MPL-2.0) and [AALpy 2.1.0](https://pypi.org/project/aalpy/2.1.0/) (MIT) are optional upstream libraries, installed separately with pinned dependencies. The example generators and comparison adapters here are project code. Please check the upstream terms for each dependency.
+* The research tables contain public development fixtures, counts and de-identified summaries. No inference backend, model weights, private prompts, reviewer records, downloaded benchmark collections, or experimental account data are included. The names of prior environments identify studies and imply no endorsement.
+
 ## Included upstream code
 
 The [source inventory](squad/vendor/sources.json) gives exact public URLs, Git blob identities and SHA-256 hashes. Copies are unmodified. The scripts are imported and executed locally. No project license is applied to them.

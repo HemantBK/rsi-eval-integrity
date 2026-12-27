@@ -1,5 +1,7 @@
 # Reproduction guide
 
+The [system demonstration](../README.md#run-the-offline-system) uses the standard library. For behavior learning and input generation, see [the comparison commands](../research/RECORD.md#behavior-learning) and [eligibility checks](../research/DIAGNOSIS.md#legal-inputs). The commands below reproduce the SQuAD and triangle case studies.
+
 Use a fresh copy of the release and run commands from its root. The example is a deterministic scoring check. It does not train a model, call an API, submit predictions or require project credentials.
 
 ## Quick run
