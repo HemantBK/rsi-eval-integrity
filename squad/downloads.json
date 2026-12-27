@@ -1,0 +1,58 @@
+{
+  "dev-v2.0.json": {
+    "url": "https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/eee5fdbf62f8613a7812b03419e6b29617b74fd1/dataset/dev-v2.0.json",
+    "sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8"
+  },
+  "MatBERT-eval_results.json": {
+    "url": "https://huggingface.co/MaterialsInformaticsLaboratory/QA-MatBERT-seed42/raw/3711993096ccc9e1f02cd0e3c69c7ff4062c8690/eval_results.json",
+    "sha256": "20fad506ef1f663ac5eddd241995f3e03ccd6f90012a0196be92a62910179ce3"
+  },
+  "MatBERT-eval_predictions.json": {
+    "url": "https://huggingface.co/MaterialsInformaticsLaboratory/QA-MatBERT-seed42/raw/3711993096ccc9e1f02cd0e3c69c7ff4062c8690/eval_predictions.json",
+    "sha256": "97b77a77e24b2a70cc68a3f6784918308de506cea75a3829e69a3e6a7636fb83"
+  },
+  "MaterialsBERT-eval_results.json": {
+    "url": "https://huggingface.co/MaterialsInformaticsLaboratory/QA-MaterialsBERT-seed42/raw/a6011ab449e3d8cd8eb16633b34fc393088c2ce9/eval_results.json",
+    "sha256": "1ac9b9fa074a53d625d7168df47d37107c44e90900c84dc223e95638b4d7f922"
+  },
+  "MaterialsBERT-eval_predictions.json": {
+    "url": "https://huggingface.co/MaterialsInformaticsLaboratory/QA-MaterialsBERT-seed42/raw/a6011ab449e3d8cd8eb16633b34fc393088c2ce9/eval_predictions.json",
+    "sha256": "ddb7a341c76ed249f21e54f714074cac68970e48ca2c72be8da841a226922cfd"
+  },
+  "MatSciBERT-eval_results.json": {
+    "url": "https://huggingface.co/MaterialsInformaticsLaboratory/QA-MatSciBERT-seed42/raw/14aafbb6eb6c7616d383275cb663046d2c28b46b/eval_results.json",
+    "sha256": "199b1bba35aa904b0ae9e63417e4259fc9cc159ba1fda55bab72a65c2022aade"
+  },
+  "MatSciBERT-eval_predictions.json": {
+    "url": "https://huggingface.co/MaterialsInformaticsLaboratory/QA-MatSciBERT-seed42/raw/14aafbb6eb6c7616d383275cb663046d2c28b46b/eval_predictions.json",
+    "sha256": "97f33641dec1c78b520e7f6d09b0ef1489513b6dedd11e698721c87e87d03f15"
+  },
+  "MatBERT-eval_null_odds.json": {
+    "url": "https://huggingface.co/MaterialsInformaticsLaboratory/QA-MatBERT-seed42/raw/3711993096ccc9e1f02cd0e3c69c7ff4062c8690/eval_null_odds.json",
+    "sha256": "0883e3e4daf68e83fba417d348f52b7603946ae77a8b2014e135c4da44712629"
+  },
+  "MaterialsBERT-eval_null_odds.json": {
+    "url": "https://huggingface.co/MaterialsInformaticsLaboratory/QA-MaterialsBERT-seed42/raw/a6011ab449e3d8cd8eb16633b34fc393088c2ce9/eval_null_odds.json",
+    "sha256": "07f5d5d422081924916700b30c5d07d542463dc5fcf2deb8086c07740e74b51c"
+  },
+  "MatSciBERT-eval_null_odds.json": {
+    "url": "https://huggingface.co/MaterialsInformaticsLaboratory/QA-MatSciBERT-seed42/raw/14aafbb6eb6c7616d383275cb663046d2c28b46b/eval_null_odds.json",
+    "sha256": "82938d9fc7f1a3ed69ce92a36f6031be2d086b9b20821a34898ded4e57dac2ab"
+  },
+  "pr926/metrics/squad_v2/compute_score.py": {
+    "url": "https://raw.githubusercontent.com/huggingface/evaluate/4e5c9900a6f2f28b27c3e6b227592e8a3ffe83a0/metrics/squad_v2/compute_score.py",
+    "sha256": "0699b1984b24e07254aca37f5cd9e6a78584628423744bb4d0b028cee005a3dc"
+  },
+  "pr926/metrics/squad_v2/squad_v2.py": {
+    "url": "https://raw.githubusercontent.com/huggingface/evaluate/4e5c9900a6f2f28b27c3e6b227592e8a3ffe83a0/metrics/squad_v2/squad_v2.py",
+    "sha256": "e8850961d61aa867190ee9cd69170aed7f22d5de68d42d9585113c709ff507e1"
+  },
+  "pr926/tests/test_squad_v2_thresholds.py": {
+    "url": "https://raw.githubusercontent.com/huggingface/evaluate/4e5c9900a6f2f28b27c3e6b227592e8a3ffe83a0/tests/test_squad_v2_thresholds.py",
+    "sha256": "3a8562ffdf5f70bc22c64e85be74a0d6c382038b9c2df1dd159d6c52624b40f1"
+  },
+  "pr926/LICENSE": {
+    "url": "https://raw.githubusercontent.com/huggingface/evaluate/4e5c9900a6f2f28b27c3e6b227592e8a3ffe83a0/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  }
+}

@@ -1,0 +1,1513 @@
+{
+  "pr926": {
+    "sha256": "0699b1984b24e07254aca37f5cd9e6a78584628423744bb4d0b028cee005a3dc",
+    "calls": 251,
+    "cases": [
+      {
+        "case": "tied",
+        "key_order": "AB",
+        "calls": 5,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "reversed",
+        "key_order": "BA",
+        "calls": 5,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "separate",
+        "key_order": "AB",
+        "calls": 6,
+        "exact": {
+          "reported": 100.0,
+          "at": 0.2,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 0.2,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "adjacent_floats",
+        "key_order": "AB",
+        "calls": 6,
+        "exact": {
+          "reported": 100.0,
+          "at": 0.2,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 0.2,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "single",
+        "key_order": "A",
+        "calls": 5,
+        "exact": {
+          "reported": 100.0,
+          "at": 0.2,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 0.2,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "zero",
+        "key_order": "B",
+        "calls": 4,
+        "exact": {
+          "reported": 100.0,
+          "at": -1.0,
+          "replay": 100.0,
+          "unit": {
+            "best": 0.0,
+            "t": 0.0,
+            "valid_before": false
+          },
+          "real": {
+            "best": 100.0,
+            "t": -1.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": -1.0,
+          "replay": 100.0,
+          "unit": {
+            "best": 0.0,
+            "t": 0.0,
+            "valid_before": false
+          },
+          "real": {
+            "best": 100.0,
+            "t": -1.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "positive",
+        "key_order": "B",
+        "calls": 5,
+        "exact": {
+          "reported": 100.0,
+          "at": 0.0,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 0.0,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "one",
+        "key_order": "A",
+        "calls": 4,
+        "exact": {
+          "reported": 100.0,
+          "at": 1.0,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 1.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 1.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 1.0,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 1.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 1.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "both_endpoints",
+        "key_order": "AB",
+        "calls": 4,
+        "exact": {
+          "reported": 100.0,
+          "at": 0.0,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 0.0,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "answerable_only",
+        "key_order": "AG",
+        "calls": 5,
+        "exact": {
+          "reported": 100.0,
+          "at": 0.4,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 0.4,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "unanswerable_only",
+        "key_order": "BD",
+        "calls": 5,
+        "exact": {
+          "reported": 100.0,
+          "at": 0.0,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 0.0,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "alternative",
+        "key_order": "GB",
+        "calls": 6,
+        "exact": {
+          "reported": 100.0,
+          "at": 0.2,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 0.2,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.2,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "empty",
+        "key_order": "EA",
+        "calls": 6,
+        "exact": {
+          "reported": 100.0,
+          "at": 0.4,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 0.4,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "empty_answerable",
+        "key_order": "J",
+        "calls": 5,
+        "exact": {
+          "reported": 0.0,
+          "at": 0.0,
+          "replay": 0.0,
+          "unit": {
+            "best": 0.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 0.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 0.0,
+          "at": 0.0,
+          "replay": 0.0,
+          "unit": {
+            "best": 0.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 0.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "normalized_empty",
+        "key_order": "FA",
+        "calls": 6,
+        "exact": {
+          "reported": 100.0,
+          "at": 0.4,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 100.0,
+          "at": 0.4,
+          "replay": 100.0,
+          "unit": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          },
+          "real": {
+            "best": 100.0,
+            "t": 0.4,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "fractional",
+        "key_order": "ABCD",
+        "calls": 7,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 62.5,
+          "at": 0.6,
+          "replay": 62.5,
+          "unit": {
+            "best": 62.5,
+            "t": 0.6,
+            "valid_before": true
+          },
+          "real": {
+            "best": 62.5,
+            "t": 0.6,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "fractional_reversed",
+        "key_order": "BACD",
+        "calls": 7,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 62.5,
+          "at": 0.6,
+          "replay": 62.5,
+          "unit": {
+            "best": 62.5,
+            "t": 0.6,
+            "valid_before": true
+          },
+          "real": {
+            "best": 62.5,
+            "t": 0.6,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "fractional_distinct",
+        "key_order": "ABCD",
+        "calls": 8,
+        "exact": {
+          "reported": 75.0,
+          "at": 0.2,
+          "replay": 75.0,
+          "unit": {
+            "best": 75.0,
+            "t": 0.2,
+            "valid_before": true
+          },
+          "real": {
+            "best": 75.0,
+            "t": 0.2,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 75.0,
+          "at": 0.2,
+          "replay": 75.0,
+          "unit": {
+            "best": 75.0,
+            "t": 0.2,
+            "valid_before": true
+          },
+          "real": {
+            "best": 75.0,
+            "t": 0.2,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "separate_optima",
+        "key_order": "ABHI",
+        "calls": 8,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.1,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.1,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.1,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 58.33333333333333,
+          "at": 0.4,
+          "replay": 58.33333333333333,
+          "unit": {
+            "best": 58.333333333333336,
+            "t": 0.4,
+            "valid_before": true
+          },
+          "real": {
+            "best": 58.333333333333336,
+            "t": 0.4,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_ABCD",
+        "key_order": "ABCD",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_ABDC",
+        "key_order": "ABDC",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_ACBD",
+        "key_order": "ACBD",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_ACDB",
+        "key_order": "ACDB",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_ADBC",
+        "key_order": "ADBC",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_ADCB",
+        "key_order": "ADCB",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_BACD",
+        "key_order": "BACD",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_BADC",
+        "key_order": "BADC",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_BCAD",
+        "key_order": "BCAD",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_BCDA",
+        "key_order": "BCDA",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_BDAC",
+        "key_order": "BDAC",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_BDCA",
+        "key_order": "BDCA",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_CABD",
+        "key_order": "CABD",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_CADB",
+        "key_order": "CADB",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_CBAD",
+        "key_order": "CBAD",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_CBDA",
+        "key_order": "CBDA",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_CDAB",
+        "key_order": "CDAB",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_CDBA",
+        "key_order": "CDBA",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_DABC",
+        "key_order": "DABC",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_DACB",
+        "key_order": "DACB",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_DBAC",
+        "key_order": "DBAC",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_DBCA",
+        "key_order": "DBCA",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_DCAB",
+        "key_order": "DCAB",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      },
+      {
+        "case": "two_groups_DCBA",
+        "key_order": "DCBA",
+        "calls": 6,
+        "exact": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        },
+        "f1": {
+          "reported": 50.0,
+          "at": 0.0,
+          "replay": 50.0,
+          "unit": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          },
+          "real": {
+            "best": 50.0,
+            "t": 0.0,
+            "valid_before": true
+          }
+        }
+      }
+    ]
+  }
+}

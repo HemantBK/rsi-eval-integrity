@@ -1,0 +1,74 @@
+[
+  {
+    "answer": true,
+    "family": "1,1,1",
+    "id": "0-1",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [26, 26, 26] equilateral?"
+  },
+  {
+    "answer": false,
+    "family": "11/12,11/12,1",
+    "id": "1-1",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [12, 11, 11] equilateral?"
+  },
+  {
+    "answer": false,
+    "family": "11/14,6/7,1",
+    "id": "3-0",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [11, 12, 14] isosceles?"
+  },
+  {
+    "answer": true,
+    "family": "1,1,1",
+    "id": "0-0",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [13, 13, 13] equilateral?"
+  },
+  {
+    "answer": false,
+    "family": "11/14,6/7,1",
+    "id": "3-1",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [12, 14, 11] isosceles?"
+  },
+  {
+    "answer": true,
+    "family": "1,1,1",
+    "id": "2-1",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [34, 34, 34] isosceles?"
+  },
+  {
+    "answer": true,
+    "family": "9/16,7/8,1",
+    "id": "4-0",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [9, 14, 16] scalene?"
+  },
+  {
+    "answer": true,
+    "family": "1,1,1",
+    "id": "2-0",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [17, 17, 17] isosceles?"
+  },
+  {
+    "answer": false,
+    "family": "4/15,7/15,1",
+    "id": "5-1",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [7, 15, 4] scalene?"
+  },
+  {
+    "answer": false,
+    "family": "11/12,11/12,1",
+    "id": "1-0",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [11, 12, 11] equilateral?"
+  },
+  {
+    "answer": false,
+    "family": "4/15,7/15,1",
+    "id": "5-0",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [4, 7, 15] scalene?"
+  },
+  {
+    "answer": true,
+    "family": "9/16,7/8,1",
+    "id": "4-1",
+    "prompt": "Return a single JSON boolean true or false. Return false if any side is nonpositive or any side exceeds the sum of the others. Otherwise equilateral means all equal, isosceles at least two equal, scalene all different. Is [14, 16, 9] scalene?"
+  }
+]

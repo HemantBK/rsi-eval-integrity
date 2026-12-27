@@ -1,0 +1,3 @@
+# Never include third-party text or the optional PR checkout.
+.rsi-data/
+.venv-wrapper/

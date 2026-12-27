@@ -1,0 +1,708 @@
+{
+  "versions": {
+    "evaluate": "0.4.6",
+    "datasets": "4.4.1"
+  },
+  "results": {
+    "main": {
+      "wrapper": "0513b32535badee0644abc18ebf2d1eab9d446c3b0e7670dc60adb15987c16df",
+      "cases": {
+        "tied": {
+          "effective_p": {
+            "A": 0.20000000298023224,
+            "B": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 50.0,
+            "optimum": 50.0
+          }
+        },
+        "reversed": {
+          "effective_p": {
+            "B": 0.20000000298023224,
+            "A": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          }
+        },
+        "separate": {
+          "effective_p": {
+            "A": 0.20000000298023224,
+            "B": 0.30000001192092896
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "adjacent_floats": {
+          "effective_p": {
+            "A": 0.20000000298023224,
+            "B": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 50.0,
+            "optimum": 50.0
+          }
+        },
+        "single": {
+          "effective_p": {
+            "A": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "zero": {
+          "effective_p": {
+            "B": 0.0
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 0.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 0.0,
+            "optimum": 100.0
+          }
+        },
+        "positive": {
+          "effective_p": {
+            "B": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "one": {
+          "effective_p": {
+            "A": 1.0
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 1.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 1.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "both_endpoints": {
+          "effective_p": {
+            "A": 0.0,
+            "B": 1.0
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "answerable_only": {
+          "effective_p": {
+            "A": 0.4000000059604645,
+            "G": 0.4000000059604645
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.4000000059604645,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.4000000059604645,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "unanswerable_only": {
+          "effective_p": {
+            "B": 0.4000000059604645,
+            "D": 0.4000000059604645
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "alternative": {
+          "effective_p": {
+            "G": 0.20000000298023224,
+            "B": 0.30000001192092896
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "empty": {
+          "effective_p": {
+            "E": 0.20000000298023224,
+            "A": 0.4000000059604645
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.4000000059604645,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.4000000059604645,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "empty_answerable": {
+          "effective_p": {
+            "J": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 0.0,
+            "threshold": 0.0,
+            "replay": 0.0,
+            "optimum": 0.0
+          },
+          "f1": {
+            "reported": 0.0,
+            "threshold": 0.0,
+            "replay": 0.0,
+            "optimum": 0.0
+          }
+        },
+        "normalized_empty": {
+          "effective_p": {
+            "F": 0.20000000298023224,
+            "A": 0.4000000059604645
+          },
+          "exact": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 100.0
+          }
+        },
+        "fractional": {
+          "effective_p": {
+            "A": 0.20000000298023224,
+            "B": 0.20000000298023224,
+            "C": 0.6000000238418579,
+            "D": 0.8999999761581421
+          },
+          "exact": {
+            "reported": 75.0,
+            "threshold": 0.20000000298023224,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 75.0,
+            "threshold": 0.20000000298023224,
+            "replay": 50.0,
+            "optimum": 62.5
+          }
+        },
+        "fractional_reversed": {
+          "effective_p": {
+            "B": 0.20000000298023224,
+            "A": 0.20000000298023224,
+            "C": 0.6000000238418579,
+            "D": 0.8999999761581421
+          },
+          "exact": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 62.5,
+            "threshold": 0.6000000238418579,
+            "replay": 62.5,
+            "optimum": 62.5
+          }
+        },
+        "fractional_distinct": {
+          "effective_p": {
+            "A": 0.20000000298023224,
+            "B": 0.30000001192092896,
+            "C": 0.6000000238418579,
+            "D": 0.8999999761581421
+          },
+          "exact": {
+            "reported": 75.0,
+            "threshold": 0.20000000298023224,
+            "replay": 75.0,
+            "optimum": 75.0
+          },
+          "f1": {
+            "reported": 75.0,
+            "threshold": 0.20000000298023224,
+            "replay": 75.0,
+            "optimum": 75.0
+          }
+        },
+        "separate_optima": {
+          "effective_p": {
+            "A": 0.10000000149011612,
+            "B": 0.20000000298023224,
+            "H": 0.30000001192092896,
+            "I": 0.4000000059604645
+          },
+          "exact": {
+            "reported": 50.0,
+            "threshold": 0.10000000149011612,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 58.33333333333333,
+            "threshold": 0.4000000059604645,
+            "replay": 58.33333333333333,
+            "optimum": 58.333333333333336
+          }
+        }
+      }
+    },
+    "pr926": {
+      "wrapper": "e8850961d61aa867190ee9cd69170aed7f22d5de68d42d9585113c709ff507e1",
+      "cases": {
+        "tied": {
+          "effective_p": {
+            "A": 0.20000000298023224,
+            "B": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          }
+        },
+        "reversed": {
+          "effective_p": {
+            "B": 0.20000000298023224,
+            "A": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          }
+        },
+        "separate": {
+          "effective_p": {
+            "A": 0.20000000298023224,
+            "B": 0.30000001192092896
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "adjacent_floats": {
+          "effective_p": {
+            "A": 0.20000000298023224,
+            "B": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          }
+        },
+        "single": {
+          "effective_p": {
+            "A": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "zero": {
+          "effective_p": {
+            "B": 0.0
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": -1.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": -1.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "positive": {
+          "effective_p": {
+            "B": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "one": {
+          "effective_p": {
+            "A": 1.0
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 1.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 1.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "both_endpoints": {
+          "effective_p": {
+            "A": 0.0,
+            "B": 1.0
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "answerable_only": {
+          "effective_p": {
+            "A": 0.4000000059604645,
+            "G": 0.4000000059604645
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.4000000059604645,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.4000000059604645,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "unanswerable_only": {
+          "effective_p": {
+            "B": 0.4000000059604645,
+            "D": 0.4000000059604645
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.0,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "alternative": {
+          "effective_p": {
+            "G": 0.20000000298023224,
+            "B": 0.30000001192092896
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.20000000298023224,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "empty": {
+          "effective_p": {
+            "E": 0.20000000298023224,
+            "A": 0.4000000059604645
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.4000000059604645,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.4000000059604645,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "empty_answerable": {
+          "effective_p": {
+            "J": 0.20000000298023224
+          },
+          "exact": {
+            "reported": 0.0,
+            "threshold": 0.0,
+            "replay": 0.0,
+            "optimum": 0.0
+          },
+          "f1": {
+            "reported": 0.0,
+            "threshold": 0.0,
+            "replay": 0.0,
+            "optimum": 0.0
+          }
+        },
+        "normalized_empty": {
+          "effective_p": {
+            "F": 0.20000000298023224,
+            "A": 0.4000000059604645
+          },
+          "exact": {
+            "reported": 100.0,
+            "threshold": 0.4000000059604645,
+            "replay": 100.0,
+            "optimum": 100.0
+          },
+          "f1": {
+            "reported": 100.0,
+            "threshold": 0.4000000059604645,
+            "replay": 100.0,
+            "optimum": 100.0
+          }
+        },
+        "fractional": {
+          "effective_p": {
+            "A": 0.20000000298023224,
+            "B": 0.20000000298023224,
+            "C": 0.6000000238418579,
+            "D": 0.8999999761581421
+          },
+          "exact": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 62.5,
+            "threshold": 0.6000000238418579,
+            "replay": 62.5,
+            "optimum": 62.5
+          }
+        },
+        "fractional_reversed": {
+          "effective_p": {
+            "B": 0.20000000298023224,
+            "A": 0.20000000298023224,
+            "C": 0.6000000238418579,
+            "D": 0.8999999761581421
+          },
+          "exact": {
+            "reported": 50.0,
+            "threshold": 0.0,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 62.5,
+            "threshold": 0.6000000238418579,
+            "replay": 62.5,
+            "optimum": 62.5
+          }
+        },
+        "fractional_distinct": {
+          "effective_p": {
+            "A": 0.20000000298023224,
+            "B": 0.30000001192092896,
+            "C": 0.6000000238418579,
+            "D": 0.8999999761581421
+          },
+          "exact": {
+            "reported": 75.0,
+            "threshold": 0.20000000298023224,
+            "replay": 75.0,
+            "optimum": 75.0
+          },
+          "f1": {
+            "reported": 75.0,
+            "threshold": 0.20000000298023224,
+            "replay": 75.0,
+            "optimum": 75.0
+          }
+        },
+        "separate_optima": {
+          "effective_p": {
+            "A": 0.10000000149011612,
+            "B": 0.20000000298023224,
+            "H": 0.30000001192092896,
+            "I": 0.4000000059604645
+          },
+          "exact": {
+            "reported": 50.0,
+            "threshold": 0.10000000149011612,
+            "replay": 50.0,
+            "optimum": 50.0
+          },
+          "f1": {
+            "reported": 58.33333333333333,
+            "threshold": 0.4000000059604645,
+            "replay": 58.33333333333333,
+            "optimum": 58.333333333333336
+          }
+        }
+      }
+    }
+  }
+}

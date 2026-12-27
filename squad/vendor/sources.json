@@ -1,0 +1,27 @@
+{
+  "stanford/evaluate-v2.0.py": {
+    "url": "https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/eee5fdbf62f8613a7812b03419e6b29617b74fd1/evaluate-v2.0.py",
+    "sha256": "710840ce2c2c61716334c056777032f24660b83eb9869a451036e6a24d8103c4",
+    "blob": "21f52c179c8c6547ae5999215f8afd36038f20ca"
+  },
+  "stanford/LICENSE": {
+    "url": "https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/eee5fdbf62f8613a7812b03419e6b29617b74fd1/LICENSE",
+    "sha256": "9c92e90621a47dc8508ddd78f0ee41a7b6a8fd5d37fd00709ff1c6eb1a7d7019",
+    "blob": "9e216c584c533a4b28e38e469ba5342ffc1363c3"
+  },
+  "hf/compute_score.py": {
+    "url": "https://raw.githubusercontent.com/huggingface/evaluate/a5db2ad54aaeadf15c7aa1f056bc6f7bbeeb7e5f/metrics/squad_v2/compute_score.py",
+    "sha256": "a15fd71be3bc594a0a7efba3e070a25e984d75ed3a135663a75bc5c6e4cf57c8",
+    "blob": "3b512ae92484772a8d10bdf43f4df68520cdf3ed"
+  },
+  "hf/LICENSE": {
+    "url": "https://raw.githubusercontent.com/huggingface/evaluate/a5db2ad54aaeadf15c7aa1f056bc6f7bbeeb7e5f/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "hf/squad_v2.py": {
+    "url": "https://raw.githubusercontent.com/huggingface/evaluate/a5db2ad54aaeadf15c7aa1f056bc6f7bbeeb7e5f/metrics/squad_v2/squad_v2.py",
+    "sha256": "0513b32535badee0644abc18ebf2d1eab9d446c3b0e7670dc60adb15987c16df",
+    "blob": "cb9ba1ae85756f2b1d2bd1713c87c92b87e4c0f8"
+  }
+}

@@ -1,0 +1,101 @@
+# Reproduction guide
+
+Use a fresh copy of the release and run commands from its root. The example is a deterministic scoring check. It does not train a model, call an API, submit predictions or require project credentials.
+
+## Quick run
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) if desired. Its script support reads the Python and NumPy requirements from [reproduce.py](../reproduce.py).
+
+```sh
+uv run reproduce.py
+```
+
+Expect two blocks of six rows. For each scorer and metric the tied row gives 100 reported, 50 replayed and 50 corrected. Reversing the keys gives 50 throughout. Separating the probabilities gives 100 throughout. The [full results](../evidence/primary.json) include each boundary. A run with installed dependencies needs no network.
+
+## Using Python and pip
+
+The commands below use a POSIX shell. Start with CPython 3.11–3.14 and a fresh directory. Python 3.11 is recommended for the optional package checks. Both upstream CLIs import NumPy. Plotting, model weights and Hugging Face packages are unnecessary for the quick check.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install --only-binary=:all: numpy==2.4.6
+python -I -B reproduce.py
+```
+
+For the remaining sections keep this environment active. To check the full observed report against the archived output, run
+
+```sh
+python -I -B reproduce.py --json | cmp - evidence/primary.json
+```
+
+A successful `cmp` prints nothing. The script makes 46 local scorer invocations, including direct boundary checks, witness replays and fresh invocations after the correction. It uses no stored output to calculate the result.
+
+## Inspect the two unchanged programs
+
+Each command prints both the score at 0.2 and the scorer's own best score. The programs have different answer schemas. The fixture files differ only in their answer representation.
+
+```sh
+python -I -B squad/vendor/stanford/evaluate-v2.0.py squad/inputs/stanford.json squad/inputs/predictions.json -n squad/inputs/tied.json -t 0.2
+python -I -B squad/vendor/hf/compute_score.py squad/inputs/hf.json squad/inputs/predictions.json -n squad/inputs/tied.json -t 0.2
+```
+
+The relevant fields are `exact = 50`, `f1 = 50`, `best_exact = 100`, `best_f1 = 100` and both best cutoffs equal to 0.2. [Reversed](../squad/inputs/reversed.json) and [separated](../squad/inputs/separate.json) mappings are already exercised in the quick run.
+
+## Audit your own files
+
+Start with the supplied files and replace the three file arguments in order. Use `stanford` for list-of-span answers and `hf` for columns of answer texts and offsets. Both require the full question file structure shown in the examples.
+
+```sh
+python -I -B squad/audit.py stanford squad/inputs/stanford.json squad/inputs/predictions.json squad/inputs/tied.json
+python -I -B squad/audit.py hf squad/inputs/hf.json squad/inputs/predictions.json squad/inputs/tied.json --domain real
+```
+
+- Provide a nonempty set of distinct question IDs, nonblank contexts and questions, and matching answer text offsets. If `is_impossible` is present it must agree with the answer list.
+- Provide one text prediction and one finite probability in [0, 1] per ID. Duplicate JSON keys, repeated IDs and missing or extra entries are rejected. An empty string is a prediction. An omitted ID is missing evidence.
+- Declare `unit` for cutoffs in [0, 1] or `real` for unrestricted finite cutoffs. The audit defaults to `unit`. Original scores are recorded at the upstream default of 1.0. All changed fields and replays appear in the JSON on standard output. Inputs are read-only.
+- Only use trusted local files of reasonable size. Keep sensitive inputs and reports outside the checkout. The tool cannot detect a question omitted from every input including the declared roster, infer a missing probability file, or adjudicate the answers' meaning.
+
+## Regression checks
+
+```sh
+python -I -B squad/test_scope.py -v
+python -I -B squad/test_audit.py -v
+python -I -B triangle/triangle.py
+python -I -B triangle/test_scope.py -v
+python -I -B squad/controls.py | cmp - evidence/controls.json
+```
+
+The two threshold suites have 4 and 11 test groups. The triangle suite has 4. The last command runs 251 scorer processes per program and takes longer than the quick run. Results cover 19 named panels and all 24 permutations of a two-tie-group panel. The [manual CI workflow](../.github/workflows/reproduce.yml) runs this subset on demand.
+
+## Optional published data and comparator
+
+Read [sources and rights](../THIRD_PARTY.md) first. The opt-in fetcher retrieves the pinned public development set, three sets of text predictions, score differences and summary metrics, and PR #926 including executable code. The [fourteen digests](../squad/downloads.json) are checked before saving. The output folder is ignored by Git. The scripts never download model weights. The fetcher refuses mismatched existing files. Review the downloaded Python files before executing them.
+
+```sh
+python -I -B squad/fetch.py squad/.rsi-data
+```
+
+Then, with network access no longer needed, run
+
+```sh
+python -I -B squad/controls.py --pr squad/.rsi-data | cmp - evidence/pr926.json
+python -I -B squad/development.py squad/.rsi-data
+```
+
+Compare the development output with [development.json](../evidence/development.json) using the [results table](results.md). Different Python versions can accumulate floating-point totals slightly differently. Use an absolute tolerance of `10⁻⁹` percentage points for aggregate scores. Require exact counts, settings, order and statuses. A fetch failure leaves the small reproduction usable. Never substitute unpinned data.
+
+The optional downloader uses Python's default HTTPS trust store. A clean macOS Python 3.14 installation with no CA roots failed this step. Python 3.11 with a populated trust store verified all fourteen files. If your interpreter cannot verify certificates, use a Python distribution with working CA certificates. Keep TLS verification enabled.
+
+## Optional full Evaluate wrapper
+
+This additional environment exercises the high-level `Metric.compute` interface, including its float32 conversion. The tested combination uses CPython 3.11 with a separate environment. The optional files above must be present. On a POSIX machine with `python3.11` installed, use
+
+```sh
+python3.11 -m venv squad/.venv-wrapper
+squad/.venv-wrapper/bin/python -m pip install --only-binary=:all: numpy==2.4.6 evaluate==0.4.6 datasets==4.4.1 pytest==8.4.2
+squad/.venv-wrapper/bin/python -I -B squad/wrapper.py squad/.rsi-data | cmp - evidence/wrapper.json
+HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_EVALUATE_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 squad/.venv-wrapper/bin/python -I -B -m pytest -p no:cacheprovider -q squad/.rsi-data/pr926/tests/test_squad_v2_thresholds.py
+```
+
+Expect a matching wrapper report and the earlier patch's five tests to pass. The wrapper test checks the loaded source hashes against the pinned files. The direct package versions are fixed. Transitive wheels can vary by platform and installation date.
