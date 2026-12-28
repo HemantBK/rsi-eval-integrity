@@ -1,8 +1,36 @@
 # Reproduction guide
 
-The [system demonstration](../README.md#run-the-offline-system) uses the standard library. For behavior learning and input generation, see [the comparison commands](../research/RECORD.md#behavior-learning) and [eligibility checks](../research/DIAGNOSIS.md#legal-inputs). The commands below reproduce the SQuAD and triangle case studies.
+The [system demonstration](../README.md#run-the-offline-system) uses the standard library. For behavior learning and input generation, see [the comparison commands](../research/RECORD.md#behavior-learning) and [eligibility checks](../research/DIAGNOSIS.md#legal-inputs). The sections after the system checks cover SQuAD and triangle.
 
 Use a fresh copy of the release and run commands from its root. The example is a deterministic scoring check. It does not train a model, call an API, submit predictions or require project credentials.
+
+## System and semantic audits
+
+Use CPython 3.11 from the root of a clean copy. These commands need no package installation.
+
+```sh
+python3 -I -S -B demo.py
+python3 -I -S -B demo.py --json
+python3 -I -S -B semantic_example.py
+python3 -I -S -B semantic_example.py --json
+python3 -I -S -B behavior_example.py
+python3 -I -S -B research/recount.py
+python3 -I -S -B research/analysis.py
+python3 -I -S -B check.py
+```
+
+[Interpret the original example](../ARCHITECTURE.md#two-audits) and [semantic example](../research/SEMANTICS.md#run-the-development-examples). The latter accepts one restricted predicate, restores the original on two rejections, withholds repair on a clean grader, then tests a new trace. The recounts calculate totals from public data. They cannot recover confidential trials. The tests also exercise invalid inputs, abstention, shared-error controls and legitimate alternatives.
+
+With [uv](https://docs.astral.sh/uv/getting-started/installation/) available, the optional commands below use the dependency versions declared at the top of each script. Package downloads may be required.
+
+```sh
+uv run research/generate.py
+uv run compare_behavior.py
+uv run --python 3.11 research/sql.py
+uv run --python 3.11 research/sql.py --finite
+```
+
+[Input eligibility](../research/DIAGNOSIS.md#legal-inputs) and [behavioral learning](../research/RECORD.md#behavior-learning) have separate comparisons. Both SQL commands exercise the upstream grader. Expect grades 0, 1, 1, 0 on both controls. The second adds the [finite SQLite check](../research/SQL.md#why-a-cheap-comparator-suffices) against [saved counts](../research/finite.json). The remaining sections concern the SQuAD and triangle cases.
 
 ## Quick run
 

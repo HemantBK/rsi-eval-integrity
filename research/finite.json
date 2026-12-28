@@ -1,0 +1,39 @@
+{
+  "population": {
+    "invalid": 7576,
+    "legal": 216,
+    "references": 92
+  },
+  "methods": {
+    "fixed": {
+      "correct": 7792,
+      "faults_exposed": 7576,
+      "row_cost": 46752,
+      "valid_preserved": 216
+    },
+    "random": {
+      "correct": 7368,
+      "false_accept": 424,
+      "faults_exposed": 7152,
+      "row_cost": 46752,
+      "valid_preserved": 216
+    },
+    "reference": {
+      "correct": 7792,
+      "faults_exposed": 7576,
+      "row_cost": 38752,
+      "valid_preserved": 216
+    },
+    "static": {
+      "correct": 7792,
+      "faults_exposed": 7576,
+      "valid_preserved": 216
+    },
+    "tailored": {
+      "correct": 7792,
+      "faults_exposed": 7576,
+      "row_cost": 23376,
+      "valid_preserved": 216
+    }
+  }
+}

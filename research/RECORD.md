@@ -4,6 +4,10 @@ These experiments answer different questions. Adding their counts together would
 
 **What a reader can reproduce.** [Run the source](../README.md#run-the-offline-system) for the current demonstrations. Run `python3 -I -S -B research/recount.py` to recalculate the public summaries. The CSV and JSON files are derived records. Aggregate checks can detect omissions and arithmetic conflicts within the released tables. They cannot authenticate subjects, verify private implementations or recover a blind experiment. We retain unsuccessful and out-of-domain attempts.
 
+## Semantic inference, test generation and repair
+
+[The semantic comparisons](SEMANTICS.md) cover the two interrupted studies, rule coverage, legitimate alternatives, consistency, automatic test inspection, formal constraints, feedback and the decision to withhold transfer. [The SQL study](SQL.md) separates improvements from changing the input, changing the grading rule and using a conventional static comparator. [The grouped data](observations.json) and [recount](analysis.py) support arithmetic checks. Protected primary cases remain unavailable.
+
 ## Reproducible cases
 
 | Question and inputs | Comparison and result | What the result means |

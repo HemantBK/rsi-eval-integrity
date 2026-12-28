@@ -12,8 +12,10 @@ keywords:
   - question answering
   - reproducibility
   - threshold selection
+  - semantic testing
+  - software evaluation
 abstract: >-
   Research software for evaluating the reliability of AI evaluations.
-  Includes trusted offline audit and repair examples, behavioral learning,
-  bounded investigation components, a SQuAD v2 threshold replication
+  Includes finite audit and repair examples, behavioral learning, semantic
+  forecasts, matched shadow comparisons, SQuAD and SQL scorer checks,
   and evidence from two unsuccessful frozen discovery studies.

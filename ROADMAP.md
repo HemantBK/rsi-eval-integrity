@@ -1,21 +1,31 @@
 # What would change the research decision?
 
+The question is whether investigation improves evaluation reliability over the cheapest adequate alternative. These are proposed decision rules for future research. The completed studies retain their original protocols.
+
 ## Next experiment · separate forecasting from investigation
 
-The investigator often questioned correct behavior. A strict symmetry veto discarded many real failures. The cheapest open question is whether independent specification-first forecasting can reduce false accusations without missing faults that preserve the obvious invariants.
+**First distinguish required behavior from one permissible example.** In the [paired replay](research/SEMANTICS.md#the-transfer-decision), ordering could move a false rule earlier or later, but could never make that rule sound. Do this development check before committing another unfamiliar evaluator.
 
-Use a **development comparison** before another blind study. Have a separate author write small public contracts, correct alternatives, ambiguous cases and balanced symmetric and asymmetric faults. Preserve the original evaluations. Commit the expected behavior and an independent arithmetic or executable adjudication before inspecting any investigator's answer. Keep this development panel permanently separate from a later fresh selection.
+Give each method the same signature, documentation, example budget and legal input pool. Use independently authored tasks in which superficially similar examples can mean all tied winners qualify, only one wins by a stated tie-break, or the tie is unspecified. Include a misleading reference, shared implementation errors and faults preserving a simple invariant. Separately vary source visibility, with a length control. Record predictions and support **before** revealing behavior. Keep the adjudication and additional legitimate responses outside the investigator.
 
-* **Match information and cost.** Give all search methods the same documented interface, domain constraints, query limits and inputs for the semantic test. Use direct conventional checks and property-based generation. Hold candidate inputs fixed to isolate the effect of showing implementation source to the forecaster. Compare documentation-only and source-visible forecasts with length controls. Fix the three-sample rule before data collection, and compare it with the same number of source-visible samples. Report the cheaper single forecast separately.
-* **Require eligibility.** Run the actual binding, membership, replay and nomination path for every condition. Require useful distinct legal exploration in every seed, with interface-specific minimums fixed in advance. Count a dropped slot, error, ambiguous answer or abstention explicitly. A comparison with a failed floor cannot support a ranking.
-* **Count harm as well as benefit.** Report escalations against correct alternatives, true discoveries, misses, abstentions and cost by independently authored environment. Separate wrong expectations from genuine mismatches. Retain shared-forecast dependence. Treat fewer false escalations as a gain only if true detections do not fall overall or in a prespecified defect class. If direct conventional checks cover all cases, there is no room for incremental detection on that panel.
-* **Decide whether to continue.** Reject added complexity if a simple technique matches it. If the evidence supports a change, freeze it before selecting a new target. A target exposed during diagnosis cannot be reused as a fresh trial. Test repair only after independent confirmation of discovery.
+Compare exact example replay, direct documentation predictions, a conventional set or bound check and executable rules. Count all planned slots, invalid actions, abstentions, confirmed defects, wrong permissions and false accusations. Score the **entire allowed set** on finite domains. Report known legitimate acceptances explicitly. If the full method ties the best simple check, retain that check. A gain must preserve legitimate alternatives, detect additional defects and survive an equal-coverage comparison. If missing information explains the failure, report ambiguity and test whether one independently supplied clarification resolves it.
+
+## Subsequent decisions
+
+| Question and dependency | Comparison and evidence required | Advance or stop |
+|---|---|---|
+| Can every method exercise the evaluator? Requires documented legal inputs and independently checked controls. | For each method and seed compare planned, executed, distinct eligible and reference-defined actions. Include syntax, runtime and truncation failures. Set common floors before any holdout. | Advance only if all floors are met and both defect and clean controls are reachable. Otherwise fix the interface on exposed data and withhold rankings. |
+| Does feedback help? Requires stable semantics and counted opportunities. | Compare separately driven fixed, random, property-based, adaptive and shuffled-feedback schedules at matched call and effort caps. Preserve traces and first valid witnesses. | Require more independently verified detections than the strongest comparator without added false accusations, lost coverage or a worse defect class. Keep fixed search on a tie. |
+| Are more roles useful? Requires a viable single investigator. | Compare one designer, one adaptive designer, and the same budget split across designer, critic and coordinator. Record disagreement, unique discoveries, omitted calls and effective tokens. | Keep a role only when its effect survives an equal-budget ablation. Otherwise remove it from the proposed method. |
+| Can a frozen investigator make a genuine discovery? Requires eligibility and independent custody. | Freeze tools, sources, prompts, scoring and limits before a separate selector chooses an unfamiliar evaluator. Compare with conventional testing and a general coding agent where feasible. Count technical failures. | Require an independently reproduced, minimal discrepancy under documented semantics and a valid control. A baseline tie can support bounded autonomy only. If the system needs a new adapter after selection, retain an integration failure. |
+| Is a correction safe? Requires a confirmed defect. | Compare the original, a simple patch, the proposed edit, credible bad patches and restoration. A separate verifier checks withheld valid alternatives, counterexamples, regressions and that the task itself is unchanged. | Require the witness fixed, independently supplied bad solutions rejected, all protected behaviors preserved and original results restored. Reject a failing edit. Withhold repair if discovery or truth is unresolved. |
+| Does it transfer? Requires multiple independent selections. | Apply the same frozen system to different evaluator families, including numerical, stateful and benchmark-grading tasks. Report per-family results, engineering interventions and resource costs. Use environments as the replication unit. | Require repeatable incremental benefit under prespecified uncertainty and cost criteria. Restrict claims to supported families after a failure. Never count another seed or a repaired exposed case as a fresh target. |
 
 ## Useful outside contributions
 
-1. A clean alternative wrongly rejected by this package, with the public contract supporting it.
-2. A cheaper selector or a type-compatible call that still violates a documented semantic constraint.
-3. A pair of independently adjudicated benchmarks on which plausible implementations agree for the wrong reason.
-4. Independent reproduction on a different machine, including failed commands and counterevidence.
+1. A lawful alternative our current checks reject, with an independent contract.
+2. A cheaper selector or a type-compatible call outside the intended domain.
+3. A case where several plausible implementations agree for the wrong reason.
+4. A reproduction on another machine, including failed commands.
 
 [How to contribute safely](CONTRIBUTING.md) · [Evidence by capability](research/CAPABILITIES.md) · [Current experimental record](research/RECORD.md)

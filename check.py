@@ -6,7 +6,13 @@ from pathlib import Path
 if __name__ == "__main__":
     root = Path(__file__).resolve().parent
     sys.path.insert(0, str(root / "src"))
-    required = {"adjudication", "behavior", "designer", "pipeline", "recount", "relation", "worksheet"}
+    required = {
+        "adjudication", "behavior", "bounds", "choice", "clauses",
+        "decisions", "designer", "fresh", "joint", "peer_sets", "pipeline",
+        "profile", "program", "projection", "proposals", "recount",
+        "relation", "release", "science", "selection", "shadow",
+        "trace_repair", "worksheet",
+    }
     missing = [name for name in sorted(required) if not (root / "tests" / ("test_" + name + ".py")).is_file()]
     if missing:
         raise SystemExit("Missing required test modules  " + ", ".join(missing))

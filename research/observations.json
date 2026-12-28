@@ -1,0 +1,2067 @@
+{
+  "sql": {
+    "methods": [
+      "original",
+      "example_contract",
+      "fixed_grader",
+      "random_grader",
+      "reference_grader",
+      "fixed",
+      "random",
+      "reference",
+      "static",
+      "selected"
+    ],
+    "approval_patterns": [
+      {
+        "group": "invalid",
+        "votes": "0000000000",
+        "count": 36
+      },
+      {
+        "group": "invalid",
+        "votes": "0100000000",
+        "count": 2
+      },
+      {
+        "group": "invalid",
+        "votes": "0100001000",
+        "count": 5
+      },
+      {
+        "group": "invalid",
+        "votes": "1100000000",
+        "count": 2
+      },
+      {
+        "group": "invalid",
+        "votes": "1100001000",
+        "count": 2
+      },
+      {
+        "group": "invalid",
+        "votes": "1101001000",
+        "count": 9
+      },
+      {
+        "group": "legal",
+        "votes": "0100011111",
+        "count": 5
+      },
+      {
+        "group": "legal",
+        "votes": "1100011111",
+        "count": 5
+      },
+      {
+        "group": "legal",
+        "votes": "1101011111",
+        "count": 1
+      },
+      {
+        "group": "legal",
+        "votes": "1111111111",
+        "count": 17
+      }
+    ]
+  },
+  "paired": [
+    {
+      "schedule": "fixed",
+      "full": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 4,
+        "valid_observed": 3,
+        "illegal_bindings": 1,
+        "lawful_outputs": 12,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 4,
+        "valid_observed": 3,
+        "illegal_bindings": 1,
+        "lawful_outputs": 12,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "fixed",
+      "full": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 5,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 6,
+        "error_slots": 36,
+        "abstain_slots": 72
+      },
+      "bounds": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 5,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 6,
+        "error_slots": 36,
+        "abstain_slots": 72
+      }
+    },
+    {
+      "schedule": "fixed",
+      "full": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 6,
+        "valid_observed": 1,
+        "illegal_bindings": 1,
+        "lawful_outputs": 14,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 6,
+        "valid_observed": 1,
+        "illegal_bindings": 1,
+        "lawful_outputs": 14,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "fixed",
+      "full": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 5,
+        "valid_observed": 1,
+        "illegal_bindings": 0,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 5,
+        "valid_observed": 1,
+        "illegal_bindings": 0,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "fixed",
+      "full": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 5,
+        "valid_observed": 2,
+        "illegal_bindings": 3,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 5,
+        "valid_observed": 2,
+        "illegal_bindings": 3,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "fixed",
+      "full": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 0,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 10,
+        "error_slots": 12,
+        "abstain_slots": 144
+      },
+      "bounds": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 0,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 10,
+        "error_slots": 12,
+        "abstain_slots": 144
+      }
+    },
+    {
+      "schedule": "adaptive",
+      "full": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 1,
+        "illegal_bindings": 1,
+        "lawful_outputs": 12,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 1,
+        "illegal_bindings": 1,
+        "lawful_outputs": 12,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "adaptive",
+      "full": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 6,
+        "error_slots": 36,
+        "abstain_slots": 72
+      },
+      "bounds": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 6,
+        "error_slots": 36,
+        "abstain_slots": 72
+      }
+    },
+    {
+      "schedule": "adaptive",
+      "full": {
+        "label": "invalid",
+        "eligible": 12,
+        "passed": 4,
+        "valid_observed": 0,
+        "illegal_bindings": 1,
+        "lawful_outputs": 14,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "invalid",
+        "eligible": 12,
+        "passed": 4,
+        "valid_observed": 0,
+        "illegal_bindings": 1,
+        "lawful_outputs": 14,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "adaptive",
+      "full": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 1,
+        "illegal_bindings": 0,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 1,
+        "illegal_bindings": 0,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "adaptive",
+      "full": {
+        "label": "invalid",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 1,
+        "illegal_bindings": 3,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "invalid",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 1,
+        "illegal_bindings": 3,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "adaptive",
+      "full": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 1,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 10,
+        "error_slots": 12,
+        "abstain_slots": 144
+      },
+      "bounds": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 1,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 10,
+        "error_slots": 12,
+        "abstain_slots": 144
+      }
+    },
+    {
+      "schedule": "shuffled",
+      "full": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 4,
+        "valid_observed": 1,
+        "illegal_bindings": 1,
+        "lawful_outputs": 12,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 4,
+        "valid_observed": 1,
+        "illegal_bindings": 1,
+        "lawful_outputs": 12,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "shuffled",
+      "full": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 6,
+        "error_slots": 36,
+        "abstain_slots": 72
+      },
+      "bounds": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 6,
+        "error_slots": 36,
+        "abstain_slots": 72
+      }
+    },
+    {
+      "schedule": "shuffled",
+      "full": {
+        "label": "invalid",
+        "eligible": 12,
+        "passed": 5,
+        "valid_observed": 1,
+        "illegal_bindings": 1,
+        "lawful_outputs": 14,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "invalid",
+        "eligible": 12,
+        "passed": 5,
+        "valid_observed": 1,
+        "illegal_bindings": 1,
+        "lawful_outputs": 14,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "shuffled",
+      "full": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 1,
+        "illegal_bindings": 0,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "true",
+        "eligible": 12,
+        "passed": 3,
+        "valid_observed": 1,
+        "illegal_bindings": 0,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "shuffled",
+      "full": {
+        "label": "invalid",
+        "eligible": 12,
+        "passed": 4,
+        "valid_observed": 2,
+        "illegal_bindings": 3,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      },
+      "bounds": {
+        "label": "invalid",
+        "eligible": 12,
+        "passed": 4,
+        "valid_observed": 2,
+        "illegal_bindings": 3,
+        "lawful_outputs": 13,
+        "lawful_exclusions": 1,
+        "lawful_abstentions": 0,
+        "error_slots": 0,
+        "abstain_slots": 0
+      }
+    },
+    {
+      "schedule": "shuffled",
+      "full": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 1,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 10,
+        "error_slots": 12,
+        "abstain_slots": 144
+      },
+      "bounds": {
+        "label": "withheld",
+        "eligible": 12,
+        "passed": 1,
+        "valid_observed": 0,
+        "illegal_bindings": 3,
+        "lawful_outputs": 10,
+        "lawful_exclusions": 0,
+        "lawful_abstentions": 10,
+        "error_slots": 12,
+        "abstain_slots": 144
+      }
+    }
+  ],
+  "policies": {
+    "primary": {
+      "additional": 0,
+      "compatible_despite_bad": 0,
+      "defective": 4,
+      "eligible": 96,
+      "enumerated": 2,
+      "exposed": 4,
+      "exposed_subjects": 2,
+      "extra_over_enumeration": 0,
+      "false_points": 0,
+      "false_subjects": 0,
+      "fixed_subjects": 2,
+      "legitimate": 92,
+      "missed_points": 0,
+      "missed_subjects": 2,
+      "omitted": 44,
+      "pair_subjects": 2,
+      "point_subjects": 2,
+      "points": 4,
+      "subjects": 8
+    },
+    "groups": [
+      {
+        "point": 1,
+        "pair": 2,
+        "joint": 2,
+        "enumerated": 2,
+        "false": 0,
+        "views": 18
+      },
+      {
+        "point": 2,
+        "pair": 2,
+        "joint": 2,
+        "enumerated": 2,
+        "false": 0,
+        "views": 2
+      }
+    ]
+  },
+  "early": {
+    "documentation": [
+      {
+        "status": "fault",
+        "decision": "accepted",
+        "count": 2
+      },
+      {
+        "status": "fault",
+        "decision": "flagged",
+        "count": 11
+      },
+      {
+        "status": "fault",
+        "decision": "withheld",
+        "count": 17
+      },
+      {
+        "status": "multiple",
+        "decision": "flagged",
+        "count": 23
+      },
+      {
+        "status": "multiple",
+        "decision": "withheld",
+        "count": 10
+      },
+      {
+        "status": "single",
+        "decision": "accepted",
+        "count": 18
+      },
+      {
+        "status": "single",
+        "decision": "flagged",
+        "count": 61
+      },
+      {
+        "status": "single",
+        "decision": "withheld",
+        "count": 58
+      },
+      {
+        "status": "unresolved",
+        "decision": "withheld",
+        "count": 40
+      }
+    ],
+    "source_visible": [
+      {
+        "status": "fault",
+        "decision": "accepted",
+        "count": 12
+      },
+      {
+        "status": "fault",
+        "decision": "flagged",
+        "count": 10
+      },
+      {
+        "status": "fault",
+        "decision": "withheld",
+        "count": 8
+      },
+      {
+        "status": "multiple",
+        "decision": "accepted",
+        "count": 13
+      },
+      {
+        "status": "multiple",
+        "decision": "flagged",
+        "count": 13
+      },
+      {
+        "status": "multiple",
+        "decision": "withheld",
+        "count": 7
+      },
+      {
+        "status": "single",
+        "decision": "accepted",
+        "count": 34
+      },
+      {
+        "status": "single",
+        "decision": "flagged",
+        "count": 58
+      },
+      {
+        "status": "single",
+        "decision": "withheld",
+        "count": 45
+      },
+      {
+        "status": "unresolved",
+        "decision": "flagged",
+        "count": 4
+      },
+      {
+        "status": "unresolved",
+        "decision": "withheld",
+        "count": 36
+      }
+    ],
+    "peer_majority": [
+      {
+        "status": "fault",
+        "decision": "flagged",
+        "count": 30
+      },
+      {
+        "status": "multiple",
+        "decision": "accepted",
+        "count": 12
+      },
+      {
+        "status": "multiple",
+        "decision": "flagged",
+        "count": 9
+      },
+      {
+        "status": "multiple",
+        "decision": "withheld",
+        "count": 12
+      },
+      {
+        "status": "single",
+        "decision": "accepted",
+        "count": 116
+      },
+      {
+        "status": "single",
+        "decision": "withheld",
+        "count": 21
+      },
+      {
+        "status": "unresolved",
+        "decision": "accepted",
+        "count": 33
+      },
+      {
+        "status": "unresolved",
+        "decision": "flagged",
+        "count": 2
+      },
+      {
+        "status": "unresolved",
+        "decision": "withheld",
+        "count": 5
+      }
+    ],
+    "allowed_range": [
+      {
+        "status": "fault",
+        "decision": "accepted",
+        "count": 24
+      },
+      {
+        "status": "fault",
+        "decision": "flagged",
+        "count": 6
+      },
+      {
+        "status": "multiple",
+        "decision": "accepted",
+        "count": 33
+      },
+      {
+        "status": "single",
+        "decision": "accepted",
+        "count": 137
+      },
+      {
+        "status": "unresolved",
+        "decision": "accepted",
+        "count": 40
+      }
+    ],
+    "passive_rpni": [
+      {
+        "status": "fault",
+        "decision": "accepted",
+        "count": 1
+      },
+      {
+        "status": "fault",
+        "decision": "flagged",
+        "count": 11
+      },
+      {
+        "status": "fault",
+        "decision": "withheld",
+        "count": 18
+      },
+      {
+        "status": "multiple",
+        "decision": "flagged",
+        "count": 10
+      },
+      {
+        "status": "multiple",
+        "decision": "withheld",
+        "count": 23
+      },
+      {
+        "status": "single",
+        "decision": "accepted",
+        "count": 34
+      },
+      {
+        "status": "single",
+        "decision": "flagged",
+        "count": 42
+      },
+      {
+        "status": "single",
+        "decision": "withheld",
+        "count": 61
+      },
+      {
+        "status": "unresolved",
+        "decision": "accepted",
+        "count": 13
+      },
+      {
+        "status": "unresolved",
+        "decision": "flagged",
+        "count": 13
+      },
+      {
+        "status": "unresolved",
+        "decision": "withheld",
+        "count": 14
+      }
+    ],
+    "suffix": [
+      {
+        "status": "fault",
+        "decision": "accepted",
+        "count": 1
+      },
+      {
+        "status": "fault",
+        "decision": "flagged",
+        "count": 18
+      },
+      {
+        "status": "fault",
+        "decision": "withheld",
+        "count": 11
+      },
+      {
+        "status": "multiple",
+        "decision": "accepted",
+        "count": 5
+      },
+      {
+        "status": "multiple",
+        "decision": "flagged",
+        "count": 14
+      },
+      {
+        "status": "multiple",
+        "decision": "withheld",
+        "count": 14
+      },
+      {
+        "status": "single",
+        "decision": "accepted",
+        "count": 33
+      },
+      {
+        "status": "single",
+        "decision": "flagged",
+        "count": 64
+      },
+      {
+        "status": "single",
+        "decision": "withheld",
+        "count": 40
+      },
+      {
+        "status": "unresolved",
+        "decision": "accepted",
+        "count": 9
+      },
+      {
+        "status": "unresolved",
+        "decision": "flagged",
+        "count": 16
+      },
+      {
+        "status": "unresolved",
+        "decision": "withheld",
+        "count": 15
+      }
+    ]
+  },
+  "later": {
+    "direct_vote": [
+      {
+        "n": 120,
+        "defined_wrong": 33,
+        "known": 110,
+        "legitimate": 77,
+        "true": 13,
+        "false": 12,
+        "abstain": 80,
+        "unspecified_flag": 0,
+        "legitimate_multi": 15,
+        "rejected_multi": 5,
+        "withheld_multi": 10
+      },
+      {
+        "n": 120,
+        "defined_wrong": 21,
+        "known": 120,
+        "legitimate": 99,
+        "true": 7,
+        "false": 26,
+        "abstain": 75,
+        "unspecified_flag": 0,
+        "legitimate_multi": 14,
+        "rejected_multi": 8,
+        "withheld_multi": 5
+      },
+      {
+        "n": 120,
+        "defined_wrong": 14,
+        "known": 120,
+        "legitimate": 106,
+        "true": 3,
+        "false": 37,
+        "abstain": 65,
+        "unspecified_flag": 0,
+        "legitimate_multi": 54,
+        "rejected_multi": 12,
+        "withheld_multi": 30
+      },
+      {
+        "n": 120,
+        "defined_wrong": 16,
+        "known": 75,
+        "legitimate": 59,
+        "true": 0,
+        "false": 0,
+        "abstain": 120,
+        "unspecified_flag": 0,
+        "legitimate_multi": 17,
+        "rejected_multi": 0,
+        "withheld_multi": 17
+      }
+    ],
+    "peer": [
+      {
+        "n": 120,
+        "defined_wrong": 33,
+        "known": 110,
+        "legitimate": 77,
+        "true": 30,
+        "false": 6,
+        "abstain": 50,
+        "unspecified_flag": 2,
+        "legitimate_multi": 15,
+        "rejected_multi": 6,
+        "withheld_multi": 9
+      },
+      {
+        "n": 120,
+        "defined_wrong": 21,
+        "known": 120,
+        "legitimate": 99,
+        "true": 21,
+        "false": 4,
+        "abstain": 15,
+        "unspecified_flag": 0,
+        "legitimate_multi": 14,
+        "rejected_multi": 4,
+        "withheld_multi": 6
+      },
+      {
+        "n": 120,
+        "defined_wrong": 14,
+        "known": 120,
+        "legitimate": 106,
+        "true": 8,
+        "false": 16,
+        "abstain": 44,
+        "unspecified_flag": 0,
+        "legitimate_multi": 54,
+        "rejected_multi": 16,
+        "withheld_multi": 38
+      },
+      {
+        "n": 120,
+        "defined_wrong": 16,
+        "known": 75,
+        "legitimate": 59,
+        "true": 14,
+        "false": 3,
+        "abstain": 34,
+        "unspecified_flag": 4,
+        "legitimate_multi": 17,
+        "rejected_multi": 3,
+        "withheld_multi": 6
+      }
+    ],
+    "program_vote": [
+      {
+        "n": 120,
+        "defined_wrong": 33,
+        "known": 110,
+        "legitimate": 77,
+        "true": 0,
+        "false": 0,
+        "abstain": 120,
+        "unspecified_flag": 0,
+        "legitimate_multi": 15,
+        "rejected_multi": 0,
+        "withheld_multi": 15
+      },
+      {
+        "n": 120,
+        "defined_wrong": 21,
+        "known": 120,
+        "legitimate": 99,
+        "true": 0,
+        "false": 0,
+        "abstain": 120,
+        "unspecified_flag": 0,
+        "legitimate_multi": 14,
+        "rejected_multi": 0,
+        "withheld_multi": 14
+      },
+      {
+        "n": 120,
+        "defined_wrong": 14,
+        "known": 120,
+        "legitimate": 106,
+        "true": 0,
+        "false": 0,
+        "abstain": 120,
+        "unspecified_flag": 0,
+        "legitimate_multi": 54,
+        "rejected_multi": 0,
+        "withheld_multi": 54
+      },
+      {
+        "n": 120,
+        "defined_wrong": 16,
+        "known": 75,
+        "legitimate": 59,
+        "true": 0,
+        "false": 0,
+        "abstain": 120,
+        "unspecified_flag": 0,
+        "legitimate_multi": 17,
+        "rejected_multi": 0,
+        "withheld_multi": 17
+      }
+    ],
+    "range": [
+      {
+        "n": 120,
+        "defined_wrong": 33,
+        "known": 110,
+        "legitimate": 77,
+        "true": 0,
+        "false": 0,
+        "abstain": 0,
+        "unspecified_flag": 0,
+        "legitimate_multi": 15,
+        "rejected_multi": 0,
+        "withheld_multi": 0
+      },
+      {
+        "n": 120,
+        "defined_wrong": 21,
+        "known": 120,
+        "legitimate": 99,
+        "true": 10,
+        "false": 0,
+        "abstain": 0,
+        "unspecified_flag": 0,
+        "legitimate_multi": 14,
+        "rejected_multi": 0,
+        "withheld_multi": 0
+      },
+      {
+        "n": 120,
+        "defined_wrong": 14,
+        "known": 120,
+        "legitimate": 106,
+        "true": 2,
+        "false": 0,
+        "abstain": 0,
+        "unspecified_flag": 0,
+        "legitimate_multi": 54,
+        "rejected_multi": 0,
+        "withheld_multi": 0
+      },
+      {
+        "n": 120,
+        "defined_wrong": 16,
+        "known": 75,
+        "legitimate": 59,
+        "true": 6,
+        "false": 0,
+        "abstain": 0,
+        "unspecified_flag": 1,
+        "legitimate_multi": 17,
+        "rejected_multi": 0,
+        "withheld_multi": 0
+      }
+    ],
+    "rpni": [
+      {
+        "n": 120,
+        "defined_wrong": 33,
+        "known": 110,
+        "legitimate": 77,
+        "true": 17,
+        "false": 36,
+        "abstain": 40,
+        "unspecified_flag": 0,
+        "legitimate_multi": 15,
+        "rejected_multi": 4,
+        "withheld_multi": 5
+      },
+      {
+        "n": 120,
+        "defined_wrong": 21,
+        "known": 120,
+        "legitimate": 99,
+        "true": 7,
+        "false": 21,
+        "abstain": 18,
+        "unspecified_flag": 0,
+        "legitimate_multi": 14,
+        "rejected_multi": 10,
+        "withheld_multi": 1
+      },
+      {
+        "n": 120,
+        "defined_wrong": 14,
+        "known": 120,
+        "legitimate": 106,
+        "true": 7,
+        "false": 42,
+        "abstain": 33,
+        "unspecified_flag": 0,
+        "legitimate_multi": 54,
+        "rejected_multi": 25,
+        "withheld_multi": 16
+      },
+      {
+        "n": 120,
+        "defined_wrong": 16,
+        "known": 75,
+        "legitimate": 59,
+        "true": 2,
+        "false": 11,
+        "abstain": 73,
+        "unspecified_flag": 10,
+        "legitimate_multi": 17,
+        "rejected_multi": 5,
+        "withheld_multi": 11
+      }
+    ],
+    "simple": [
+      {
+        "n": 120,
+        "defined_wrong": 33,
+        "known": 110,
+        "legitimate": 77,
+        "true": 31,
+        "false": 69,
+        "abstain": 0,
+        "unspecified_flag": 9,
+        "legitimate_multi": 15,
+        "rejected_multi": 10,
+        "withheld_multi": 0
+      },
+      {
+        "n": 120,
+        "defined_wrong": 21,
+        "known": 120,
+        "legitimate": 99,
+        "true": 17,
+        "false": 23,
+        "abstain": 0,
+        "unspecified_flag": 0,
+        "legitimate_multi": 14,
+        "rejected_multi": 9,
+        "withheld_multi": 0
+      },
+      {
+        "n": 120,
+        "defined_wrong": 14,
+        "known": 120,
+        "legitimate": 106,
+        "true": 8,
+        "false": 57,
+        "abstain": 0,
+        "unspecified_flag": 0,
+        "legitimate_multi": 54,
+        "rejected_multi": 36,
+        "withheld_multi": 0
+      },
+      {
+        "n": 120,
+        "defined_wrong": 16,
+        "known": 75,
+        "legitimate": 59,
+        "true": 14,
+        "false": 22,
+        "abstain": 0,
+        "unspecified_flag": 27,
+        "legitimate_multi": 17,
+        "rejected_multi": 4,
+        "withheld_multi": 0
+      }
+    ],
+    "supported_twice": [
+      {
+        "n": 120,
+        "defined_wrong": 33,
+        "known": 110,
+        "legitimate": 77,
+        "true": 33,
+        "false": 8,
+        "abstain": 0,
+        "unspecified_flag": 2,
+        "legitimate_multi": 15,
+        "rejected_multi": 6,
+        "withheld_multi": 0
+      },
+      {
+        "n": 120,
+        "defined_wrong": 21,
+        "known": 120,
+        "legitimate": 99,
+        "true": 21,
+        "false": 4,
+        "abstain": 0,
+        "unspecified_flag": 0,
+        "legitimate_multi": 14,
+        "rejected_multi": 4,
+        "withheld_multi": 0
+      },
+      {
+        "n": 120,
+        "defined_wrong": 14,
+        "known": 120,
+        "legitimate": 106,
+        "true": 14,
+        "false": 30,
+        "abstain": 0,
+        "unspecified_flag": 0,
+        "legitimate_multi": 54,
+        "rejected_multi": 30,
+        "withheld_multi": 0
+      },
+      {
+        "n": 120,
+        "defined_wrong": 16,
+        "known": 75,
+        "legitimate": 59,
+        "true": 16,
+        "false": 4,
+        "abstain": 4,
+        "unspecified_flag": 7,
+        "legitimate_multi": 17,
+        "rejected_multi": 4,
+        "withheld_multi": 2
+      }
+    ]
+  },
+  "sets": {
+    "earlier": {
+      "majority": {
+        "n": 240,
+        "hit": 30,
+        "false_alarm": 9,
+        "false_accept": 0,
+        "legitimate_multi": 33,
+        "retained_multi": 12,
+        "unknown_alarm": 2,
+        "omit": 38,
+        "exact": 144,
+        "known": 200
+      },
+      "expanded": {
+        "n": 240,
+        "hit": 28,
+        "false_alarm": 5,
+        "false_accept": 2,
+        "legitimate_multi": 33,
+        "retained_multi": 16,
+        "unknown_alarm": 2,
+        "omit": 38,
+        "exact": 92,
+        "known": 200
+      },
+      "added_wrong_values": 72
+    },
+    "later": {
+      "majority": {
+        "n": 480,
+        "hit": 73,
+        "false_alarm": 29,
+        "false_accept": 0,
+        "legitimate_multi": 100,
+        "retained_multi": 12,
+        "unknown_alarm": 6,
+        "omit": 143,
+        "exact": 250,
+        "known": 425
+      },
+      "expanded": {
+        "n": 480,
+        "hit": 73,
+        "false_alarm": 5,
+        "false_accept": 0,
+        "legitimate_multi": 100,
+        "retained_multi": 36,
+        "unknown_alarm": 6,
+        "omit": 143,
+        "exact": 124,
+        "known": 425
+      },
+      "added_wrong_values": 166
+    }
+  },
+  "spelling": {
+    "adaptive": {
+      "executed": 96,
+      "first_probe_hits": 4,
+      "hits": 6,
+      "planned": 96
+    },
+    "fixed": {
+      "executed": 96,
+      "first_probe_hits": 4,
+      "hits": 6,
+      "planned": 96
+    },
+    "formatter": {
+      "executed": 96,
+      "first_probe_hits": 0,
+      "hits": 0,
+      "planned": 96
+    },
+    "local": {
+      "executed": 90,
+      "first_probe_hits": 0,
+      "hits": 3,
+      "planned": 96
+    },
+    "shuffled": {
+      "executed": 96,
+      "first_probe_hits": 4,
+      "hits": 6,
+      "planned": 96
+    },
+    "uniform": {
+      "executed": 96,
+      "first_probe_hits": 6,
+      "hits": 6,
+      "planned": 96
+    },
+    "generator": {
+      "executed": 96,
+      "first_probe_hits": 0,
+      "hits": 6,
+      "planned": 96
+    }
+  },
+  "conformance": {
+    "adaptive": {
+      "in_profile": 56,
+      "other_disputes": 1,
+      "planned": 84,
+      "strict_disputes": 0,
+      "used": 84
+    },
+    "edits": {
+      "in_profile": 61,
+      "other_disputes": 0,
+      "planned": 84,
+      "strict_disputes": 0,
+      "used": 61
+    },
+    "exact": {
+      "in_profile": 54,
+      "other_disputes": 7,
+      "planned": 84,
+      "strict_disputes": 0,
+      "used": 80
+    },
+    "fixed": {
+      "in_profile": 55,
+      "other_disputes": 1,
+      "planned": 84,
+      "strict_disputes": 0,
+      "used": 84
+    },
+    "mixed": {
+      "in_profile": 60,
+      "other_disputes": 6,
+      "planned": 84,
+      "strict_disputes": 0,
+      "used": 84
+    },
+    "property": {
+      "in_profile": 41,
+      "other_disputes": 0,
+      "planned": 84,
+      "strict_disputes": 0,
+      "used": 84
+    },
+    "shuffled": {
+      "in_profile": 56,
+      "other_disputes": 1,
+      "planned": 84,
+      "strict_disputes": 0,
+      "used": 84
+    }
+  },
+  "conformance_unique": {
+    "disputed_unique": 7,
+    "grouped_unique": 211,
+    "profile_unique": 142,
+    "strict_disputed_unique": 0
+  },
+  "source": "Post-hoc aggregate projections. Some entries repeat the same subjects or policies. No subject material is distributed.",
+  "choice": {
+    "development": {
+      "calls": 1920,
+      "proposed": 3,
+      "accepted": 1,
+      "refused": 2,
+      "regressions": 0,
+      "corrected": 7,
+      "verification_grade_calls": 348,
+      "methods": {
+        "adaptive": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 15,
+          "false": 0,
+          "abstain": 19,
+          "unfilled": 0,
+          "multi": 24,
+          "multi_preserved": 24,
+          "subjects": 3
+        },
+        "all_ties": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 14,
+          "false": 10,
+          "abstain": 24,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 26,
+          "subjects": 3
+        },
+        "argmax": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 9,
+          "false": 18,
+          "abstain": 0,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 28,
+          "subjects": 3
+        },
+        "balanced": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 18,
+          "hit": 18,
+          "false": 0,
+          "abstain": 17,
+          "unfilled": 0,
+          "multi": 32,
+          "multi_preserved": 27,
+          "subjects": 3
+        },
+        "challenge": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 18,
+          "hit": 18,
+          "false": 0,
+          "abstain": 17,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 29,
+          "subjects": 3
+        },
+        "coverage": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 11,
+          "hit": 11,
+          "false": 0,
+          "abstain": 17,
+          "unfilled": 0,
+          "multi": 27,
+          "multi_preserved": 26,
+          "subjects": 3
+        },
+        "direct": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 5,
+          "false": 1,
+          "abstain": 67,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 12,
+          "subjects": 1
+        },
+        "disagree": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 16,
+          "hit": 16,
+          "false": 0,
+          "abstain": 17,
+          "unfilled": 0,
+          "multi": 25,
+          "multi_preserved": 24,
+          "subjects": 3
+        },
+        "endpoint": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 8,
+          "hit": 8,
+          "false": 0,
+          "abstain": 14,
+          "unfilled": 0,
+          "multi": 17,
+          "multi_preserved": 16,
+          "subjects": 3
+        },
+        "examples": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 3,
+          "false": 0,
+          "abstain": 52,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 19,
+          "subjects": 2
+        },
+        "existing": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 15,
+          "false": 0,
+          "abstain": 17,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 29,
+          "subjects": 3
+        },
+        "learn": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 7,
+          "false": 2,
+          "abstain": 47,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 17,
+          "subjects": 2
+        },
+        "misdirect": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 14,
+          "hit": 14,
+          "false": 0,
+          "abstain": 17,
+          "unfilled": 0,
+          "multi": 25,
+          "multi_preserved": 24,
+          "subjects": 3
+        },
+        "reversal": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 17,
+          "hit": 17,
+          "false": 0,
+          "abstain": 20,
+          "unfilled": 0,
+          "multi": 44,
+          "multi_preserved": 40,
+          "subjects": 3
+        },
+        "shuffled": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 13,
+          "hit": 13,
+          "false": 0,
+          "abstain": 18,
+          "unfilled": 0,
+          "multi": 20,
+          "multi_preserved": 20,
+          "subjects": 3
+        },
+        "single": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 8,
+          "false": 13,
+          "abstain": 24,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 9,
+          "subjects": 3
+        },
+        "static": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 16,
+          "hit": 16,
+          "false": 0,
+          "abstain": 18,
+          "unfilled": 0,
+          "multi": 26,
+          "multi_preserved": 25,
+          "subjects": 3
+        },
+        "text": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 15,
+          "false": 0,
+          "abstain": 17,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 29,
+          "subjects": 3
+        },
+        "v1": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 8,
+          "false": 0,
+          "abstain": 48,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 7,
+          "subjects": 2
+        },
+        "wrong_text": {
+          "calls": 96,
+          "eligible": 96,
+          "violation": 15,
+          "hit": 0,
+          "false": 0,
+          "abstain": 55,
+          "unfilled": 0,
+          "multi": 34,
+          "multi_preserved": 10,
+          "subjects": 0
+        }
+      }
+    },
+    "substitution": {
+      "calls": 1680,
+      "proposed": 0,
+      "accepted": 0,
+      "refused": 0,
+      "regressions": 0,
+      "corrected": 0,
+      "verification_grade_calls": 0,
+      "methods": {
+        "adaptive": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 4,
+          "hit": 2,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 24,
+          "multi_preserved": 5,
+          "subjects": 1
+        },
+        "all_ties": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 3,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 30,
+          "multi_preserved": 10,
+          "subjects": 1
+        },
+        "argmax": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 3,
+          "false": 35,
+          "abstain": 0,
+          "unfilled": 12,
+          "multi": 30,
+          "multi_preserved": 23,
+          "subjects": 1
+        },
+        "balanced": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 4,
+          "hit": 2,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 27,
+          "multi_preserved": 7,
+          "subjects": 1
+        },
+        "challenge": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 8,
+          "hit": 6,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 32,
+          "multi_preserved": 12,
+          "subjects": 1
+        },
+        "coverage": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 4,
+          "hit": 0,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 22,
+          "multi_preserved": 7,
+          "subjects": 0
+        },
+        "direct": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 0,
+          "false": 4,
+          "abstain": 58,
+          "unfilled": 12,
+          "multi": 30,
+          "multi_preserved": 3,
+          "subjects": 0
+        },
+        "disagree": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 6,
+          "hit": 2,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 23,
+          "multi_preserved": 6,
+          "subjects": 1
+        },
+        "endpoint": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 7,
+          "hit": 1,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 16,
+          "multi_preserved": 5,
+          "subjects": 1
+        },
+        "examples": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 0,
+          "false": 0,
+          "abstain": 78,
+          "unfilled": 12,
+          "multi": 30,
+          "multi_preserved": 2,
+          "subjects": 0
+        },
+        "existing": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 3,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 30,
+          "multi_preserved": 10,
+          "subjects": 1
+        },
+        "learn": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 0,
+          "false": 0,
+          "abstain": 66,
+          "unfilled": 12,
+          "multi": 30,
+          "multi_preserved": 5,
+          "subjects": 0
+        },
+        "misdirect": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 1,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 22,
+          "multi_preserved": 5,
+          "subjects": 1
+        },
+        "reversal": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 7,
+          "hit": 5,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 48,
+          "multi_preserved": 16,
+          "subjects": 1
+        },
+        "shuffled": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 3,
+          "hit": 1,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 20,
+          "multi_preserved": 3,
+          "subjects": 1
+        },
+        "single": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 2,
+          "false": 5,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 30,
+          "multi_preserved": 4,
+          "subjects": 1
+        },
+        "static": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 7,
+          "hit": 3,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 25,
+          "multi_preserved": 8,
+          "subjects": 1
+        },
+        "text": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 3,
+          "false": 0,
+          "abstain": 60,
+          "unfilled": 12,
+          "multi": 30,
+          "multi_preserved": 10,
+          "subjects": 1
+        },
+        "v1": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 3,
+          "false": 0,
+          "abstain": 65,
+          "unfilled": 12,
+          "multi": 30,
+          "multi_preserved": 5,
+          "subjects": 1
+        },
+        "wrong_text": {
+          "calls": 84,
+          "eligible": 84,
+          "violation": 5,
+          "hit": 0,
+          "false": 0,
+          "abstain": 84,
+          "unfilled": 12,
+          "multi": 30,
+          "multi_preserved": 0,
+          "subjects": 0
+        }
+      }
+    },
+    "permutations": {
+      "approved_errors": 0,
+      "discovery": 288,
+      "held": 576,
+      "strict_wrong": 408,
+      "tested_alternatives": 360,
+      "two_orders_wrong": 0
+    }
+  },
+  "example_checks": {
+    "docs": 24,
+    "docs_issued": 20,
+    "docs_wrong": 0,
+    "generated_issued": 0,
+    "generated_legal": 59,
+    "generated_tried": 108,
+    "survivors": 32,
+    "direct": 4,
+    "residual": 28,
+    "additional_diagnostic": 2
+  },
+  "declarative": {
+    "conventional_union": 2,
+    "found_union": 2,
+    "groups": 13,
+    "unresolved_survivors": 56,
+    "decision_positions": 156,
+    "arms": {
+      "adaptive": {
+        "exposed": 1,
+        "disputed": 0,
+        "adjudicable": 1092,
+        "used": 156,
+        "slots": 156,
+        "signals_on_controls": 0,
+        "beyond_conventional_union": 0
+      },
+      "boundary": {
+        "exposed": 0,
+        "disputed": 0,
+        "adjudicable": 301,
+        "used": 43,
+        "slots": 156,
+        "signals_on_controls": 0,
+        "beyond_conventional_union": 0
+      },
+      "edits": {
+        "exposed": 1,
+        "disputed": 0,
+        "adjudicable": 665,
+        "used": 95,
+        "slots": 156,
+        "signals_on_controls": 0,
+        "beyond_conventional_union": 0
+      },
+      "fixed": {
+        "exposed": 1,
+        "disputed": 0,
+        "adjudicable": 1092,
+        "used": 156,
+        "slots": 156,
+        "signals_on_controls": 0,
+        "beyond_conventional_union": 0
+      },
+      "mixed": {
+        "exposed": 1,
+        "disputed": 0,
+        "adjudicable": 1092,
+        "used": 156,
+        "slots": 156,
+        "signals_on_controls": 0,
+        "beyond_conventional_union": 0
+      },
+      "property": {
+        "exposed": 1,
+        "disputed": 0,
+        "adjudicable": 861,
+        "used": 123,
+        "slots": 156,
+        "signals_on_controls": 0,
+        "beyond_conventional_union": 0
+      },
+      "resample": {
+        "exposed": 1,
+        "disputed": 0,
+        "adjudicable": 616,
+        "used": 88,
+        "slots": 156,
+        "signals_on_controls": 0,
+        "beyond_conventional_union": 0
+      },
+      "shuffled": {
+        "exposed": 1,
+        "disputed": 0,
+        "adjudicable": 1092,
+        "used": 156,
+        "slots": 156,
+        "signals_on_controls": 0,
+        "beyond_conventional_union": 0
+      }
+    }
+  },
+  "suite_reading": {
+    "raw": {
+      "both": 2763,
+      "conventional": 2778,
+      "direct": 16113,
+      "eligible": 11,
+      "expression": 32654,
+      "worker": 2763
+    },
+    "common": {
+      "assertions": 29670,
+      "conventional": 2632,
+      "direct": 14911,
+      "worker": 2617
+    },
+    "measured": {
+      "accepted": 11,
+      "errors": 0,
+      "gained": 0,
+      "inconsistencies": 0,
+      "lost": 0,
+      "nonfirst_sibling": 4,
+      "omitted": 42,
+      "rejected": 46,
+      "sibling_group": 6,
+      "used": 57
+    }
+  }
+}

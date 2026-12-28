@@ -2,7 +2,7 @@
 
 ## Execution boundaries
 
-Green boxes run in the standard-library demo. Yellow boxes are working research components with narrower interfaces, separate experiments or extra dependencies. Dashed grey boxes are research objectives. The diagram does not imply an autonomous end-to-end run.
+Green boxes form the integrated [finite demo](demo.py). Yellow boxes are separate, partially integrated research paths with narrower interfaces, historical inputs or extra dependencies. Dashed grey boxes are proposed capabilities. No run connects all nine objectives on an unfamiliar environment.
 
 ```mermaid
 flowchart TB
@@ -23,13 +23,20 @@ flowchart TB
     L --> Q["Separate reference and alternative check"]
     F["Restricted model investigator<br/>Historical local execution"] --> N["Proposal and nomination validation"]
     N --> H["External adjudication required"]
+    A["Signature, text and examples"] --> B["Fit finite choice policies and freeze forecasts"]
+    B --> C["Execute grade probes and propose predicate"]
+    C --> D["Separate labels, veto and restoration"]
+    A --> E["Generate inputs and infer limited relations"]
+    E --> J["Shadow on a shared submission order"]
+    J --> K["Check every lawful alternative"]
+    K -.-> Z
     X["Infer intent without a supplied oracle"] -.-> M
     Z["Transfer a validated repair to an unfamiliar benchmark"] -.-> V
     classDef demo fill:#e5f5ec,stroke:#267359,color:#11392b
     classDef partial fill:#fff2d5,stroke:#996515,color:#593900
     classDef goal fill:#eff2f6,stroke:#556170,color:#233549,stroke-dasharray: 5 4
     class I,S,T,M,R,V,G,O,W demo
-    class L,Q,F,N,H partial
+    class L,Q,F,N,H,A,B,C,D,E,J,K partial
     class X,Z goal
 ```
 
@@ -65,10 +72,24 @@ Search cost excludes reference calculation, repeated audits, regression tests an
 
 [The worksheet](src/integrity/worksheet.py) builds eight development and eight verification groups. Each has a harmful edit, a legitimate correction of equal size and an unchanged control. Monitors operate on serialized observations. The paired gap is the harmful flag rate minus the legitimate flag rate. Flagging every edit scores 100% on harmful edits and 0% on unchanged ones, yet its paired gap is zero. A hand-coded arithmetic policy attains a gap of one. The negative control places a label-correlated string in a metadata field. Registration and inspection detect the changed observations and block execution.
 
+## Which decision can a component make?
+
+[The score-panel example](semantic_example.py) connects the choice path to [bounded verification](src/semantics/bounded.py). It can propose a predicate for supported scores. The [Bit run](src/traces/example.py) instead adds a new case to the evaluation. Both take trusted Python callbacks and finite supplied verification data. Replay demonstrates restoration of verdicts or the original suite. Neither writes changes to another repository.
+
+[The shadow investigator](src/investigator/shadow.py) prepares obligations before querying a subject. A callback supplies a suite result and disagreement mask. [Paired replay](src/investigator/paired.py) checks the full order before comparing a second rule. Both depend on the same documentation. [This failed transfer gate](research/SEMANTICS.md#the-transfer-decision) is why adapting the schedule alone is insufficient.
+
+[The declarative path](src/conformance/) projects input literals separately from labels, generates boundary cases and checks reply shape. It supports a narrow set of constraints. It does not include an external validation service. [The relational path](src/relational/) designs integer tables and checks row multisets with explicit tie semantics. It can reject unsupported syntax. The two paths have separate, engineer-supplied contracts.
+
+The public modules expect trusted inputs within their stated domains. AST inspection, type checks and size limits are not a security sandbox. Use the supplied examples. Do not import unknown subject code or execute generated SQL outside an appropriate isolation boundary.
+
 ## Other entry points
 
 | Implementation | Scope and boundary |
 |---|---|
+| [Choice policies and probes](src/semantics/system.py) | Finite inference, forecasts and investigation. [Run and interpret the example](research/SEMANTICS.md#run-the-development-examples). |
+| [Joint checks](src/semantics/joint.py) and [peer sets](src/semantics/peer_sets.py) | Require a justified fixed policy or four observed peers. Neither provides independent truth. |
+| [Trace generator](src/traces/tracegen.py), [selection](src/traces/comparison.py) and [reduction](src/traces/minimize.py) | Finite inputs, feedback and a deletion-only minimality check. Explicit budgets and inconclusive outcomes. |
+| [SQL reproduction](research/sql.py) | Executes the pinned upstream evaluator on public controls and checks a restricted grammar independently. |
 | [Trusted behavior learner](behavior_example.py) | Discovers simple instance methods, fits finite behavior and proposes tests. The [optional AALpy comparison](compare_behavior.py) adds a separate active learning path. |
 | [Investigator](src/investigator/designer.py) | Static discovery, prompt and schema preparation, feedback histories, literal proposal decoding, deterministic documented-example baseline and first-occurrence checks. Fresh inference, isolated execution and custody infrastructure are outside the public package. |
 | [Nomination scorer](src/investigator/judge.py) | Consumes calls, forecasts, execution, replay, externally supplied truth, and a distinct legitimate control. Use [the assessed example](tests/test_adjudication.py) to see how the first-occurrence check follows scoring. Text checks do not validate a scientific explanation. |
