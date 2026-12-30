@@ -6,6 +6,8 @@ These experiments answer different questions. Adding their counts together would
 
 ## Semantic inference, test generation and repair
 
+Start with [the recorded-response investigation](SEMANTICS.md#does-feedback-change-the-first-accusation) for first accusations, [the full census](SEMANTICS.md#which-wrong-answers-can-the-rules-reject) for missed errors and lawful alternatives, and [the illustrative example contrast](SEMANTICS.md#when-an-example-contradicts-the-rule) for the cost of intersecting conflicting evidence. The first two share the same returns. [Additional comparisons](SEMANTICS.md#other-development-controls) are historical aggregates. [Unscored studies](SEMANTICS.md#when-scoring-or-verification-stopped) remain outside the denominators.
+
 [The semantic comparisons](SEMANTICS.md) cover the two interrupted studies, rule coverage, legitimate alternatives, consistency, automatic test inspection, formal constraints, feedback and the decision to withhold transfer. [The SQL study](SQL.md) separates improvements from changing the input, changing the grading rule and using a conventional static comparator. [The grouped data](observations.json) and [recount](analysis.py) support arithmetic checks. Protected primary cases remain unavailable.
 
 ## Reproducible cases

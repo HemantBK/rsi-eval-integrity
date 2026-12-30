@@ -6,19 +6,7 @@ The [RC1 replication](../SQUAD.md) covers a narrower question about score attain
 
 ## Evidence by capability
 
-This table describes the original RC1 case studies. See the [current capability matrix](../research/CAPABILITIES.md) for the full project.
-
-| Research objective | Evidence in the original RC1 distribution | Open question |
-|---|---|---|
-| 1. Understand unfamiliar environments | Two answer formats handled by explicit adapters | Can a system infer the intended rule from public evidence and recognize ambiguity? |
-| 2. Inspect existing evaluations | Two pinned programs and the full Evaluate interface exercised | Can the inspection transfer to unrelated graders? |
-| 3. Design executable tests | Small supplied cases expanded into runnable files and controls | Can the system choose meaningful cases without a supplied rule? |
-| 4. Discover misleading measurements | Search, replay and attainable maxima compared on actual scoring code | How often do such failures change real decisions? |
-| 5. Generate challenges | Key permutations, boundaries, an alternative history and scaled triangles | What would be found on independently selected cases? |
-| 6. Adapt to feedback | No demonstration of autonomous adaptive investigation here | Does feedback change outcomes under a matched budget? |
-| 7. Repair an evaluation | Conditional replacement of score and cutoff pairs, with the original retained | Can repairs generalize beyond known search semantics? |
-| 8. Verify repairs | Separate direct arithmetic, upstream replays, legal alternative checks and rollback | Independent third-party execution and semantic adjudication remain open. |
-| 9. Improve across environments | Related scorer variants and a separate triangle diagnostic | No demonstrated cross-environment improvement. |
+The [nine-objective matrix](../research/CAPABILITIES.md) covers the earlier case studies and later investigations together. [The reproduction guide](reproduce.md) separates runnable scorers, historical records and supplied assumptions.
 
 ## A shortcut that survives doubling
 
@@ -52,6 +40,4 @@ The triangle case above comes from that work. This preview includes the full pan
 
 ## What would change the decision to invest?
 
-First ask an independent maintainer to supply another scorer, its intended decision rule, a valid alternative and a withheld counterexample. Freeze the interpretation before looking at outputs. Compare direct replay, complete feasible-set enumeration when tractable and the strongest available upstream implementation. Count missed defects, erroneous rejections, execution cost and human setup time.
-
-Only then compare static, feedback-driven and multi-role proposals under matched access and cost. Test an auditor and a repair step separately. If deterministic methods cover the same verified failures at lower cost, keep them. Adding agents needs evidence that they find additional consequential defects or reduce human specification work without sacrificing valid alternatives. This program has not established any reduction in catastrophic AI risk.
+See the [decision criteria](../ROADMAP.md). Further work depends on showing an advantage over direct checks while protecting valid alternatives. No reduction in real-world harm has been demonstrated.

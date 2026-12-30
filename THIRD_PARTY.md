@@ -45,3 +45,5 @@ The reproduction uses Python's SQLite binding and installs [sqlparse 0.6.1](http
 ## Semantic research code
 
 The finite policy, assertion, trace and shadow modules are project implementations extracted from research runs. Imports and file lookup were adapted for this layout. The public examples connect those procedures to disclosed development fixtures. Model names identify historical experimental conditions. No models are bundled or needed to run the examples. Libraries used only in historical studies do not become installation requirements for the public code.
+
+[The compact observation archive](research/returns.json) consists of project-authored synthetic documentation, inputs, illustrative examples and recorded responses from constructed development subjects. [The replay](research/verification.py) adapts project selection and scoring procedures for those records. Both are original project material under the conditions above. The omitted subject programs are unnecessary to replay the saved observations. Their original execution cannot be independently reproduced from this archive.

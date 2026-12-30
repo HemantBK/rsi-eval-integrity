@@ -17,5 +17,5 @@ keywords:
 abstract: >-
   Research software for evaluating the reliability of AI evaluations.
   Includes finite audit and repair examples, behavioral learning, semantic
-  forecasts, matched shadow comparisons, SQuAD and SQL scorer checks,
-  and evidence from two unsuccessful frozen discovery studies.
+  forecasts, matched shadow comparisons, archived response replay,
+  SQuAD and SQL scorer checks, and evidence from two unsuccessful frozen discovery studies.

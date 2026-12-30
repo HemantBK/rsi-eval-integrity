@@ -1,67 +1,45 @@
 # RSI Eval Integrity
 
-**Can an evaluation distinguish a defective solution from a different correct one?** A one-answer grader can punish a valid tie. A test suite can reward a shortcut. A reported best score can even be impossible to obtain. Each failure can distort a decision about which model to trust or which safety check to deploy.
+**Can an evaluator tell a defective solution from a different correct one?** A test can reject a tied winner, reward a shortcut or report a score that no model can attain. Each can change which model we select or which oversight measure we trust.
 
-Our goal is a **general-purpose, autonomous, adaptive, multi-agent evaluation designer, self-auditor and repair system** for unfamiliar environments.
+RSI aims to build a **general-purpose, autonomous, adaptive, multi-agent evaluation designer, self-auditor and repair system**. In an unfamiliar environment it should understand intended behavior, inspect and design evaluations, uncover misleading measurements, generate counterexamples, adapt to feedback, repair defects, independently verify repairs and improve reliability across environments.
 
-Our hypothesis is that an investigator that infers what the task permits, probes the evaluator and challenges its own proposed fixes can find and safely repair more genuine defects than strong conventional tests with the same information and budget. **That advantage remains unproven.** Two frozen discovery studies found zero verified defects. A recent SQL correction tied a static check. A later transfer study stopped before target selection because both methods rejected legitimate answers.
+Our hypothesis is that combining those steps will find and safely correct more genuine defects than strong conventional methods with the same information and budget. **Two frozen discovery studies found no verified defects.** We have working components and assisted case studies. The complete hypothesis remains open.
 
-[Architecture](ARCHITECTURE.md) · [Capability matrix](research/CAPABILITIES.md) · [Results](research/RECORD.md) · [Semantic comparisons](research/SEMANTICS.md) · [SQL study](research/SQL.md) · [Roadmap](ROADMAP.md)
+[Architecture](ARCHITECTURE.md) · [Nine objectives and evidence](research/CAPABILITIES.md) · [Results](research/RECORD.md) · [Reproduction](docs/reproduce.md) · [Roadmap](ROADMAP.md)
 
 ## Run the offline system
 
-Use CPython 3.11 on Linux or macOS. The first two examples use only the standard library. They need no credentials, downloads after cloning or model calls.
+Use CPython 3.11 on macOS or Linux. These examples use only the standard library.
 
 ```sh
 git clone https://github.com/HemantBK/rsi-eval-integrity.git
 cd rsi-eval-integrity
 python3 -I -S -B semantic_example.py
+python3 -I -S -B research/verification.py
 ```
 
-The [example](semantic_example.py) asks a grader to accept any contestant with the highest score. Two contestants tie. The grader accepts only the first name alphabetically.
+[The first example](semantic_example.py) probes a grader that accepts only one of two tied winners. The investigator finds the excluded winner, withholds judgment when the tie policy is unspecified, and tests a restricted correction. A partial fix fails on negative scores. An accept-all fix fails on a loser. Both trigger restoration checks. Researchers supplied the policy language, defects and controls.
 
-* The investigator fits a rule from a restricted vocabulary and examples, freezes its forecasts and probes the grader. It identifies a rejected winner. With the tie policy unspecified, it withholds judgment on both leaders.
-* The resulting predicate passes checks on two supplied panels. A partial fix fails on negative scores. A fix that accepts everyone fails on a losing candidate. Both rejections trigger replay of the original grader.
-* A separate stateful example adds an input to a test suite. A single expected value eliminates a valid signed alternative. A set of allowed values retains both valid implementations and rejects the seeded fault.
-
-These are exposed engineering fixtures. Researchers supplied the domain, the policy language, the faults and the verification controls. The system performs the search and checks. [See the exact division of work](research/SEMANTICS.md#run-the-development-examples).
-
-```sh
-python3 -I -S -B demo.py
-python3 -I -S -B check.py
-python3 -I -S -B research/analysis.py
-```
-
-[The original demo](ARCHITECTURE.md#two-audits) inspects a capacity rule, checks all 250 allowed inputs and tests a reversible repair. It also shows why an edit-only monitor looks reliable until legitimate edits enter the controls. The [reproduction guide](docs/reproduce.md) covers the full traces, behavioral learning, historical recounts and optional dependencies.
+[The second example](research/verification.py) regenerates probes, selects which recorded responses to inspect and checks the first accusation against a separate specification. It also changes one nonbinding illustration while holding the written rule fixed. It assumes the recorded suite passes. No new model calls are involved.
 
 ## What runs today
 
-The public code contains several working paths. The [finite audit](src/integrity/pipeline.py) connects input generation, execution, admission, repair checks and restoration. The [score investigator](src/semantics/system.py) and [shadow comparison](src/investigator/paired.py) address narrower forms of semantic uncertainty. They use different interfaces. The [architecture diagram](ARCHITECTURE.md#execution-boundaries) marks the missing connections.
-
-Our nine objectives are the criteria for judging the project.
-
-| Objective | Current evidence |
-|---|---|
-| 1. Understand unfamiliar environments, intended capabilities, rules and behavior | Restricted signatures, examples and choice policies work on development cases. Independent inference of intent remains open. |
-| 2. Inspect existing evaluations and benchmarks | Admission checks, test inspection and role-visible leakage checks run locally. |
-| 3. Automatically design executable evaluations and benchmarks | Input and sequence generators work within supplied domains. Many new inputs lack justified expectations. |
-| 4. Discover loopholes, shortcuts, leakage and misleading measurements | Assisted findings reproduce. [Both frozen discovery studies](research/DIAGNOSIS.md) missed. |
-| 5. Generate adversarial and counterfactual challenges | Order, boundary and trace controls expose specific errors. |
-| 6. Adapt the investigation using execution feedback | Schedules change. Added discovery value over fixed search remains unproven. |
-| 7. Repair defective evaluations | Restricted predicate edits and test additions work on examples. Some proposed changes cause regressions. |
-| 8. Independently verify repairs | Separate calculations, disjoint panels, counterexamples and restoration checks run. Shared assumptions still limit independence. |
-| 9. Improve reliability across environments | The latest transfer gate failed. Generalization remains unmeasured. |
+* The [finite audit](src/integrity/pipeline.py) connects a supplied contract to input generation, local execution, admission checks, bounded edits and restoration. [Run it](demo.py) with `python3 -I -S -B demo.py`.
+* The [semantic reader](src/semantics/system.py) fits a small set of choice policies. The [shadow investigator](src/investigator/shadow.py) generates checks and updates an investigation order. Their [execution paths](ARCHITECTURE.md#execution-boundaries) have different inputs and limits. They cannot yet infer a dependable contract and verify a repair end to end on an unfamiliar evaluator.
+* The [evidence matrix](research/CAPABILITIES.md) separates actions by the investigator from human design, coding assistance and independent scoring. Run `python3 -I -S -B check.py` for regressions.
 
 ## Representative results
 
-| Question | Result | What limits the inference |
+| Question | Observation | Limit |
 |---|---|---|
-| Can a benchmark report an unattainable score? | [SQuAD v2](SQUAD.md) reports **100%**. The best attainable result and replay score are **50%** for both exact match and F1. | Two constructed questions, assisted replication, [prior art](https://github.com/huggingface/evaluate/pull/926). |
-| Can a shortcut survive a transformation? | [Triangle](docs/research.md#a-shortcut-that-survives-doubling) admits an incorrect rule on **12/12** prompts and **12/12** doubled versions. | The panels are related and the rule is scripted. |
-| Did additional roles help? | [FilterStore](research/RECORD.md#filterstore) found **3/12** seeded faults with multiple roles and **7/12** with a mixed conventional suite. Repair added zero. | One environment, unequal realized budgets. |
-| Are fewer accusations enough? | [Widening peer answers](research/SEMANTICS.md#the-cost-of-widening) reduced false alarms from **29 to 5** but admitted **166** new incorrect values. | Retrospective synthetic records. Peers have additional information. |
-| Did the SQL investigator beat a conventional method? | [The selected correction and a direct static rule](research/SQL.md) both scored **84/84**. | The researchers supplied a finite grammar and a stronger evaluation contract. |
-| Did feedback improve the first accusation? | [Six development APIs](research/SEMANTICS.md#the-transfer-decision) yielded **4** valid first accusations with fixed order and **2** with adaptive order. | Unequal opportunities. The conventional comparison inherits the order. |
+| Do inferred checks beat simple bounds? | [Across six synthetic interfaces](research/SEMANTICS.md#which-wrong-answers-can-the-rules-reject), the original checks detected **18/64** wrong returns and the simple checks **15/64**. Both abstained on **76/138** decisions. | All three extra detections disappear without string compression. Neither method answered on any of seven returns with multiple permitted answers. |
+| Does evidence from examples help? | [With nonbinding illustrations](research/SEMANTICS.md#when-an-example-contradicts-the-rule), intersecting rules scored **64/160** against **128/160** for prose alone. | Four paired synthetic blocks. The loss is measured from compatible to conflicting advice. |
+| Did feedback improve the first finding? | [Adaptive, static and masked](research/SEMANTICS.md#does-feedback-change-the-first-accusation) each supported **3/12** first accusations on faulty panels. | Every change relative to masked feedback came too late. |
+| Did additional roles help? | [FilterStore](research/RECORD.md#filterstore) found **3/12** seeded faults with multiple roles and **7/12** with a mixed conventional suite. | One environment and unequal realized budgets. |
+| Did the SQL correction beat a static rule? | [Both scored 84/84](research/SQL.md) on the finite comparison. | Researchers supplied the grammar and a stronger grading contract. |
+| Can a shortcut survive a transformation? | [Triangle](docs/research.md#a-shortcut-that-survives-doubling) accepted a scripted shortcut on **12/12** prompts and **12/12** doubled versions. | Related panels. |
+| Can a benchmark report an unattainable score? | [SQuAD v2](SQUAD.md) reported **100%** when the best attainable exact match and F1 were each **50%**. | Two constructed questions, assisted replication and prior art. |
 
 ## Run the two real scorers
 
@@ -83,9 +61,7 @@ uv run --python 3.11 research/sql.py --finite
 
 ## What would change our conclusion?
 
-First preserve every adjudicated alternative while detecting real defects at matched coverage. Then compare the frozen system against conventional tests and simpler investigators on independently selected environments. A tie favors the simpler method. Repeated failures to improve detection or safe repair under those conditions would argue against the added complexity. [Decision criteria and next experiments](ROADMAP.md)
-
-An eventual use would be checking a benchmark change before using it to select a model. No result here establishes a reduction in real-world AI risk. Researchers and coding assistants designed the software, examples and analysis. The [attribution audit](research/CAPABILITIES.md#who-made-each-discovery) distinguishes that assistance from actions taken by the measured system.
+The [next proposed experiment](ROADMAP.md) holds examples fixed while changing whether the contract requires order. An investigator must distinguish a forbidden permutation from a legal one and still catch omissions. A cheaper direct check wins a tie. Repeated failures against strong baselines on independently selected environments would count against the broader hypothesis. No study here establishes a reduction in real-world risk.
 
 ## Reuse and review
 

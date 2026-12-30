@@ -29,6 +29,9 @@ flowchart TB
     A --> E["Generate inputs and infer limited relations"]
     E --> J["Shadow on a shared submission order"]
     J --> K["Check every lawful alternative"]
+    E --> Y["Select recorded replies under four policies"]
+    Y -->|Prior flags only| Y
+    Y --> K
     K -.-> Z
     X["Infer intent without a supplied oracle"] -.-> M
     Z["Transfer a validated repair to an unfamiliar benchmark"] -.-> V
@@ -36,11 +39,17 @@ flowchart TB
     classDef partial fill:#fff2d5,stroke:#996515,color:#593900
     classDef goal fill:#eff2f6,stroke:#556170,color:#233549,stroke-dasharray: 5 4
     class I,S,T,M,R,V,G,O,W demo
-    class L,Q,F,N,H,A,B,C,D,E,J,K partial
+    class L,Q,F,N,H,A,B,C,D,E,J,K,Y partial
     class X,Z goal
 ```
 
 A **contract** states what should happen. An **observation** records what did happen. A learned model of observations can agree with a defective implementation. The system needs a separate basis for declaring either a defect or a repair.
+
+### Replaying a decision
+
+[The development replay](research/verification.py) joins two limited paths to [archived observations](research/returns.json). In one, the reader fits finite policies to written requirements with and without illustrative answers. In the other, `shadow.prepare` extracts examples and generates calls. A supplied domain check restricts the eligible pool. `shadow.investigate` chooses slots, sees suite status and check disagreements, and retains the first nomination. A static comparator changes the generated checks while sharing the static order. A masked schedule suppresses the reward used for selection.
+
+Only after the selections does the replay score specific returned values against a separate interpretation of each contract. The full census can inspect positions that the search never selected. Data separation is by function interface in this local replay. The published files permit inspection of the scoring rules. They cannot support another blinded trial. [Measured limits](research/SEMANTICS.md#does-feedback-change-the-first-accusation)
 
 ## Two audits
 

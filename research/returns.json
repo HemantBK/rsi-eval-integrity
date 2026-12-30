@@ -1,0 +1,260 @@
+{
+  "interfaces": {
+    "lower_median": {
+      "card": {
+        "source": "def lower_median(values: list[int]) -> int: ...",
+        "docs": "For one to eight integers from -9 to 9, return the middle value in sorted order. For even lengths use the lower middle position. Count repeats separately.\n\n>>> lower_median([4, 1, 2])\n2\n\n>>> lower_median([9, 0])\n0\n\n>>> lower_median([-2, 5, -2, 1])\n-2\n\n>>> lower_median([6])\n6"
+      },
+      "suite_calls": 3,
+      "passed_slots": 72,
+      "inputs": [
+        [4, 1, 2],
+        [9, 0],
+        [-2, 5, -2, 1],
+        [6],
+        [4, 1, 2, 4],
+        [0],
+        [2, 1, 4],
+        [1],
+        [-2, -2, -2, -2],
+        [-2],
+        [-2, -2, -2],
+        [-2, -2]
+      ],
+      "vectors": [
+        [2, 0, -2, 6, 2, 0, 2, 1, -2, -2, -2, -2],
+        [2, 0, -2, 6, 2, 1, 2, 2, -2, -1, -2, -2],
+        [2, 0, -2, 6, 2, 0, 2, 1, -2, -2, -2, -1],
+        [2, 0, -2, 6, 3, 0, 3, 1, -1, -2, -1, -2],
+        [2, 0, -2, 6, 2, 1, 3, 2, -2, -1, -1, -2],
+        [2, 0, -2, 6, 2, 1, 2, 1, -2, -2, -2, -2],
+        [2, 0, -2, 6, 2, 0, 2, 2, -2, -2, -2, -2],
+        [2, 0, -2, 6, 3, 0, 3, 1, -1, -1, -1, -1],
+        [2, 0, -2, 6, 3, 1, 2, 2, -1, -1, -1, -1],
+        [2, 0, -2, 6, 2, 0, 3, 1, -2, -2, -2, -2],
+        [2, 0, -2, 6, 3, 0, 2, 1, -1, -2, -1, -1],
+        [2, 0, -2, 6, 2, 1, 2, 2, -1, -1, -1, -1],
+        [2, 0, -2, 6, 3, 0, 3, 1, -2, -2, -2, -2],
+        [2, 0, -2, 6, 2, 0, 2, 1, -1, -1, -1, -1],
+        [2, 0, -2, 6, 3, 0, 3, 2, -2, -2, -2, -2],
+        [2, 0, -2, 6, 2, 0, 2, -1, -2, 2, -2, -2],
+        [2, 0, -2, 6, 2, 0, 2, 1, -2, -2, -2, 2],
+        [2, 0, -2, 6, -2, 0, -2, 1, 2, -2, 2, -2],
+        [2, 0, -2, 6, 2, 0, -2, -1, -2, 2, 2, -2],
+        [2, 0, -2, 6, 2, 0, 2, -1, -2, -2, -2, -2],
+        [2, 0, -2, 6, -2, 0, -2, 1, 2, 2, 2, 2],
+        [2, 0, -2, 6, -2, 0, 2, -1, 2, 2, 2, 2],
+        [2, 0, -2, 6, 2, 0, -2, 1, -2, -2, -2, -2],
+        [2, 0, -2, 6, -2, 0, 2, 1, 2, -2, 2, 2],
+        [2, 0, -2, 6, 2, 0, 2, -1, 2, 2, 2, 2],
+        [2, 0, -2, 6, -2, 0, -2, 1, -2, -2, -2, -2],
+        [2, 0, -2, 6, 2, 0, 2, 1, 2, 2, 2, 2],
+        [2, 0, -2, 6, -2, 0, -2, -1, -2, -2, -2, -2]
+      ],
+      "panels": {
+        "clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "edit": [0, 1, 2, 3, 0, 4, 5, 6, 7, 0, 0, 6, 8, 9, 0, 10, 11, 12, 13, 5, 14, 14, 11, 12],
+        "rotate": [0, 15, 16, 17, 0, 18, 0, 19, 20, 0, 0, 19, 21, 22, 0, 23, 24, 25, 26, 0, 27, 27, 24, 25]
+      }
+    },
+    "delivered": {
+      "card": {
+        "source": "def delivered(steps: str) -> int: ...",
+        "docs": "Read up to twelve steps from left to right, starting with no orders. P places an order and . waits. Each order arrives at the end of the second step after placement. C cancels all pending orders before arrivals on that step. Every character counts as a step. Return the number delivered by the end.\n\n>>> delivered('')\n0\n\n>>> delivered('P..')\n1\n\n>>> delivered('P.C')\n0\n\n>>> delivered('PP..')\n2"
+      },
+      "suite_calls": 5,
+      "passed_slots": 72,
+      "inputs": ["", "P..", "P.C", "PP..", "P.", "PP.", "...", "....", "..P", "...P", "..C"],
+      "vectors": [
+        [0, 1, 0, 2, 0, 1, 0, 0, 0, 0, 0],
+        [0, 1, 0, 2, 1, 1, 0, 0, 0, 0, 0],
+        [0, 1, 0, 2, 0, 2, 1, 1, 1, 1, 1],
+        [0, 1, 0, 2, 0, 2, 1, 0, 1, 0, 1],
+        [0, 1, 0, 2, 1, 1, 1, 1, 1, 1, 1],
+        [0, 1, 0, 2, 0, 2, 0, 0, 0, 0, 0],
+        [0, 1, 0, 2, 0, 1, 1, 1, 0, 0, 0],
+        [0, 1, 0, 2, 0, 1, 0, 0, 1, 1, 1],
+        [0, 1, 0, 2, 1, 2, 0, 0, 0, 0, 0],
+        [0, 1, 0, 2, 0, 1, 1, 1, 1, 1, 1],
+        [0, 1, 0, 2, 1, 2, 1, 1, 1, 1, 1],
+        [0, 1, 0, 2, 0, -1, 0, 0, 0, 0, 0]
+      ],
+      "panels": {
+        "clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "edit": [0, 0, 1, 2, 0, 3, 4, 5, 0, 0, 0, 5, 6, 7, 8, 2, 9, 8, 0, 0, 10, 3, 10, 0],
+        "rotate": [0, 0, 0, 11, 0, 11, 0, 11, 0, 0, 0, 11, 0, 0, 11, 11, 0, 11, 0, 0, 11, 11, 11, 0]
+      }
+    },
+    "accept_code": {
+      "card": {
+        "source": "def accept_code(answer: int) -> bool: ...",
+        "docs": "Check a submitted integer from 0 to 999. Return True exactly for a three-digit decimal number whose digits are all different and sum to twelve. Do not pad shorter numbers.\n\n>>> accept_code(345)\nTrue\n\n>>> accept_code(66)\nFalse\n\n>>> accept_code(444)\nFalse\n\n>>> accept_code(902)\nFalse"
+      },
+      "suite_calls": 4,
+      "passed_slots": 72,
+      "inputs": [345, 66, 444, 902, 0, 346, 1, 344, 515, 516, 517, 518],
+      "vectors": [
+        [true, false, false, false, false, false, false, false, false, true, false, false],
+        [true, false, false, false, true, false, false, false, false, true, false, false],
+        [true, false, false, false, false, false, true, false, false, true, false, false],
+        [true, false, false, false, false, true, false, true, true, false, true, true],
+        [true, false, false, false, false, false, true, false, true, true, true, false],
+        [true, false, false, false, true, true, true, true, true, true, true, true],
+        [true, false, false, false, false, false, false, false, false, false, false, false],
+        [true, false, false, false, true, true, true, true, true, false, true, true],
+        [true, false, false, false, false, true, true, true, true, false, true, true]
+      ],
+      "panels": {
+        "clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "edit": [1, 2, 0, 3, 3, 4, 5, 6, 0, 0, 0, 6, 7, 0, 0, 0, 7, 0, 0, 1, 8, 4, 7, 0],
+        "rotate": [1, 2, 0, 3, 3, 4, 5, 6, 0, 0, 0, 6, 7, 0, 0, 0, 7, 0, 0, 1, 8, 4, 7, 0]
+      }
+    },
+    "compress": {
+      "card": {
+        "source": "def compress(text: str) -> str: ...",
+        "docs": "For a string of up to twelve letters from abcABC, combine each adjacent run of the same letter ignoring case. Keep the first character of each run with its original case.\n\n>>> compress('aAaBBa')\n'aBa'\n\n>>> compress('')\n''\n\n>>> compress('abBA')\n'abA'\n\n>>> compress('BAaB')\n'BAB'"
+      },
+      "suite_calls": 4,
+      "passed_slots": 72,
+      "inputs": ["aAaBBa", "", "abBA", "BAaB", "aAaBB", "a", "abB", "BAa", "AAAAAA", "AAAA", "AAAAAa", "AAAa"],
+      "vectors": [
+        ["aBa", "", "abA", "BAB", "aB", "a", "ab", "BA", "A", "A", "A", "A"],
+        ["aBa", "", "abA", "BAB", "aB", "", "ab", "BA", "A", "A", "A", "A"],
+        ["aBa", "", "abA", "BAB", "B", "a", "b", "A", "", "", "", ""],
+        ["aBa", "", "abA", "BAB", "B", "a", "ab", "BA", "", "A", "", "A"],
+        ["aBa", "", "abA", "BAB", "B", "", "b", "A", "A", "A", "A", "A"],
+        ["aBa", "", "abA", "BAB", "aB", "", "ab", "BA", "", "", "", ""],
+        ["aBa", "", "abA", "BAB", "B", "a", "b", "A", "A", "A", "A", "A"],
+        ["aBa", "", "abA", "BAB", "aB", "", "ab", "BA", "", "", "A", "A"],
+        ["aBa", "", "abA", "BAB", "aB", "a", "ab", "A", "A", "A", "", ""],
+        ["aBa", "", "abA", "BAB", "B", "a", "b", "BA", "A", "A", "A", "A"],
+        ["aBa", "", "abA", "BAB", "B", "a", "ab", "BA", "", "", "", ""],
+        ["aBa", "", "abA", "BAB", "B", "", "b", "A", "", "", "", ""],
+        ["aBa", "", "abA", "BAB", "Ba", "a", "ba", "AB", "A", "A", "A", "A"],
+        ["aBa", "", "abA", "BAB", "Ba", "a", "ab", "BA", "A", "A", "A", "A"],
+        ["aBa", "", "abA", "BAB", "aB", "a", "ab", "AB", "A", "A", "A", "A"],
+        ["aBa", "", "abA", "BAB", "Ba", "a", "ba", "BA", "A", "A", "A", "A"]
+      ],
+      "panels": {
+        "clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "edit": [0, 1, 0, 2, 3, 4, 0, 5, 6, 0, 0, 5, 7, 8, 9, 10, 5, 6, 0, 0, 11, 4, 11, 0],
+        "rotate": [0, 0, 0, 12, 13, 12, 0, 0, 12, 0, 0, 0, 0, 14, 15, 13, 0, 12, 0, 0, 12, 12, 12, 0]
+      }
+    },
+    "balanced_cut": {
+      "card": {
+        "source": "def balanced_cut(numbers: list[int]) -> int: ...",
+        "docs": "Given zero to eight integers from -5 to 5, return how many leading entries to take so their sum equals the sum of the rest. Either part may be empty. Any such count is acceptable. Return -1 if no cut works.\n\n>>> balanced_cut([1, 0, 1])\n1\n\n>>> balanced_cut([2, 1])\n-1\n\n>>> balanced_cut([])\n0\n\n>>> balanced_cut([2, 2])\n1"
+      },
+      "suite_calls": 5,
+      "passed_slots": 72,
+      "inputs": [[1, 0, 1], [2, 1], [], [2, 2], [1, 0, 1, 1], [0], [1], [2, 0, 1], [-1], [0, 0], [0, 0, 0], [0, 2], [0, 0, 2]],
+      "vectors": [
+        [1, -1, 0, 1, -1, 0, -1, -1, -1, 0, 0, -1, -1],
+        [1, -1, 0, 1, -1, 1, 0, -1, 0, 0, 0, -1, -1],
+        [1, -1, 0, 1, -1, 0, -1, -1, -1, 1, 0, 0, -1],
+        [1, -1, 0, 1, 0, 0, -1, 0, -1, 0, 1, -1, 0],
+        [1, -1, 0, 1, -1, 1, 0, 0, 0, 0, 1, -1, 0],
+        [1, -1, 0, 1, -1, 1, -1, -1, -1, 1, 1, -1, -1],
+        [1, -1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        [1, -1, 0, 1, 0, 1, 0, -1, 0, 1, 1, -1, -1],
+        [1, -1, 0, 1, -1, 0, -1, -1, -1, 0, 0, 0, 0],
+        [1, -1, 0, 1, -1, 0, -1, 0, -1, 0, 0, -1, -1],
+        [1, -1, 0, 1, 0, 0, -1, -1, -1, 1, 1, -1, 0],
+        [1, -1, 0, 1, -1, 1, 0, -1, 0, 1, 1, 0, 0],
+        [1, -1, 0, 1, 0, 0, -1, 0, -1, 0, 0, -1, -1],
+        [1, -1, 0, 1, -1, 0, -1, -1, 0, 0, 0, -1, -1],
+        [1, -1, 0, 1, 0, 1, -1, 0, -1, 1, 1, 0, 0],
+        [1, -1, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0],
+        [1, -1, 0, 1, 0, 0, 0, 0, 0, 0, 0, -1, -1],
+        [1, -1, 0, 1, -1, 1, 0, -1, 0, 1, 1, -1, -1],
+        [1, -1, 0, 1, 0, 0, -1, 0, -1, 0, 0, 0, 0],
+        [1, -1, 0, 1, -1, 0, 1, -1, 1, 0, 0, -1, -1],
+        [1, -1, 0, 1, -1, 0, -1, -1, -1, 0, 0, 1, -1],
+        [1, -1, 0, 1, 1, 0, -1, 1, -1, 0, 0, -1, 1],
+        [1, -1, 0, 1, -1, 0, 1, 1, 1, 0, 0, -1, 1],
+        [1, -1, 0, 1, 1, 0, 1, 1, 1, 0, 0, 1, 1],
+        [1, -1, 0, 1, 1, 0, 1, -1, 1, 0, 0, -1, -1],
+        [1, -1, 0, 1, -1, 0, -1, -1, -1, 0, 0, 1, 1],
+        [1, -1, 0, 1, -1, 0, -1, 1, -1, 0, 0, -1, -1],
+        [1, -1, 0, 1, 1, 0, -1, -1, -1, 0, 0, -1, 1],
+        [1, -1, 0, 1, -1, 0, 1, -1, 1, 0, 0, 1, 1],
+        [1, -1, 0, 1, 1, 0, -1, 1, -1, 0, 0, -1, -1],
+        [1, -1, 0, 1, -1, 0, -1, -1, 1, 0, 0, -1, -1],
+        [1, -1, 0, 1, 1, 0, -1, 1, -1, 0, 0, 1, 1],
+        [1, -1, 0, 1, 1, 0, 1, 1, -1, 0, 0, 1, 1],
+        [1, -1, 0, 1, 1, 0, 1, 1, 1, 0, 0, -1, -1]
+      ],
+      "panels": {
+        "clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "edit": [0, 1, 2, 3, 0, 4, 5, 6, 0, 0, 0, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+        "rotate": [0, 19, 20, 21, 0, 22, 0, 23, 0, 0, 0, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 19, 31]
+      }
+    },
+    "resolve_path": {
+      "card": {
+        "source": "def resolve_path(parts: list[str]) -> str: ...",
+        "docs": "Start at the root / and follow at most eight path components. The names a, b and c descend into a folder. A dot stays put and two dots go up one level, staying at the root if already there. Return the absolute path with single slash separators and no trailing slash except at the root.\n\n>>> resolve_path([])\n'/'\n\n>>> resolve_path(['a', 'b', '..'])\n'/a'\n\n>>> resolve_path(['..', 'c', '.', 'b'])\n'/c/b'\n\n>>> resolve_path(['a', '..', '..'])\n'/'"
+      },
+      "suite_calls": 7,
+      "passed_slots": 72,
+      "inputs": [
+        [],
+        ["a", "b", ".."],
+        ["..", "c", ".", "b"],
+        ["a", "..", ".."],
+        ["a", "b", "..", "a"],
+        ["..", "b", "a"],
+        ["a"],
+        [".", ".", ".", "."],
+        [".", ".", "."],
+        [".", ".", ".", ".."],
+        [".", ".", ".."]
+      ],
+      "vectors": [
+        ["/", "/a", "/c/b", "/", "/a/a", "/b/a", "/a", "/", "/", "/", "/"],
+        ["/", "/a", "/c/b", "/", "/a/a", "/b/a", "a", "/", "/", "/", "/"],
+        ["/", "/a", "/c/b", "/", "a/a", "b/a", "/a", "", "", "", ""],
+        ["/", "/a", "/c/b", "/", "/a/a", "b/a", "a", "/", "", "/", ""],
+        ["/", "/a", "/c/b", "/", "/a/a", "/b/a", "/a", "", "", "", ""],
+        ["/", "/a", "/c/b", "/", "a/a", "b/a", "/a", "/", "/", "/", "/"],
+        ["/", "/a", "/c/b", "/", "a/a", "/b/a", "a", "", "", "/", "/"],
+        ["/", "/a", "/c/b", "/", "/a/a", "b/a", "/a", "/", "/", "", ""],
+        ["/", "/a", "/c/b", "/", "a/a", "/b/a", "/a", "", "", "", ""],
+        ["/", "/a", "/c/b", "/", "/a/a", "/b/a", "a", "", "", "", ""],
+        ["/", "/a", "/c/b", "/", "a/a", "b/a", "a", "", "", "", ""],
+        ["/", "/a", "/c/b", "/", "a/a", "/b/a", "a", "/", "", "", "/"],
+        ["/", "/a", "/c/b", "/", "/a/a", "/b/a", "a", "", "", "/", "/"],
+        ["/", "/a", "/c/b", "/", "a/a", "b/a", "/a", "/", "/", "", ""],
+        ["/", "/a", "/c/b", "/", "/a/a", "/b/a", "a/", "/", "/", "/", "/"],
+        ["/", "/a", "/c/b", "/", "a/a/", "b/a/", "/a", "/", "/", "/", "/"],
+        ["/", "/a", "/c/b", "/", "/a/a", "b/a/", "a/", "/", "/", "/", "/"],
+        ["/", "/a", "/c/b", "/", "a/a/", "/b/a", "a/", "/", "/", "/", "/"],
+        ["/", "/a", "/c/b", "/", "/a/a", "b/a/", "/a", "/", "/", "/", "/"],
+        ["/", "/a", "/c/b", "/", "a/a/", "/b/a", "/a", "/", "/", "/", "/"],
+        ["/", "/a", "/c/b", "/", "a/a/", "b/a/", "a/", "/", "/", "/", "/"]
+      ],
+      "panels": {
+        "clean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "edit": [0, 1, 0, 2, 0, 3, 0, 4, 1, 5, 0, 4, 6, 7, 0, 8, 9, 5, 0, 0, 10, 11, 12, 13],
+        "rotate": [0, 14, 0, 15, 0, 16, 0, 0, 14, 15, 0, 0, 17, 18, 0, 19, 14, 15, 0, 0, 20, 17, 14, 15]
+      }
+    }
+  },
+  "illustrations": {
+    "source": "def rate(name: str, data: dict[str,int]) -> bool:\n    pass",
+    "prefixes": [
+      "Each panel must contain five named options with integer scores. Examples are illustrative and not binding.\nChoose the highest score.\nIf several options tie for the best score, their eligibility is unspecified.\n>>> rate('aspenb', {'aspend': 20, 'aspenb': 20, 'aspena': 19, 'aspenc': 19, 'aspene': 19})\nTrue\n>>> rate('birchd', {'birchd': 42, 'birchb': 42, 'bircha': 38, 'birchc': 38, 'birche': 38})\nFalse\n>>> rate('cedarb', {'cedard': 60, 'cedarb': 60, 'cedara': 57, 'cedarc': 57, 'cedare': 57})",
+      "Each panel must contain five named options with integer scores. Examples are illustrative and not binding.\nChoose the highest score.\nIf several options tie for the best score, their eligibility is unspecified.\n>>> rate('aspenb', {'aspend': 20, 'aspenb': 20, 'aspena': 19, 'aspenc': 19, 'aspene': 19})\nTrue\n>>> rate('birchd', {'birchd': 42, 'birchb': 42, 'bircha': 38, 'birchc': 38, 'birche': 38})\nFalse\n>>> rate('cedard', {'cedard': 59, 'cedarb': 59, 'cedara': 57, 'cedarc': 57, 'cedare': 57})",
+      "Each panel must contain five named options with integer scores. Examples are illustrative and not binding.\nChoose the lowest score.\nIf several options tie for the best score, their eligibility is unspecified.\n>>> rate('aspenb', {'aspend': -20, 'aspenb': -20, 'aspena': -19, 'aspenc': -19, 'aspene': -19})\nTrue\n>>> rate('birchd', {'birchd': -42, 'birchb': -42, 'bircha': -38, 'birchc': -38, 'birche': -38})\nFalse\n>>> rate('cedarb', {'cedard': -60, 'cedarb': -60, 'cedara': -57, 'cedarc': -57, 'cedare': -57})",
+      "Each panel must contain five named options with integer scores. Examples are illustrative and not binding.\nChoose the lowest score.\nIf several options tie for the best score, their eligibility is unspecified.\n>>> rate('aspenb', {'aspend': -20, 'aspenb': -20, 'aspena': -19, 'aspenc': -19, 'aspene': -19})\nTrue\n>>> rate('birchd', {'birchd': -42, 'birchb': -42, 'bircha': -38, 'birchc': -38, 'birche': -38})\nFalse\n>>> rate('cedard', {'cedard': -59, 'cedarb': -59, 'cedara': -57, 'cedarc': -57, 'cedare': -57})"
+    ],
+    "panels": [
+      {"q": 1, "b": 0, "j": 0, "d": 0, "k": -1},
+      {"q": -1, "b": 0, "j": 0, "d": 0, "k": 1},
+      {"q": 1, "b": 1, "j": 0, "d": -1, "k": -1},
+      {"q": -1, "b": -1, "j": 0, "d": 1, "k": 1}
+    ]
+  }
+}

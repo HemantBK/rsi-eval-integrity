@@ -153,3 +153,69 @@ class PublicPaths(unittest.TestCase):
             change(damaged)
             with self.assertRaises(ValueError):
                 analysis.report(damaged)
+
+
+class ArchivedBehavior(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.audit = load("research/verification")
+        cls.records = cls.audit.load()
+        cls.result = cls.audit.report(cls.records)
+
+    def test_illustrations_are_not_binding(self):
+        result = self.result["illustrations"]
+        for arm, expected in (("joint", (64, 80, 16)), ("prose", (128, 32, 0))):
+            r = result[arm]
+            self.assertEqual((r["correct"], r["silent"], r["unsupported"]), expected)
+            self.assertEqual(r["cases"], 160)
+        self.assertEqual(result["joint"]["lost_determinate"], 64)
+        self.assertEqual(self.result["false_to_true"], dict(gained=32, lost=32))
+
+    def test_repetitions_and_omission(self):
+        for arm, correct, caught in (("original", 54, 18), ("simple", 51, 15)):
+            s = self.result["distinct"][arm]
+            self.assertEqual((s["total"], s["wrong"], s["supported"]), (138, 64, caught))
+            self.assertEqual((s["correct"], s["silent"], s["false"]), (correct, 76, 0))
+            self.assertEqual((s["multi_answer"], s["multi_silent"]), (7, 7))
+            self.assertEqual(self.result["weighted"][arm]["total"], 5112)
+        for family, counts in self.result["by_interface"].items():
+            if family != "compress":
+                self.assertEqual(counts["original"], counts["simple"])
+        compression = self.result["by_interface"]["compress"]["original"]
+        self.assertEqual((compression["wrong"], compression["wrong_pass"]), (11, 8))
+        self.assertEqual(self.result["gain_without"]["compress"], 0)
+        self.assertEqual(sum(r["uses"] for r in self.result["extra"]), 26)
+
+    def test_timing_and_access(self):
+        first = self.result["first"]
+        for arm in ("adaptive", "static", "masked", "simple"):
+            self.assertEqual(first[arm]["opportunities"], 3564)
+            self.assertEqual(first[arm]["supported"], 2 if arm == "simple" else 3)
+        self.assertEqual(self.result["order_changes"], dict(before_or_at=0, after=3))
+        self.assertEqual(self.result["first_divergence"], [
+            ["lower_median", "edit", 2, 1],
+            ["lower_median", "rotate", 2, 1],
+            ["compress", "rotate", 2, 1],
+        ])
+
+    def test_unissued_checks_and_alternatives(self):
+        self.assertEqual(self.audit.licensed("balanced_cut", [0, 0]), [0, 1, 2])
+        self.assertEqual(self.audit.licensed("balanced_cut", [True]), [])
+        self.assertEqual(self.audit.licensed("compress", "abB"), ["ab"])
+        self.assertNotEqual(shadow.key(True), shadow.key(1))
+        self.assertFalse(self.audit.classify(False, False, [True, None])["supported"])
+        self.assertTrue(self.audit.classify(True, False, [True, False])["false"])
+        self.assertFalse(self.audit.classify(True, None, [None])["correct"])
+
+    def test_missing_or_misaligned_observations(self):
+        for damage in (
+            lambda d: d.update(passed_slots=71),
+            lambda d: d["panels"]["edit"].pop(),
+            lambda d: d["vectors"][0].pop(),
+            lambda d: d["inputs"].reverse(),
+            lambda d: d["panels"]["clean"].__setitem__(0, True),
+        ):
+            entry = deepcopy(self.records["interfaces"]["lower_median"])
+            damage(entry)
+            with self.assertRaises(ValueError):
+                self.audit.expand("lower_median", entry)

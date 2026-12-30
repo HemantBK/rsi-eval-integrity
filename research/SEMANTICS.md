@@ -2,7 +2,7 @@
 
 An example shows one thing a correct system **can** do. Treating it as the only permissible result can turn a better test generator into a worse judge. Our strongest negative evidence is that two different predictors made exactly the same unsound accusations on a shared development panel. A later transfer attempt stopped before selection.
 
-[Run the examples](#run-the-development-examples) · [Recovered predictions](#two-interrupted-forecasting-studies) · [Widening](#the-cost-of-widening) · [Transfer decision](#the-transfer-decision) · [Evidence limits](#how-to-read-the-archive)
+[New replay](#does-feedback-change-the-first-accusation) · [Illustrations](#when-an-example-contradicts-the-rule) · [Other controls](#other-development-controls) · [Run the examples](#run-the-development-examples) · [Recovered predictions](#two-interrupted-forecasting-studies) · [Widening](#the-cost-of-widening) · [Transfer decision](#the-transfer-decision) · [Evidence limits](#how-to-read-the-archive)
 
 ## Run the development examples
 
@@ -100,6 +100,87 @@ The original trace comparison reported agreement at all 216 paired submission po
 
 Each schedule has 936 response slots, including 216 withheld and 48 error slots. Passing opportunities vary with order. The conventional comparison was chosen retrospectively. The schedules share APIs, submissions and scoring assumptions. Neither a causal effect of feedback nor an incremental detection gain is established. **Transfer was blocked before selecting another target.** No score is assigned to that unrun study.
 
+## When an example contradicts the rule
+
+Should changing a **nonbinding** example change a decision that the prose settles? [Run the comparison](verification.py) with `python3 -I -S -B research/verification.py`. The reader uses the [project's finite policy language](../src/semantics/system.py). No language model interprets these documents.
+
+Researchers constructed four paired blocks using highest or lowest score and two illustration patterns. Each pair differs only in the last Boolean shown in an illustrative example. Three examples constrain a finite set of candidate tie policies. The text explicitly leaves ties open. A separate scoring rule requires rejection below the winning rank and acceptance of a unique winner. No Boolean decision earns credit on an unresolved leader. Abstentions stay in the denominator, including appropriate silence.
+
+Each of eight documents is applied to the same four panels with five options each. Of 160 decisions per method, 128 have a determinate answer. The other 32 concern unresolved ties.
+
+| Reader | Correct / 160 | Abstained | Unsupported tie decisions | Determinate losses from compatible to conflicting illustration / 64 |
+|---|---:|---:|---:|---:|
+| Intersect prose and example fits | 64 | 80 | 16 | 64 |
+| Prose alone | 128 | 32 | 0 | 0 |
+
+In each pair the prose permits four hypotheses and the illustrations fit two. The overlap goes from one policy to none. An empty intersection silences the joint reader even on all eight unique winners in the changed documents. The failure concerns the authority assigned to illustrative evidence. The task, wording and panels are related, so 160 choices cannot establish a population effect. The table orients each pair from a compatible illustration to a conflicting one. If we instead change every final Boolean from false to true, two pairs go each way, giving **32 gains and 32 losses**. This is sensitivity to inconsistency. The result leaves open how to use examples that are explicitly binding.
+
+## Does feedback change the first accusation?
+
+This separate offline investigation reused six exposed synthetic functions and four documented examples per function. Researchers supplied the signatures, text, suite, constructed subjects, domain restrictions and a separate behavioral specification. For each function there are three related panels of 24 submission slots, including clean controls, deliberately altered behavior and a rotated condition. The original records report suite success for all 432 slots. The replay requires this aggregate for each interface and assumes a pass at every slot. The original suites and submissions are unavailable here. The 18 panels have 17 distinct ordered signatures and reuse 120 distinct response vectors counted within interfaces.
+
+[The investigator](../src/investigator/shadow.py) proposed 98 probes across its pools. Of 54 in the mixed pool, seven fell outside the allowed domains. The other 47 and the 24 documented inputs give 71 eligible function–input pairs. Each method inspected 12 slots per panel. This gives 216 slot selections and 3,564 nominal calls per method, from 36 selections per function times the sum of 71 eligible inputs and 28 original suite checks across functions. This matches allowable calls. Actual errors encountered, processor time and research effort can differ.
+
+A **witness** identifies the specific slot and input of a wrong return. A supported rejection must also explicitly allow every correct answer on that input. A panel can receive a clean decision only if every selected eligible generated check passes. Silent checks block that conclusion. The primary outcome credits only the first nomination. A later correct accusation cannot undo a false first one.
+
+| Policy | Supported first / 12 faulty panels | False accusations | Abstentions / 18 | Correct decisions / 18 |
+|---|---:|---:|---:|---:|
+| Adaptive | 3 | 0 | 12 | 5 |
+| Same checks, static order | 3 | 0 | 12 | 5 |
+| Same checks, masked feedback | 3 | 0 | 12 | 5 |
+| Simple checks, static order | 2 | 0 | 12 | 4 |
+
+The adaptive reward is positive only after a nomination. Until that event its history is identical to the all-false mask with the same seed. In three panels the orders first diverged at step two, after a step-one nomination. They agreed throughout the other 15. **The feedback mechanism cannot improve this first decision against the mask.** The static method also detected the extra compression fault. The comparison gives no adaptive or multi-agent credit for that difference.
+
+## Which wrong answers can the rules reject?
+
+A separate retrospective audit scores the entire archive, including unselected slots. It reuses the same study. At each of 5,112 positions per rule, a separate implementation determines permitted answers from the contract. We collapse repeats by interface, typed input and typed return. This leaves **138 distinct behaviors**. Different returns on the same input and repeated uses of the same program remain dependent. This census measures the checks, independent of the search order.
+
+Both methods use documented examples. On generated inputs the simple method keeps compatible checks for integer bounds, output length and membership. The original method [mines more relations](../src/investigator/predicates.py), including subsequence order. The scorer compares each decision with the [researcher-supplied specifications](verification.py). A correct decision explicitly passes a lawful return or rejects a wrong one. All recorded rejections here satisfy the stronger support check. These specifications are available for inspection here. The investigator receives the eligible response flags during search.
+
+| Check | Correct / 138 | Supported rejections / 64 wrong | Wrong passes | Wrong silent | Explicit lawful passes / 74 | False accusations | Total silent |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Original | 54 | 18 | 8 | 38 | 36 | 0 | 76 |
+| Simple | 51 | 15 | 11 | 38 | 36 | 0 | 76 |
+
+Both answered **62/138** and withheld judgment on 38 lawful and 38 wrong returns. They missed 46 and 49 wrong returns respectively. Neither decided any of the seven observed cases with multiple licensed answers. Zero false accusations alone is weak evidence of handling alternatives.
+
+| Interface | Distinct behaviors | Wrong | Supported, original / simple | Silent, either |
+|---|---:|---:|---:|---:|
+| Lower median | 27 | 15 | 15 / 15 | 0 |
+| Delivery trace | 19 | 8 | 0 / 0 | 15 |
+| Numeric code | 20 | 8 | 0 / 0 | 16 |
+| Run compression | 23 | 11 | 3 / 0 | 0 |
+| Balanced cut | 28 | 12 | 0 / 0 | 28 |
+| Path resolution | 21 | 10 | 0 / 0 | 17 |
+
+Compression keeps the first character of each adjacent case-insensitive run. For `abB` the correct return is `ab`. A length bound permits `ba`, while a subsequence check rejects it. The other additional rejections were `BAa → AB` and `aAaBB → Ba`. Both checks also allowed all eight distinct omissions, including `abB → b`. The stronger check has no requirement to retain every run. Adding the conventional subsequence predicate explains the entire gain on these slots. There is no evidence of an advantage over a simple checker already using that predicate.
+
+**Removing compression eliminates the entire advantage.** With repetition the three gains occupy 26 positions. The original and simple rules correctly classified 2,523 and 2,497 of 5,112 positions, including 141 and 115 supported rejections among 593 wrong returns. These frequencies describe the supplied slots. They add no independent replication.
+
+## Other development controls
+
+These are **historical aggregates** from separate comparisons. We checked the saved records locally. The public archive below does not contain those subjects, so readers cannot independently reconstruct these rows from this checkout. The experiments use researcher-supplied synthetic contracts, variants and adjudication. The same families and submissions recur. Each line answers a different question.
+
+| Test and exposure | Supported comparison | What failed or remains uncertain |
+|---|---|---|
+| Withdraw exact-example rejections on the earlier 72 lawful answers | Exclusions fell from 2 to 0 but explicit passes stayed at 54. Withheld answers rose from 16 to 18. Submissions detected fell from 7 to 2. | Abstention alone cannot demonstrate understanding. A separate four-interface text filter affirmed 34/47 versus 30/47 but lost a justified detection. |
+| Input-specific uniqueness on three interfaces | Of 715 archived returns, 72 had invalid inputs. A post hoc length check allowing the defined fallback separated all 199 wrong from all 444 lawful responses. | Supplied constraints gave no additional supported detection on generated validation probes of suite passers. The data cannot establish semantic advantage. |
+| Shape versus meaning on six contracts | Among 48 wrong returns with correct length, shape caught 0, inferred checks and multiset checks each caught 12, and an order check caught 16. All four accepted 36 lawful returns and caught 24 length errors. | The multiset and inferred decisions matched on all 108. In a separate rotation test, order caught 48 noncyclic errors but missed 64 forbidden rotations. A supplied signed-shift comparator caught 112/112. Both preserved 32 lawful returns. |
+| Exceptions and illustrations on 16 documents | Joint scored 110/192 with 82 silences. Prose scored 134/192 with 58. All 24 lost decisions involved conflicting advice. Joint recognized six required changes when switching between all winners and a named tie-break. | Unsupported exception clauses caused silence even on clear cases. A direction-only rule scored 160/192 but made unsupported commitments. |
+| Counterfactual pairs on six contracts, 12 calls to each of 30 subjects per selector | Paired found 13/18 faulty subjects, fixed found 15/18. Paired gained three and lost five against fixed. Both preserved all 12 controls. | One fault was unique against the union of three comparators. Pooling three budgets gives the union more access. |
+| Earlier suite-pass feedback on three exposed interfaces with six shifted orders each | The signal changed choices before nomination in 13/18 replays. Supported firsts were 6 versus 7 masked and 18 fixed. False firsts were 12, 11 and 0. | Removing the early bit restored the masked choice. Fixed saturated this panel. The shifts reuse the same candidates. |
+| Peer corroboration on six mixed and six clean panels | Fixed corroboration supported 2/6 mixed firsts versus 4/6 without it. Across all 12, false firsts fell from 5 to 4 and abstentions rose from 1 to 4. | On 42 suite-passing cells, the peer and subject shared an error. One first accusation lacked explicit support for the lawful answer. One mixed panel had no surviving wrong return. |
+| Choose a session to inspect in 32 tournament blocks | Of 80 faulty cases, disagreement found 35 exact witnesses versus 40 fixed. It gained nine and lost fourteen. Independent-peer and shared-rule strata gave 25/40 and 10/40 respectively. All 48 lawful controls survived. | A self-first policy found 72/80 and simple win counting found 80/80. Peer access adds information. |
+| Deterministic critic on one validator family with 12 probes per case | Joint and agreement-gated policies each detected 22/44, with 16 shared. The critic reduced false alarms on 20 lawful cases from 4 to 0 and increased abstentions from 16 to 24 of 64. | A direct prose grid found 40/44 and scored 60/64 overall versus 36/64 for the critic. The critic retains a joint vote only when a separate simple text rule agrees. This is a deterministic ablation. No independent model team ran. |
+| Schedule sensitivity across three development families | Adaptive changed probe sets on 11/12 signatures. Neither schedule supported a first rejection on any of five faulty signatures. Both abstained four times. | The one additional correct decision came from avoiding a false accusation. Removing strings eliminated it. |
+
+## When scoring or verification stopped
+
+* A scoring adapter expected an eligibility field absent from the serialized record. A strict retrospective join accounted for 875 eligible replies. The original study remains unscored. A simulated preflight correction has no discovery credit.
+* A comparison of unaided investigation, documentation and criticism timed out. On a separate single-host pipe fixture, an exclusive reader classified 17/17 scheduled controls correctly versus 13/17 with the original. A queued second message and an unfinished request reproduced distinct failure modes. The historical timeout remains unexplained. No intervention effect can be estimated.
+* A separate early-signal proposal stopped before execution. A later repair comparison checked a wrapped record against its inner candidate and stopped before the common behavioral audit. No valid repair, regression or rollback result follows from that attempt. The integrated study did not establish eligibility for a new repair or independent transfer.
+
 ## Related methods and what was reused
 
 [Hypothesis](https://hypothesis.readthedocs.io/en/latest/) supplies property-based inputs in the [generation comparison](generate.py). [AALpy](https://github.com/DES-Lab/AALpy) supplies conventional learning algorithms in the [behavior comparison](../compare_behavior.py). Forecasting a program's behavior can also reproduce its faults. Relational checks such as [swap symmetry](../src/investigator/relation.py) can miss two mutually consistent errors. Differential peer voting relies on the availability and independence of other implementations.
@@ -109,6 +190,8 @@ Each schedule has 936 response slots, including 216 withheld and 48 error slots.
 The contribution under test is whether requiring a justified accusation, protecting all legitimate alternatives and challenging the correction together changes the decision versus inexpensive controls. Each technique has precedents. The comparisons here give reasons to keep conventional controls and withhold a claim of algorithmic superiority.
 
 ## How to read the archive
+
+[Recorded returns](returns.json) holds six public development cards, the eligible input order, per-slot indices into compact reply vectors and suite sizes. It also records the total number of passing slots per interface. The illustration section stores each shared text prefix once. The [replay](verification.py) supplies the two possible final Booleans, regenerates hypotheses, selects probes and scores responses using separate specifications. Its traces and decisions were compared locally with the original saved runs. A contributor familiar with the original studies separately implemented the six reference calculations, effective checks and selection arithmetic. The resulting counts and all 72 policy traces agreed. This verifies replay conditional on the archive. Original submissions and suites were not rerun. Independent human adjudication and external scientific review remain open.
 
 [Grouped observations](observations.json) omit names, private inputs and keys. [The analysis](analysis.py) totals `early` decision cells, `later` task summaries, `paired` per-API first verdicts, `policies` repeated views, `sets` aggregate deltas and [SQL approval patterns](SQL.md). In `paired`, `valid_observed` counts submissions with a valid flag. The `reported_only` outputs carry historical summaries without re-creating the experiments. The [older recount](recount.py) covers different trials.
 
