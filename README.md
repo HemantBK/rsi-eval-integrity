@@ -4,7 +4,7 @@
 
 RSI aims to build a **general-purpose, autonomous, adaptive, multi-agent evaluation designer, self-auditor and repair system**. In an unfamiliar environment it should understand intended behavior, inspect and design evaluations, uncover misleading measurements, generate counterexamples, adapt to feedback, repair defects, independently verify repairs and improve reliability across environments.
 
-Our hypothesis is that combining those steps will find and safely correct more genuine defects than strong conventional methods with the same information and budget. **Two frozen discovery studies found no verified defects.** We have working components and assisted case studies. The complete hypothesis remains open.
+Our hypothesis is that combining those steps will find and safely correct more genuine defects than strong conventional methods with the same information and budget. **Two frozen discovery studies found no verified defects.** In controlled development runs, adaptive search sometimes beat masked feedback but tied or lost to strong conventional methods. The integrated hypothesis remains open.
 
 [Architecture](ARCHITECTURE.md) · [Nine objectives and evidence](research/CAPABILITIES.md) · [Results](research/RECORD.md) · [Reproduction](docs/reproduce.md) · [Roadmap](ROADMAP.md)
 
@@ -17,11 +17,14 @@ git clone https://github.com/HemantBK/rsi-eval-integrity.git
 cd rsi-eval-integrity
 python3 -I -S -B semantic_example.py
 python3 -I -S -B research/verification.py
+python3 -I -S -B research/feedback.py
 ```
 
 [The first example](semantic_example.py) probes a grader that accepts only one of two tied winners. The investigator finds the excluded winner, withholds judgment when the tie policy is unspecified, and tests a restricted correction. A partial fix fails on negative scores. An accept-all fix fails on a loser. Both trigger restoration checks. Researchers supplied the policy language, defects and controls.
 
 [The second example](research/verification.py) regenerates probes, selects which recorded responses to inspect and checks the first accusation against a separate specification. It also changes one nonbinding illustration while holding the written rule fixed. It assumes the recorded suite passes. No new model calls are involved.
+
+[The third example](research/feedback.py) asks whether four individually valid replies can coexist under one policy. It also compiles a bounded repair under each of two possible meanings of a partial rule. The [paired evidence](research/RECORD.md#does-feedback-change-a-supported-accusation) explains why an apparent gain against masking disappeared against a simple comparator.
 
 ## What runs today
 
@@ -33,6 +36,8 @@ python3 -I -S -B research/verification.py
 
 | Question | Observation | Limit |
 |---|---|---|
+| Can feedback identify an inconsistent policy? | [On encoded numerical responses](research/RECORD.md#one-setting-or-a-new-choice-on-every-call), adaptive, fixed and greedy search each found **24/30** faults. Masking found **23/30**. | The two interfaces came with a supplied menu of legal settings. A joint violation need not identify a single incorrect reply. |
+| What made a repair possible? | [After one authoritative clarification](research/RECORD.md#when-can-clarification-justify-a-repair), the compiler and the simplest monotone completion each repaired **12/12** eligible cases. Withholding the answer left **5/12** complete. | Six shared faulty sources, two constructed contrasts. Full outcomes include historical extension checks. |
 | Do inferred checks beat simple bounds? | [Across six synthetic interfaces](research/SEMANTICS.md#which-wrong-answers-can-the-rules-reject), the original checks detected **18/64** wrong returns and the simple checks **15/64**. Both abstained on **76/138** decisions. | All three extra detections disappear without string compression. Neither method answered on any of seven returns with multiple permitted answers. |
 | Does evidence from examples help? | [With nonbinding illustrations](research/SEMANTICS.md#when-an-example-contradicts-the-rule), intersecting rules scored **64/160** against **128/160** for prose alone. | Four paired synthetic blocks. The loss is measured from compatible to conflicting advice. |
 | Did feedback improve the first finding? | [Adaptive, static and masked](research/SEMANTICS.md#does-feedback-change-the-first-accusation) each supported **3/12** first accusations on faulty panels. | Every change relative to masked feedback came too late. |
@@ -61,7 +66,7 @@ uv run --python 3.11 research/sql.py --finite
 
 ## What would change our conclusion?
 
-The [next proposed experiment](ROADMAP.md) holds examples fixed while changing whether the contract requires order. An investigator must distinguish a forbidden permutation from a legal one and still catch omissions. A cheaper direct check wins a tie. Repeated failures against strong baselines on independently selected environments would count against the broader hypothesis. No study here establishes a reduction in real-world risk.
+The [next proposed experiment](ROADMAP.md) asks whether the investigator can infer which documented clauses bind, without a supplied feature map. Freeze the reader before independent task selection. Require it to preserve legitimate alternatives as well as expose faults. A cheaper direct check wins a tie. Repeated failures against strong baselines on independently selected environments would count against the broader hypothesis. No study here establishes a reduction in real-world risk.
 
 ## Reuse and review
 

@@ -51,6 +51,20 @@ A **contract** states what should happen. An **observation** records what did ha
 
 Only after the selections does the replay score specific returned values against a separate interpretation of each contract. The full census can inspect positions that the search never selected. Data separation is by function interface in this local replay. The published files permit inspection of the scoring rules. They cannot support another blinded trial. [Measured limits](research/SEMANTICS.md#does-feedback-change-the-first-accusation)
 
+### Where observations enter the decision
+
+The [paired comparison](research/RECORD.md#does-feedback-change-a-supported-accusation) separates two pathways. In either one, the grader's behavior is evidence of what it does. A separate specification determines what it should do.
+
+| Boundary | Numerical profile investigation | Conditional scorer repair |
+|---|---|---|
+| Staff input | Eight lawful profiles, a fixedness clause and a query budget | Three feature predicates, monotonicity, examples and an expression language |
+| Before the first accusation | [Select a query](src/semantics/planner.py), observe a reply, update surviving profiles and choose again | [Enumerate compatible laws](src/integrity/clarification.py), cover distinct triples and test both nuisance encodings in fixed order |
+| Evidence required | Earliest impossible prefix and a shortest incompatible subset, checked by [separate enumeration](research/feedback.py) | A concrete reply that contradicts every completion, with the independent check separated from proposal generation |
+| After commitment | Recheck the same history allowing local choice. Joint inconsistency alone cannot localize a repair. | Resolve one remaining ambiguity, compare edits with and without the answer and retain the original when no edit qualifies. |
+| Public execution | Replay all schedules from rank-preserving observations | Run both possible answers on the common sources and check the entire base domain. Extension and restoration results are historical. |
+
+The adaptive method may select a different probe from earlier replies. A changed action **after** an accusation cannot cause that accusation. Even a timely difference can be reproduced by a cheap fixed sequence when every earlier lawful reply was predictable. A later clarification is an intervention on repair, with no credit toward discovery.
+
 ## Two audits
 
 Run `python3 -I -S -B demo.py`. Use `--json` for the actual proposed calls, every search trace, the proposed changes, verification counts and decisions. The adapters are local Python chosen for inspection. Use trusted inputs and deterministic functions. The package is not a sandbox.

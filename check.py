@@ -8,7 +8,7 @@ if __name__ == "__main__":
     sys.path.insert(0, str(root / "src"))
     required = {
         "adjudication", "behavior", "bounds", "choice", "clauses",
-        "decisions", "designer", "fresh", "joint", "peer_sets", "pipeline",
+        "decisions", "designer", "feedback", "fresh", "joint", "peer_sets", "pipeline",
         "profile", "program", "projection", "proposals", "recount",
         "relation", "release", "science", "selection", "shadow",
         "trace_repair", "worksheet",

@@ -2,15 +2,15 @@
 
 The question is whether investigation improves evaluation reliability over the cheapest adequate alternative. These are proposed decision rules for future research. The completed studies retain their original protocols.
 
-## Next experiment · separate forecasting from investigation
+## Next experiment · identify the binding rule before search
 
-**Can an investigator tell when order matters?** The [entire additional detection gain](research/SEMANTICS.md#which-wrong-answers-can-the-rules-reject) came from rejecting reordered strings. Both checks missed omissions. A generic preference for preserving order could also reject a permitted alternative.
+**Can the investigator learn from documentation without receiving a feature map or the answer?** The [order comparison](research/RECORD.md#a-blocked-order-comparison) separated direct reading from investigation. All methods still admitted incorrect outputs. The [finite repair comparison](research/RECORD.md#when-can-clarification-justify-a-repair) shows how much a supplied answer can determine. Neither settles whether the investigator can recover the applicable rule on its own.
 
-Have a separate author supply fresh development tasks in matched pairs. Keep examples, input pools and interface signatures identical. Change only whether the contract requires a particular order or permits reordering. Include both allowed and forbidden permutations, duplicates, omissions, unchanged controls and inputs whose answer is unique either way. Independently enumerate valid answers on a finite domain and withhold them until the forecasts are frozen.
+Freeze the reader, interface discovery procedure, budgets and simple comparators before an independent author selects two distinct development families. Give the investigators public documentation, signatures and the same legal call interface. Keep adjudication, grading labels and independent controls separate. Include uniquely required answers, lawful alternatives, same-shape faults, exceptions and cases where the documentation leaves a choice open. Pair a binding change with an irrelevant edit. Preserve a separate group with nonbinding examples that disagree with a plausible rule.
 
-Compare the current investigator with a direct prose-aware checker and conventional multiset and subsequence checks. Give each the same visible information and call limit. Register the independent contract families, admissible inputs, required coverage, stopping rule and scoring before execution. Record preparation effort separately. Count all intended decisions including errors and silence. A successful method must change decisions on the affected permutations, preserve every lawful alternative, retain omission detection and find more supported violations than the strongest simple check at matched coverage. Inspect each family separately.
+First check semantic forecasts on all planned opportunities. Record lawful affirmations, false flags, wrong passes, silence and missed faults. Then compare first justified discoveries at matched cost against direct, static and masked checks. Require evidence that feedback actually changes an action before commitment. Register thresholds and a clean-control limit in advance. Use disjoint behavior checks, wrong fixes and restoration tests for any independently eligible repair.
 
-If a baseline catches all eligible faults, the design has no room to show better detection. Retain the simpler method and report the superiority comparison as inconclusive. Keep the simpler method on a tie. If the reader cannot distinguish the two policies, isolate interpretation before spending more calls on search. If neither method detects omissions, test the completeness requirement separately. No transfer or repair follows from this proposal.
+Retain the simpler method on a tie. If it already catches every reachable defect, there is no headroom to establish superiority. A failure to distinguish applicable clauses is a reason to reconsider the representation before optimizing search. Development evidence alone cannot admit unfamiliar targets.
 
 ## Subsequent decisions
 

@@ -18,11 +18,24 @@ python3 -I -S -B research/recount.py
 python3 -I -S -B research/analysis.py
 python3 -I -S -B check.py
 python3 -I -S -B research/verification.py
+python3 -I -S -B research/feedback.py
+python3 -I -S -B research/feedback.py --json
 ```
 
 [Interpret the original example](../ARCHITECTURE.md#two-audits) and [semantic example](../research/SEMANTICS.md#run-the-development-examples). The latter accepts one restricted predicate, restores the original on two rejections, withholds repair on a clean grader, then tests a new trace. The recounts calculate totals from public data. They cannot recover confidential trials. The tests also exercise invalid inputs, abstention, shared-error controls and legitimate alternatives.
 
 The [development replay](../research/verification.py) verifies the digest of [the compact archive](../research/returns.json). Read `illustrations` for 64 and 128 correct out of 160. Read `false_to_true` for a fixed flip direction. Compare `first` and `order_changes` for selection behavior conditional on recorded suite success. Each `first_divergence` row gives the function, panel, first differing step and earliest nomination step, counting from one. In `distinct`, expect 54 and 51 correct out of 138 with 76 silent each. `weighted` counts repeated uses. `extra` lists the three additional supported rejections. `gain_without` removes each interface in turn. [Scoring and exclusions](../research/SEMANTICS.md#which-wrong-answers-can-the-rules-reject) explain why these numbers cannot be added to the panel results. No subject programs or external models run in this replay.
+
+### Read the paired comparison
+
+[Feedback and clarification](../research/feedback.py) checks the byte digest of [the archive](../research/feedback.json). Use an unmodified checkout with LF line endings. The default output lists adaptive and simple totals, discordant pairs, hit counts by numerical policy and counts of finite edits and errors. The JSON view adds silence, unsupported accusations, clean flags, costs, family counts and action timing. Neither output prints every query sequence or edit expression. See [the interpretation](../research/RECORD.md#does-feedback-change-a-supported-accusation).
+
+* `archive` recounts four panels. A row contains stratum, retrospective subject type, cost per method, signed first steps and first order differences from adaptive in the listed method order. Positive means supported, negative means unsupported, zero means no nomination. Divergence is one-based, zero for the same order. `primary_only` counts hits unique to the adaptive member of the pair. `earlier_order` counts order changes strictly before either first, among pairs with a nomination. `wins_earlier` restricts this to primary-only gains. The archive cannot independently establish the truth of those classifications.
+* `settings` replays all eight four-probe methods. Digits denote the within-column rank of a legal output and `x` denotes an impossible output. The original APIs and raw inputs are unnecessary for this replay. The JSON lists the joint planner's witness as zero-based column and rank pairs. An impossible rank prints as minus one. Holding the per-call values fixed and changing the shared-setting rule tests the meaning of a contradiction.
+* `repairs` supplies two public feature cards and three shared faulty expressions apiece. The script tries both answers to each unresolved question and checks 250 points per program and meaning. Look for twelve exact source edits with either complete method and six with masking. A table override can match all decisions without producing a source edit. The original extension, clean subjects and rollback are reported separately.
+* `retrospective` groups the order decisions by matched pattern. A plus sign is correct, `p` is a wrong pass and `r` a wrong rejection. The search traces cannot be reconstructed from those totals.
+
+### Optional research comparisons
 
 With [uv](https://docs.astral.sh/uv/getting-started/installation/) available, the optional commands below use the dependency versions declared at the top of each script. Package downloads may be required.
 
