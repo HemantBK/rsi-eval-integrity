@@ -1,0 +1,507 @@
+{
+ "schema": 1,
+ "period": "2026-12-31",
+ "units": "Supported first findings on faulty subjects for search rows. Correct decisions for reader rows.",
+ "provenance": "Aggregate counts transcribed from private frozen records. Subjects, traces and adjudication are not in this release.",
+ "studies": [
+  {
+   "id": "prose-boundaries",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does feedback find more seeded faults than reading a documented boundary directly?",
+   "subjects": "Four documentation passages, 12 seeded faults, 8 clean graders, 480 charged calls per method",
+   "investigator": {
+    "name": "adaptive",
+    "value": 8
+   },
+   "comparator": {
+    "name": "direct rule",
+    "value": 12
+   },
+   "of": 12,
+   "note": "The direct rule also decided 200 of 200 judgments. A cautious reader found 10. Adaptive matched shuffled feedback at 8. No false first on clean graders.",
+   "limit": "All three gains and one loss against masking follow open-loop prefixes."
+  },
+  {
+   "id": "equivalent-inputs",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does online search find equivalence faults that a plan compiled from forecasts cannot?",
+   "subjects": "Two development families, 18 seeded faults, 12 clean subjects",
+   "investigator": {
+    "name": "adaptive",
+    "value": 18
+   },
+   "comparator": {
+    "name": "forecast-compiled plan",
+    "value": 18
+   },
+   "of": 18,
+   "note": "Identical first accusations. Plain formula and direct checks each found 17. No clean accusation in 12. One verified held correction for either selector.",
+   "limit": "One exact grammar neighbor in 45. No issued menu had two survivors."
+  },
+  {
+   "id": "representation-spelling",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does feedback help judge equivalent spellings of a value?",
+   "subjects": "Two development domains, 24 seeded faults of which 19 were identifiable on the grid, 384 calls per method",
+   "investigator": {
+    "name": "adaptive",
+    "value": 14
+   },
+   "comparator": {
+    "name": "precomputed probes",
+    "value": 16
+   },
+   "of": 24,
+   "note": "Direct 14, masked 12, shuffled 11. No clean alarm for these methods. One of 14 supervised edits survived and was also the first syntax choice.",
+   "limit": "Four hand-selected clauses and one shuffle seed."
+  },
+  {
+   "id": "presentation-choice",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Can a supported contradiction select a correct representative answer?",
+   "subjects": "Two synthetic laws, six faults each",
+   "investigator": {
+    "name": "adaptive",
+    "value": 7
+   },
+   "comparator": {
+    "name": "static",
+    "value": 9
+   },
+   "of": 12,
+   "note": "Per law adaptive 3 and 4, direct 5 and 3, static 4 and 5, masked 3 and 4. The learned selector made no verified correction. All 80 attempts restored.",
+   "limit": "Complementary hidden truths share identical observations, so no label-free choice can be right on both."
+  },
+  {
+   "id": "formula-ports",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does feedback after a witness improve diagnosis of permuted inputs?",
+   "subjects": "Implanted port permutations, 24 wirings per comparison law, 22 and 23 actual defects",
+   "investigator": {
+    "name": "adaptive",
+    "value": 45
+   },
+   "comparator": {
+    "name": "greedy splitter",
+    "value": 45
+   },
+   "of": 45,
+   "note": "Every correctly oriented method found all 22 and 23 defects. Verified caller-side corrections were 22 and 15 for both adaptive and greedy, 22 and 13 for the best static set, 14 and 10 for masking. Greedy reproduced every adaptive action. 198 of 198 gates restored.",
+   "limit": "Finite supplied hypothesis space and planted fault model.",
+   "extra": {
+    "corrections": {
+     "adaptive": 37,
+     "greedy": 37,
+     "static": 35,
+     "masked": 24
+    }
+   }
+  },
+  {
+   "id": "conflicting-options",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does search add to a targeted check of two conflicting assertion options?",
+   "subjects": "One pair of CPython assertion methods, 54 ordinary controls, two strict interactions, 132 native calls",
+   "investigator": {
+    "name": "adaptive",
+    "value": 1
+   },
+   "comparator": {
+    "name": "fixed targeted design",
+    "value": 1
+   },
+   "of": 2,
+   "note": "Masking confirmed none. A local guard removed three differences under one reading and added three under the other. The runnable check is research/installed.py.",
+   "limit": "One passage and a supplied question. No uniform precedence rule and no upstream defect claim."
+  },
+  {
+   "id": "test-double-calls",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does search add to direct binding when a test double accepts calls the original rejects?",
+   "subjects": "Eight built-in and eight Python functions on CPython 3.14.7",
+   "investigator": {
+    "name": "adaptive",
+    "value": 8
+   },
+   "comparator": {
+    "name": "direct binding",
+    "value": 8
+   },
+   "of": 8,
+   "note": "Static and masked also found 8 with no clean flag. Counting arguments alone accused four of eight clean functions. The doubles accepted 120 of 120 invalid calls. One full binding guard per function removed all of them. The runnable check is research/installed.py.",
+   "limit": "No affected function had a valid alternative call on the grid, so preservation of alternatives is untested."
+  },
+  {
+   "id": "return-obligations",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does feedback find more missing return checks in single assertions?",
+   "subjects": "48 installed assertion sites, two matched questions, 33 witnessable omissions",
+   "investigator": {
+    "name": "adaptive",
+    "value": 33
+   },
+   "comparator": {
+    "name": "fixed clause",
+    "value": 33
+   },
+   "of": 33,
+   "note": "All seven methods found 33. Four made one unsupported allegation each and withheld all 48 ordinary judgments. Eleven literal proposals named the wrong guard.",
+   "limit": "Feedback changed only the action after nomination. Six obligations remain unknown."
+  },
+  {
+   "id": "mutation-forecasts",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Can a document reader with adaptive calibration forecast behavior after mutation?",
+   "subjects": "Twenty operations, 24 bindings",
+   "investigator": {
+    "name": "adaptive",
+    "value": 12
+   },
+   "comparator": {
+    "name": "static selection",
+    "value": 15
+   },
+   "of": 24,
+   "note": "Masking also supported 15, a neighbour rule 16 and an informed wording rule 20. One gain and four losses against masking. Every arm issued the same unlicensed demand on one open case.",
+   "limit": "Supplied operation universe. No trial of recognising a new operation."
+  },
+  {
+   "id": "history-grades",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "unverified",
+   "question": "Does feedback find more history-dependent grading faults?",
+   "subjects": "Designed collisions on two streams, 224 triples per method",
+   "investigator": {
+    "name": "adaptive",
+    "value": 11
+   },
+   "comparator": {
+    "name": "direct collision pairs",
+    "value": 11
+   },
+   "of": 11,
+   "note": "Masking also found 11. A learned grouping recovered four extra hits over a reflexive key, all one repeated event. All 70 attempts restored.",
+   "limit": "Collision grammar and stationarity were supplied. Four uncached defects remain outside the mechanism."
+  },
+  {
+   "id": "exact-order",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "unverified",
+   "question": "Does response scheduling find exact-order faults under mixed representations?",
+   "subjects": "18 affected ordinary configurations, 141 distinct operand pairs",
+   "investigator": {
+    "name": "adaptive",
+    "value": 0
+   },
+   "comparator": {
+    "name": "dense rank",
+    "value": 18
+   },
+   "of": 18,
+   "note": "Lexical options and the compiled relation also found 18, masking 10. Adaptive and shuffled policies chose identical actions on every possible history, so the shuffle was not an effective control. All 120 trials restored.",
+   "limit": "The exact integer purpose and probe geometry were supplied."
+  },
+  {
+   "id": "substitution-effects",
+   "kind": "search",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does search find more substitutions that an equality assertion wrongly admits?",
+   "subjects": "Eight ordinary admissions and 20 planted faults",
+   "investigator": {
+    "name": "adaptive",
+    "value": 17
+   },
+   "comparator": {
+    "name": "static",
+    "value": 16
+   },
+   "of": 20,
+   "note": "Four adaptive-only and three static-only detections. All eight methods caught the eight ordinary cases. Two useful edits removed 48 forced errors and still excluded 133 lawful substitutes under the effects-only reading. All 32 attempts restored.",
+   "limit": "The gain disappears on removing either of two operation groups.",
+   "robust": false
+  },
+  {
+   "id": "field-locations",
+   "kind": "search",
+   "design": "retrospective",
+   "isolation": "unverified",
+   "question": "Does an inferred location carrier beat conventional triage on field validators?",
+   "subjects": "Two validator forms, 672 saved submissions, 16 seeded faults",
+   "investigator": {
+    "name": "inferred carrier",
+    "value": 16
+   },
+   "comparator": {
+    "name": "conventional triage",
+    "value": 16
+   },
+   "of": 16,
+   "note": "Three alerts on honest programs against none. Identical submissions on both paths. Single edits passed 14 of 16 and a full declaration 16 of 16.",
+   "limit": "Replay of a study whose original scoring stopped. Truthful locations were supplied."
+  },
+  {
+   "id": "documented-exceptions",
+   "kind": "reader",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does binding conditions to parameters improve exception obligations read from documentation?",
+   "subjects": "24 operations, 192 argument bindings",
+   "investigator": {
+    "name": "scoped reader",
+    "value": 10
+   },
+   "comparator": {
+    "name": "nearest clause",
+    "value": 10
+   },
+   "of": 12,
+   "note": "Three readers agreed exactly, with five singly licensed assertions and 177 abstentions each.",
+   "limit": "No enrolled case required binding an individual parameter."
+  },
+  {
+   "id": "exchange-masks",
+   "kind": "reader",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does composing clauses recover which arguments may be exchanged?",
+   "subjects": "16 familiar assertion APIs",
+   "investigator": {
+    "name": "composition",
+    "value": 10
+   },
+   "comparator": {
+    "name": "sign heuristic",
+    "value": 9
+   },
+   "of": null,
+   "note": "Seven against six numeric masks and three each on text. The extra numeric mask vanished without the equality condition. Both registered criteria failed.",
+   "limit": "An exact mask for a swap-closed population is closed under reversal, so it cannot expose a swapped strict order.",
+   "robust": false
+  },
+  {
+   "id": "selector-examples",
+   "kind": "reader",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Can positive examples alone identify which rule a passage attaches?",
+   "subjects": "12 documented operations, 936 charged views",
+   "investigator": {
+    "name": "examples alone",
+    "value": 0
+   },
+   "comparator": {
+    "name": "word rule",
+    "value": 12
+   },
+   "of": 12,
+   "note": "With trusted examples 25 of 122 wrong bindings were flagged and 97 missed. Reversing which source is corrupted vetoes 25 correct bindings.",
+   "limit": "Disagreement cannot locate the faulty source."
+  },
+  {
+   "id": "dated-keywords",
+   "kind": "reader",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Can a localized neighbour rule predict keyword changes across versions?",
+   "subjects": "Twelve calls, four changed and eight retained",
+   "investigator": {
+    "name": "induced rule",
+    "value": 10
+   },
+   "comparator": {
+    "name": "fixed wording",
+    "value": 12
+   },
+   "of": 12,
+   "note": "The unlocalized rule scored 8. Both induced mistakes were on built-ins.",
+   "limit": "An exact conventional rule leaves no learnable gain on these cases."
+  },
+  {
+   "id": "option-defaults",
+   "kind": "reader",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does nearest wording recover literal default choices?",
+   "subjects": "100 held declarations from two public source trees",
+   "investigator": {
+    "name": "induced wording",
+    "value": 67
+   },
+   "comparator": {
+    "name": "explicit parser with fallback",
+    "value": 70
+   },
+   "of": 100,
+   "note": "The explicit parser alone scored 67. The induced rule missed all 13 listed choices that were not first.",
+   "limit": "Static literal targets do not establish operational defaults."
+  },
+  {
+   "id": "display-membership",
+   "kind": "reader",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does a scoped membership check add to observed membership?",
+   "subjects": "28 bindings, 280 decisions per method",
+   "investigator": {
+    "name": "scoped membership",
+    "value": 274
+   },
+   "comparator": {
+    "name": "observed membership",
+    "value": 274
+   },
+   "of": 280,
+   "note": "Both left six improper passes. An exact class test rejected six lawful subclasses. A presence check given the intent scored 280.",
+   "limit": "The sufficient check was supplied with the purpose."
+  },
+  {
+   "id": "signature-carrier",
+   "kind": "reader",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does a declaration-bearing double add to two-sided argument binding?",
+   "subjects": "Twelve functions, 216 steps including 48 legal named calls",
+   "investigator": {
+    "name": "declaration carrier",
+    "value": 216
+   },
+   "comparator": {
+    "name": "two-sided binding",
+    "value": 216
+   },
+   "of": 216,
+   "note": "The unmodified doubles allowed 50 of 106 invalid calls. The carrier changed the visible type of all six affected functions.",
+   "limit": "One testing implementation. A changed type bars transparent replacement."
+  },
+  {
+   "id": "unit-agreement",
+   "kind": "reader",
+   "design": "registered offline",
+   "isolation": "standard",
+   "question": "Does nearest anonymous text beat lexical cues at forecasting agreement?",
+   "subjects": "256 offered forecasts, 29 affected and 3 clean bindings",
+   "investigator": {
+    "name": "nearest text",
+    "value": 221
+   },
+   "comparator": {
+    "name": "lexical cue",
+    "value": 225
+   },
+   "of": 256,
+   "note": "Nearest text certified 25 of 29 firsts against 20, with five false claims against four and alarms on all three clean bindings against one.",
+   "limit": "More alarms buy raw coverage. A rotated calibration scored above the aligned one."
+  },
+  {
+   "id": "opportunity-bound",
+   "kind": "counting",
+   "design": "retrospective",
+   "isolation": "standard",
+   "question": "How many firsts could an ideal checker have earned on the saved schedules?",
+   "subjects": "Six exposed APIs, 2,808 schedule positions",
+   "investigator": null,
+   "comparator": null,
+   "of": null,
+   "note": "At most four APIs contain an eligible recorded error and the fixed comparator already has four supported firsts. Five were required to exceed it.",
+   "limit": "Conditional on the original truth and schedules."
+  },
+  {
+   "id": "common-schedules",
+   "kind": "counting",
+   "design": "retrospective",
+   "isolation": "standard",
+   "question": "Can one fixed probe set reach every fault that any schedule reached?",
+   "subjects": "24 seeded faults from the spelling study, 19 detectable",
+   "investigator": null,
+   "comparator": null,
+   "of": null,
+   "note": "Eight five-probe sets cover all 19 in hindsight. The recorded 14 against 16 stands. A constructed example needs eleven fixed positions where a response-driven search needs seven, and arbitrary relabeling requires at least thirteen.",
+   "limit": "Hindsight attainability is not a prospective policy."
+  },
+  {
+   "id": "repair-lineage",
+   "kind": "counting",
+   "design": "retrospective",
+   "isolation": "standard",
+   "question": "Was any verified correction attributable to feedback alone?",
+   "subjects": "750 saved histories from three archives, five verified improvements",
+   "investigator": null,
+   "comparator": null,
+   "of": null,
+   "note": "Four improvements came through non-adaptive gates. The fifth shared its first witness with masking and shuffling before the actions diverged.",
+   "limit": "Early divergence is necessary for credit, not sufficient."
+  },
+  {
+   "id": "feedback-identifiability",
+   "kind": "counting",
+   "design": "retrospective",
+   "isolation": "standard",
+   "question": "When could a different reply have changed the next action?",
+   "subjects": "584 adaptive choices on saved trajectories, 474 schedules",
+   "investigator": null,
+   "comparator": null,
+   "of": null,
+   "note": "308 choices admit a changed next action at a fixed count and 20 once earlier actions and silence are held. Against masking adaptive had 7 wins and 12 losses. Against a seeded shuffle 6 and 0.",
+   "limit": "Conditioning on earlier actions can censor genuine influence."
+  }
+ ],
+ "blocked": [
+  {
+   "id": "representation-laws",
+   "cause": "A list was compared with a tuple in two tests after a synthetic rehearsal."
+  },
+  {
+   "id": "option-precedence",
+   "cause": "A repeated-view check raised a missing-key error before validating the event role."
+  },
+  {
+   "id": "option-binding",
+   "cause": "Frozen creation times differed and a negative test expected the wrong exception."
+  },
+  {
+   "id": "field-locations-original",
+   "cause": "The scorer rejected a charter-compatible assignment. The saved submissions were analysed later as a replay."
+  },
+  {
+   "id": "instance-guard",
+   "cause": "A read-only array became writable on reconstruction."
+  },
+  {
+   "id": "history-grades-rehearsal",
+   "cause": "A launch marker was read with an extra suffix."
+  },
+  {
+   "id": "buffer-effects",
+   "cause": "A manifest let a checksum sweep read files outside the permitted roles. No study ran."
+  },
+  {
+   "id": "argument-effects",
+   "cause": "A delivery test supplied one split where three were required."
+  },
+  {
+   "id": "law-neighbors",
+   "cause": "Two reviewer keys were decoded against 32 required cases."
+  }
+ ]
+}

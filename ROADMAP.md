@@ -2,6 +2,12 @@
 
 The question is whether investigation improves evaluation reliability over the cheapest adequate alternative. These are proposed decision rules for future research. The completed studies retain their original protocols.
 
+## Precondition · show that feedback can matter at all
+
+[Twenty-one later paired comparisons](research/COMPARISONS.md) credited no gain to feedback or inferred semantics. In several, a schedule compiled in advance reproduced every adaptive first, a shuffled control chose the same actions as the real one, or the comparator had already found every reachable fault. Those designs could not have shown a benefit.
+
+Before any further comparison, exhibit the headroom. Choose a development setting with a hidden quantity, such as a numerical threshold, where every fixed schedule in the same information class has a computed upper bound below what a response-driven search attains. Compare direct feedback with ordinary bisection and with that bound under one paired budget. Check that a shuffled or masked control really changes actions. If bisection matches the investigator, keep bisection. A registration of this kind was frozen and then interrupted before producing evidence. It remains to be run from a new registration with reference material held outside the implementer's reach.
+
 ## Next experiment · identify the binding rule before search
 
 **Can the investigator learn from documentation without receiving a feature map or the answer?** The [order comparison](research/RECORD.md#a-blocked-order-comparison) separated direct reading from investigation. All methods still admitted incorrect outputs. The [finite repair comparison](research/RECORD.md#when-can-clarification-justify-a-repair) shows how much a supplied answer can determine. Neither settles whether the investigator can recover the applicable rule on its own.

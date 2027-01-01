@@ -52,6 +52,10 @@ Other development checks reinforce the limits. The following figures are **histo
 * Correcting a witnessed direction alone fixed 11/11 witnessed cases but qualified on only 5/11 reserve checks across nine subjects. In another study, a directed correction passed 51/56 proposal checks across nine graders. Recomputing the supplied rule passed all 56. Proposals on one grader are dependent.
 * A conditional repair study failed its delivery check. Budget and interface failures stopped further attempts during rehearsal. A separate repair study stopped after proposals because a control domain could not test a required rejection. These attempts are excluded from the completed comparisons. No failure was converted to a prospective success.
 
+### Later development comparisons
+
+[Twenty-five further studies](COMPARISONS.md) extend these panels to documentation readers, installed assertion and test-double behavior, and analyses of saved trajectories. Across 21 paired rows the investigated method has no credited gain, ten ties and nine losses, with two gains that vanish when one condition is removed. Nine rehearsals stopped and are listed with their causes. Run `python3 -I -S -B research/comparisons.py` for the recount and `python3 -I -S -B research/installed.py` for the two observations that execute locally. The totals are transcribed from private records and three rows carry an isolation caveat.
+
 ## When can clarification justify a repair?
 
 **Two deliberately chosen contrasts.** Each public feature card has three Boolean tests, calibration examples of both polarities and exactly two consistent monotone rules. They disagree on one reachable feature combination. Three common faulty grader expressions per card were tested under both meanings. These are twelve logical faults on six shared sources. Eight more programs were lawful. The fixed coverage schedule nominated all twelve logical faults and left all eight controls alone. Discovery was locked before a separate reader supplied a binding answer per meaning. A clarification cannot improve a decision that already occurred.

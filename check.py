@@ -7,7 +7,7 @@ if __name__ == "__main__":
     root = Path(__file__).resolve().parent
     sys.path.insert(0, str(root / "src"))
     required = {
-        "adjudication", "behavior", "bounds", "choice", "clauses",
+        "adjudication", "behavior", "bounds", "choice", "clauses", "comparisons",
         "decisions", "designer", "feedback", "fresh", "joint", "peer_sets", "pipeline",
         "profile", "program", "projection", "proposals", "recount",
         "relation", "release", "science", "selection", "shadow",

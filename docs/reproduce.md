@@ -20,6 +20,9 @@ python3 -I -S -B check.py
 python3 -I -S -B research/verification.py
 python3 -I -S -B research/feedback.py
 python3 -I -S -B research/feedback.py --json
+python3 -I -S -B research/comparisons.py
+python3 -I -S -B research/installed.py
+python3 -I -S -B research/installed.py --json
 ```
 
 [Interpret the original example](../ARCHITECTURE.md#two-audits) and [semantic example](../research/SEMANTICS.md#run-the-development-examples). The latter accepts one restricted predicate, restores the original on two rejections, withholds repair on a clean grader, then tests a new trace. The recounts calculate totals from public data. They cannot recover confidential trials. The tests also exercise invalid inputs, abstention, shared-error controls and legitimate alternatives.
@@ -34,6 +37,12 @@ The [development replay](../research/verification.py) verifies the digest of [th
 * `settings` replays all eight four-probe methods. Digits denote the within-column rank of a legal output and `x` denotes an impossible output. The original APIs and raw inputs are unnecessary for this replay. The JSON lists the joint planner's witness as zero-based column and rank pairs. An impossible rank prints as minus one. Holding the per-call values fixed and changing the shared-setting rule tests the meaning of a contradiction.
 * `repairs` supplies two public feature cards and three shared faulty expressions apiece. The script tries both answers to each unresolved question and checks 250 points per program and meaning. Look for twelve exact source edits with either complete method and six with masking. A table override can match all decisions without producing a source edit. The original extension, clean subjects and rollback are reported separately.
 * `retrospective` groups the order decisions by matched pattern. A plus sign is correct, `p` is a wrong pass and `r` a wrong rejection. The search traces cannot be reconstructed from those totals.
+
+### Read the later comparisons
+
+[The comparison recount](../research/comparisons.py) checks the byte digest of [its archive](../research/comparisons.json), so use an unmodified checkout with LF line endings. Expect zero credited gains, seven ties and five losses on the 13 search rows, and three ties and four losses on the eight reader rows, with one fragile gain in each group. A gain is fragile when the record shows it disappearing after one condition or operation group is removed. The archive is a transcription of private totals. The command confirms that the published table is internally consistent and cannot confirm the experiments.
+
+[The installed-tool check](../research/installed.py) makes fresh observations on your interpreter. On CPython 3.11 and 3.14 expect the built-in group to show 32 of 32 invalid calls accepted by the doubles, none by the Python group, and a full binding guard that leaves none and loses no valid call. Expect `assertAlmostEqual` with both tolerance options to return on three equal pairs and raise `TypeError` on six unequal ones. A different result on another version is itself informative. [Interpretation and limits](../research/COMPARISONS.md#two-observations-on-installed-tools).
 
 ### Optional research comparisons
 
