@@ -4,6 +4,17 @@ After the [feedback replay](RECORD.md#does-feedback-change-a-supported-accusatio
 
 These are development observations on exposed, mostly constructed subjects. They are not held-out tests. Researchers chose the questions, interfaces, grammars and fault mechanisms. Staff roles that prepared references and checks were model-assisted and share lineage. The measured comparisons ran offline on local code, and we recorded no request to an external provider.
 
+## What was run and what is reported
+
+The series comprised 36 registrations. Nine stopped before measurement and 27 delivered a record. Two of those 27 were not studies, one a change to how review replies are stored and one a recount of results already published here. The remaining 25 are reported below, 21 as paired comparisons and four as analyses of saved observations.
+
+The evidence comes in four grades, and they should not be confused.
+
+* **Executable reproduction.** [The installed-tool check](installed.py) makes the two standard-library observations afresh on your interpreter.
+* **Aggregate recount.** [The comparison recount](comparisons.py) verifies the arithmetic of transcribed totals. It cannot rerun a study.
+* **Research summary.** The counting analyses and the smaller arguments are stated in prose from private calculations.
+* **Independent replication.** None. No study in this series has been repeated by a separate party.
+
 ## What can be reproduced
 
 ```sh
@@ -46,7 +57,7 @@ The two fragile gains do not survive a single removal. Substitution search found
 | Default choices | induced 67 / explicit parser with fallback 70 | 100 | The induced rule missed all 13 listed choices that were not first. |
 | Display membership | scoped 274 / observed membership 274 | 280 | An exact class test rejected six lawful subclasses. A presence check given the intent scored 280. |
 | Signature carrier | carrier 216 / two-sided binding 216 | 216 | The carrier changed the visible type of all six affected functions. |
-| Agreement forecasts | nearest text 221 / lexical cue 225 | 256 | Nearest text certified 25 of 29 firsts against 20 while alarming on all three clean bindings. |
+| Agreement forecasts | nearest text 221 / lexical cue 225 | 256 | Nearest text certified 25 of 29 firsts against 20 while alarming on all three clean bindings. Calibrating on the other input left every total unchanged. |
 
 Clean-control counts, costs and the weaker arms are in [the archive](comparisons.json). Where a repair stage ran, every attempt was applied to a disposable copy and restored. No edit was installed anywhere.
 

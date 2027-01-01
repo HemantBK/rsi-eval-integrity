@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ARCHIVE = Path(__file__).with_name("comparisons.json")
-SHA256 = "a24522dcc00ae61fe2fd1966587d2a814304b5ce46c8fd2e11ad6b31bb288251"
+SHA256 = "52f70c5cfbbe8ce5275f3f8caa4714a85d45dd42905ed81a042ead4472eda023"
 KINDS = ("search", "reader", "counting")
 DESIGNS = ("registered offline", "retrospective")
 

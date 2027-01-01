@@ -411,7 +411,7 @@
    },
    "of": 256,
    "note": "Nearest text certified 25 of 29 firsts against 20, with five false claims against four and alarms on all three clean bindings against one.",
-   "limit": "More alarms buy raw coverage. A rotated calibration scored above the aligned one."
+   "limit": "More alarms buy raw coverage. Calibrating on the other input changed four predictions and no total. Reassigning documents within a family cut text accuracy from 128 to between 16 and 100. On numbers two of seven reassignments scored above the aligned 93, the best 99."
   },
   {
    "id": "opportunity-bound",
