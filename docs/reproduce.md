@@ -4,6 +4,23 @@ The [system demonstration](../README.md#run-the-offline-system) uses the standar
 
 Use a fresh copy of the release and run commands from its root. The example is a deterministic scoring check. It does not train a model, call an API, submit predictions or require project credentials.
 
+## What each command establishes
+
+Run from the root of a clean copy. All use the standard library, need no network and call no model. Tested on CPython 3.11 and 3.14 on macOS. Other versions and platforms are untested.
+
+| Question | Command | Expect | Evidence | Limit |
+|---|---|---|---|---|
+| Do replies determine the repair? | `python3 -I -S -B research/repair_identifiability.py` | 448 faults, 338 tables, 228 unique, 110 ambiguous pairs. Policies 338/0/110, 228/220/0 and 448/0/0 with 220 clarifications. Under a second. | Recomputed from definitions | A constructed class supplied in full |
+| Is the exact recurrence right? | `python3 -I -S -B research/planning.py --quick` | Exact equals brute force on nine small instances. Best fixed set equals the ceiling. About ten seconds. | Recomputed, with a second method as check | Reduced instances |
+| Which search detects more faults? | `python3 -I -S -B research/planning.py` | [The full table](../research/WITNESS_PLANNING.md#results-in-the-ordered-family): at budget 8, 28, 64, 297, 284, 254, 349 and 396. Margins 62, 64, 52, 17. About five minutes. | Recomputed from definitions | The same class. No inference |
+| Does the earlier selector beat greedy? | `python3 -I -S -B research/planning.py --selector` | Seeded 0, 280, 392 at budgets 7 to 9 against greedy 171, 284, 410. Seconds. | Recomputed, using `src/integrity/search.py` | One family |
+| Did more readers help? | `python3 -I -S -B research/pilot.py` | [The pilot tables](../research/DOCUMENTATION_PILOT.md#results): 15 supported for one reader and for the full system, zero differing rows. | Recount of saved observations | Cannot rerun the study. Environments not released |
+| Did earlier methods beat simple ones? | `python3 -I -S -B research/comparisons.py` | No credited gain in 21 paired rows | Recount of transcribed totals | Cannot rerun the studies |
+| Do two standard-library checks prove what they seem to? | `python3 -I -S -B research/installed.py` | 32 of 32 invalid calls accepted by automatic doubles | Fresh observation on your interpreter | One implementation |
+| Do all regression tests pass? | `python3 -I -S -B check.py` | 154 tests, no failures, under a minute | Tests | Tests fix expected values. They are not a second derivation |
+
+Recomputed means the script derives the numbers from the stated definitions each time. A recount checks the arithmetic of a saved record and cannot establish that the original run happened as described. Nothing here has been replicated by a separate party.
+
 ## System and semantic audits
 
 Use CPython 3.11 from the root of a clean copy. These commands need no package installation.

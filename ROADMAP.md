@@ -6,17 +6,33 @@ The question is whether investigation improves evaluation reliability over the c
 
 [Twenty-one later paired comparisons](research/COMPARISONS.md) credited no gain to feedback or inferred semantics. In several, a schedule compiled in advance reproduced every adaptive first, a shuffled control chose the same actions as the real one, or the comparator had already found every reachable fault. Those designs could not have shown a benefit.
 
-Before any further comparison, exhibit the headroom. Choose a development setting with a hidden quantity, such as a numerical threshold, where every fixed schedule in the same information class has a computed upper bound below what a response-driven search attains. Compare direct feedback with ordinary bisection and with that bound under one paired budget. Check that a shuffled or masked control really changes actions. If bisection matches the investigator, keep bisection. A registration of this kind was frozen and then interrupted before producing evidence. It remains to be run from a new registration with reference material held outside the implementer's reach.
+We therefore required a setting where every fixed schedule has a computed upper bound below what a response-driven search attains. A first registration of this kind was frozen and then interrupted before producing evidence. It stays interrupted. **A new registration has since met the precondition in one constructed family.** [With a budget of nine queries](research/WITNESS_PLANNING.md) no fixed set detects more than 32 of 448 faults and the best adaptive strategy detects all of them. Masked and displaced-reply controls change the queries made.
 
-## Next experiment · identify the binding rule before search
+The same study limits what follows from this. The best method is an exact calculation over a class the investigator is given. The search rule this project had been using loses to ordinary greedy search and bisection. A second family has headroom over fixed schedules and none over simple search. Headroom exists, and nothing here shows that an investigator can find it without being told the class.
 
-**Can the investigator learn from documentation without receiving a feature map or the answer?** The [order comparison](research/RECORD.md#a-blocked-order-comparison) separated direct reading from investigation. All methods still admitted incorrect outputs. The [finite repair comparison](research/RECORD.md#when-can-clarification-justify-a-repair) shows how much a supplied answer can determine. Neither settles whether the investigator can recover the applicable rule on its own.
+## Next experiment · recognize an underdetermined repair without the fault class
 
-Freeze the reader, interface discovery procedure, budgets and simple comparators before an independent author selects two distinct development families. Give the investigators public documentation, signatures and the same legal call interface. Keep adjudication, grading labels and independent controls separate. Include uniquely required answers, lawful alternatives, same-shape faults, exceptions and cases where the documentation leaves a choice open. Pair a binding change with an irrelevant edit. Preserve a separate group with nonbinding examples that disagree with a plausible rule.
+**Can the investigator tell when a repair is not determined by what it has observed?** [In a disclosed class](research/REPAIR_IDENTIFIABILITY.md) the answer is a table lookup: 220 of 448 faults share their behavior with a fault needing a different repair. Real evaluators come with documentation and behavior, and no list of possible faults.
 
-First check semantic forecasts on all planned opportunities. Record lawful affirmations, false flags, wrong passes, silence and missed faults. Then compare first justified discoveries at matched cost against direct, static and masked checks. Require evidence that feedback actually changes an action before commitment. Register thresholds and a clean-control limit in advance. Use disjoint behavior checks, wrong fixes and restoration tests for any independently eligible repair.
+[A first exploratory pilot](research/DOCUMENTATION_PILOT.md) gave readers documentation only. One reader's inferred contract scored above majority voting and worked examples on six constructed environments under labels that are disputed, and a second reader added nothing. Nobody independent held the reference, so it settles little.
 
-Retain the simpler method on a tie. If it already catches every reachable defect, there is no headroom to establish superiority. A failure to distinguish applicable clauses is a reason to reconsider the representation before optimizing search. Development evidence alone cannot admit unfamiliar targets.
+The experiment that would settle more has these parts.
+
+* Freeze the reader, the interface discovery procedure, budgets, thresholds and simple comparators before an independent author selects the environments. That author, or another party who is not the implementer, keeps the reference and labels until methods and outputs are fixed.
+* Give investigators public documentation, signatures and the same legal call interface. Include uniquely required answers, lawful alternatives, same-shape faults, and cases the documentation leaves open, with the open cases adjudicated by people and their disagreement reported.
+* Score three decisions separately: is the evaluator defective, what should replace it, and is the evidence sufficient to say. Count a withheld repair as correct where the intended behavior is not determined and as a miss where it is.
+* Keep adjudication, grading labels and independent controls separate from the investigators. Preserve a group with nonbinding examples that disagree with a plausible rule.
+* Require evidence that feedback changes an action before the first accusation. Use disjoint behavior checks, deliberately wrong fixes and restoration tests for any repair.
+* Compare with majority voting among implementations, the documentation's own examples, a keyword rule and a single reader, at matched cost. Retain the simpler method on a tie.
+* Pair each binding change to the documentation with a wording-only edit. Test the [noise-adjusted rule](research/DOCUMENTATION_PILOT.md#binding-edits-and-wording-only-edits) with several readers per version and a threshold fixed in advance.
+
+If the simpler method already catches every reachable defect, there is no headroom to establish superiority. A failure to separate binding clauses from rewording is a reason to reconsider the representation before optimizing search. Development evidence alone cannot admit unfamiliar targets.
+
+### Open questions, in order of what they would contribute
+
+1. **Can an investigator recognize insufficient evidence for a repair when the fault class is not supplied?** This is the step from a calculation to a capability. A positive result on independently held environments, with abstentions scored against human adjudication, would change the assessment of objectives 7 and 8. A negative one would confine the repair result to disclosed classes.
+2. **Does a contract inferred from documentation transfer?** One reader beat the baselines on environments written by its own model family. The same frozen reader beating majority voting and a keyword rule on environments chosen and held by others would be the first evidence for objectives 1, 4 and 9. Losing to them would remove the only positive empirical signal here.
+3. **Is there any setting where additional readers or roles change an outcome?** Every comparison so far says no. Evidence that would change this is a pre-registered case where readers disagree and the disagreement predicts an error that one reader makes alone, at matched cost. Without it the multi-agent part of the hypothesis should be dropped.
 
 ## Subsequent decisions
 

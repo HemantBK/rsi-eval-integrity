@@ -8,9 +8,9 @@ if __name__ == "__main__":
     sys.path.insert(0, str(root / "src"))
     required = {
         "adjudication", "behavior", "bounds", "choice", "clauses", "comparisons",
-        "decisions", "designer", "feedback", "fresh", "joint", "peer_sets", "pipeline",
-        "profile", "program", "projection", "proposals", "recount",
-        "relation", "release", "science", "selection", "shadow",
+        "decisions", "designer", "feedback", "fresh", "joint", "peer_sets", "pilot", "pipeline",
+        "planning", "profile", "program", "projection", "proposals", "recount",
+        "relation", "release", "repair_identifiability", "science", "selection", "shadow",
         "trace_repair", "worksheet",
     }
     missing = [name for name in sorted(required) if not (root / "tests" / ("test_" + name + ".py")).is_file()]

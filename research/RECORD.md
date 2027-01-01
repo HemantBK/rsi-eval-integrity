@@ -4,6 +4,16 @@ These experiments answer different questions. Adding their counts together would
 
 **What a reader can reproduce.** [Run the source](../README.md#run-the-offline-system) for the current demonstrations. Run `python3 -I -S -B research/recount.py` to recalculate the public summaries. The CSV and JSON files are derived records. Aggregate checks can detect omissions and arithmetic conflicts within the released tables. They cannot authenticate subjects, verify private implementations or recover a blind experiment. We retain unsuccessful and out-of-domain attempts.
 
+## Planning, repair identifiability and a documentation pilot
+
+Three studies from 1 January 2027, each with its own page and command.
+
+* [Witness planning](WITNESS_PLANNING.md). In a disclosed family of 448 faults, looking ahead for a contradiction detects 122, 235, 349 and 427 faults at budgets 6 to 9, against at most 60, 171, 297 and 410 for the strongest of five comparators. The exact optimum is 128, 256, 396 and 448. Every adaptive method reaches 448 at budget 10. A second family shows no gain over simple search. Run `python3 -I -S -B research/planning.py`.
+* [Repair identifiability](REPAIR_IDENTIFIABILITY.md). In the same family 220 faults share their complete behavior with a fault needing a different repair. Committing gives 338 correct and 110 wrong, withholding 228 and none wrong, one clarification each 448. Run `python3 -I -S -B research/repair_identifiability.py`.
+* [Documentation pilot](DOCUMENTATION_PILOT.md). Exploratory, six constructed environments. One reader and the full multi-reader system each supported 15 of 18 detections with 2 false flags and 12 accepted repairs. Majority voting supported 13 with 11 other flags and 13 accepted repairs. The registered claim for the full system fails. Run `python3 -I -S -B research/pilot.py` for a recount.
+
+The first two are recomputed from definitions on a class the investigator is given. The third is a recount of saved observations from environments that are not released. None is a held-out or independently replicated result.
+
 ## Semantic inference, test generation and repair
 
 Start with [the recorded-response investigation](SEMANTICS.md#does-feedback-change-the-first-accusation) for first accusations, [the full census](SEMANTICS.md#which-wrong-answers-can-the-rules-reject) for missed errors and lawful alternatives, and [the illustrative example contrast](SEMANTICS.md#when-an-example-contradicts-the-rule) for the cost of intersecting conflicting evidence. The first two share the same returns. [Additional comparisons](SEMANTICS.md#other-development-controls) are historical aggregates. [Unscored studies](SEMANTICS.md#when-scoring-or-verification-stopped) remain outside the denominators.
@@ -75,7 +85,7 @@ The base counts cover 3,000 decisions. The **historical extension** adds 960 dec
 
 The two fully resolved source methods each fixed 528 errors, including 386 exclusions of lawful alternatives. Across 3,960 decisions, the first local strategy changed 1,478 of 3,432 originally correct grades into errors, including 872 exclusions of lawful alternatives. **The tie is structural.** Upward closure of the positive examples is the least monotone completion whenever the constraints are consistent. If the clarification leaves a unique rule, it must be that completion. [An exhaustive test](../tests/test_feedback.py) checks both answers for all 408 ambiguous partial assignments of this form. In a different development experiment, five conservative selectors corrected only 54 of 494 errors each. The first local edit introduced 306. A table override corrected 356 but changed the permitted action space.
 
-The narrow result favors asking the right question when a trustworthy answer exists. It gives no evidence that the feature map, monotonicity, authority or correct clarification can be inferred without assistance. It also gives no basis for applying an edit to an unfamiliar benchmark.
+[A later calculation](REPAIR_IDENTIFIABILITY.md) counts exactly when behavior leaves the repair undetermined in one disclosed family. The narrow result favors asking the right question when a trustworthy answer exists. It gives no evidence that the feature map, monotonicity, authority or correct clarification can be inferred without assistance. It also gives no basis for applying an edit to an unfamiliar benchmark.
 
 ## Reproducible cases
 

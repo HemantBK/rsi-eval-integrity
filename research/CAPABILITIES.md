@@ -16,6 +16,24 @@ Build a general-purpose, autonomous, adaptive, multi-agent evaluation designer, 
 | **8. Independently verify those repairs.** Partial | [Separate checks](../src/semantics/bounded.py) reject partial and accept-all fixes and exercise restoration. [Replay scoring](verification.py) checks all licensed alternatives for an accusation. | The [public base check](feedback.py) finds six exact masked edits. Only five survived the historical extension. All twelve deliberately wrong changes failed admission. Separate implementations can still share a mistaken premise. | Have an independent verifier reject plausible wrong changes, preserve unseen alternatives and restore the original results after rollback. |
 | **9. Improve evaluation reliability across different environments.** Blocked | [Development comparisons](RECORD.md) cover multiple families with distinct adapters. A [transfer check](SEMANTICS.md#the-transfer-decision) ran before target selection. | Two lawful exclusions blocked selection. Later withdrawal increased silence. Removing compression eliminated the observed detection advantage. [Array results](RECORD.md#does-feedback-change-a-supported-accusation) reverse direction without partition. No independent transfer estimate exists. | After admission, compare unchanged methods across independently chosen families and repeat the analysis leaving out each family. The later studies add development families, not independent selections, and [three of them lack verified isolation](COMPARISONS.md#an-isolation-failure-and-its-consequences). |
 
+## What the January 2027 studies add
+
+Three studies followed the table above: [witness planning](WITNESS_PLANNING.md) and [repair identifiability](REPAIR_IDENTIFIABILITY.md), which are calculations on a disclosed class, and an [exploratory documentation pilot](DOCUMENTATION_PILOT.md) on six constructed environments without independent custody. None changes a status above.
+
+| Objective | What is now demonstrated | Evidence | Remaining gap |
+|---|---|---|---|
+| 1. Understand intended behavior | A reader given documentation alone wrote contracts with no wrong verdict on 1,348 decided checks, answering 1,324 and leaving 24 undecided. | Pilot recount. Checks and contracts come from one model family. | Independent environments and labels. Readers decided cases the author called open. |
+| 2. Inspect existing evaluations | The documentation's own worked examples exposed 1 of 18 defective graders. | Pilot recount. | A shipped evaluation that was not built to be weak. |
+| 3. Design new evaluations | Reader-written probes exposed 15 of 18 defects. Mutation search after them exposed none. | Pilot recount. | Comparison with property-based and boundary generators at equal calls. |
+| 4. Discover misleading measurements | Net 13 for one reader against 2 for majority voting and 1 for examples, on constructed defects under disputed labels. | Pilot recount. | A defect nobody planted. None has been confirmed. |
+| 5. Generate adversarial challenges | Generic mutation only. All three missed defects were lenient graders. | Pilot recount. | Challenges aimed at over-acceptance. |
+| 6. Adapt to feedback | Feedback has proved headroom over fixed schedules in one family, and a contradiction-seeking objective helps at tight budgets. The exact policy is better and the earlier selector is worse than greedy. | Planning study, recomputed. | Any gain without a supplied class. In the pilot feedback changed nothing. |
+| 7. Repair | From replies alone at most 338 of 448 repairs can be right. Withholding on disagreement gives 228 and no error. In the pilot 12 of 15 overrides passed. | Repair study, recomputed. Pilot recount. | Recognizing an underdetermined repair without the fault class. |
+| 8. Verify repairs | Checks rejected 3 inadequate overrides and all 15 witness-only patches on defective graders. | Pilot recount. The checks came from the environment's author. | A verifier independent of both the repair and the environment. No restoration mechanism was exercised. |
+| 9. Improve reliability across environments | Nothing. Two families written after the methods were frozen are not a transfer test. | None. | Independently selected families with environments as the unit. |
+
+The pilot's check counts in row 1 sum the twelve reader and environment pairs: 1,348 decided checks, 1,324 answered correctly, 24 left undecided, none wrong. These are 674 checks each seen by two readers, so the pairs are not independent.
+
 ## Who made each discovery?
 
 * **Software executing the public examples** generates points, runs comparisons, checks evidence, proposes limited changes and tests restoration on previously exposed examples. It uses developer-provided semantics. Example policy outputs are deterministic calculations.

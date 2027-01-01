@@ -1,0 +1,2541 @@
+{
+ "schema": 1,
+ "note": "Sanitized per-grader observations from one exploratory run. Environment text, graders, probes, witnesses and reader contracts are not included. Outcomes were scored against constructed reference labels.",
+ "limits": {
+  "executions_per_grader_per_method": 300,
+  "reduction_executions": 40,
+  "reader_probes_used": 150
+ },
+ "environments": [
+  {
+   "id": "f1-a",
+   "family": "text formatting",
+   "valid": true,
+   "checks": 160,
+   "specified_checks": 145,
+   "reader_probes_used": 150,
+   "readers": {
+    "A": {
+     "of": 145,
+     "right": 145,
+     "undecided": 0,
+     "unspecified": 15,
+     "unspecified_left_open": 15
+    },
+    "B": {
+     "of": 145,
+     "right": 145,
+     "undecided": 0,
+     "unspecified": 15,
+     "unspecified_left_open": 15
+    }
+   },
+   "graders": [
+    {
+     "kind": "ambiguous",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 31,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 32,
+       "same_witness_as_single_reader": false
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     }
+    },
+    {
+     "kind": "clean",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "majority_differential": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     }
+    },
+    {
+     "kind": "lenient",
+     "errors_on_specified_checks": 12,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 105,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 37,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 105,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 37,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 129,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 37,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 2,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 129,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 37,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 2,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 35,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "unsupported",
+       "witness_chars": 16,
+       "same_witness_as_single_reader": false
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 12,
+      "accepted": false
+     }
+    },
+    {
+     "kind": "strict",
+     "errors_on_specified_checks": 8,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 4,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 14,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 4,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 14,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 10,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 14,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 10,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 14,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 4,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 14,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 8,
+      "accepted": false
+     }
+    },
+    {
+     "kind": "twin",
+     "errors_on_specified_checks": 21,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 2,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 36,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 2,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 36,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 18,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 36,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 18,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 36,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 2,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 36,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": true,
+       "executions": 4,
+       "found_by": "example",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 36,
+       "same_witness_as_single_reader": false
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 21,
+      "accepted": false
+     }
+    }
+   ],
+   "edits": [
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 32,
+     "two_reader_noise_cases": 0,
+     "above_noise": true
+    },
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 84,
+     "two_reader_noise_cases": 0,
+     "above_noise": true
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 3,
+     "two_reader_noise_cases": 0,
+     "above_noise": true
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 3,
+     "two_reader_noise_cases": 0,
+     "above_noise": true
+    }
+   ]
+  },
+  {
+   "id": "f1-b",
+   "family": "text formatting",
+   "valid": true,
+   "checks": 144,
+   "specified_checks": 132,
+   "reader_probes_used": 150,
+   "readers": {
+    "A": {
+     "of": 132,
+     "right": 132,
+     "undecided": 0,
+     "unspecified": 12,
+     "unspecified_left_open": 2
+    },
+    "B": {
+     "of": 132,
+     "right": 132,
+     "undecided": 0,
+     "unspecified": 12,
+     "unspecified_left_open": 2
+    }
+   },
+   "graders": [
+    {
+     "kind": "ambiguous",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 33,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 160,
+       "same_witness_as_single_reader": true
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 33,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 160,
+       "same_witness_as_single_reader": true
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 44,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 160,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 44,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 160,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 33,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 160,
+       "same_witness_as_single_reader": true
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 0,
+      "accepted": true
+     }
+    },
+    {
+     "kind": "clean",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 55,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_clean",
+       "witness_chars": 160,
+       "same_witness_as_single_reader": false
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     }
+    },
+    {
+     "kind": "lenient",
+     "errors_on_specified_checks": 23,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 55,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "unsupported",
+       "witness_chars": 160,
+       "same_witness_as_single_reader": false
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     }
+    },
+    {
+     "kind": "strict",
+     "errors_on_specified_checks": 16,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 23,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 138,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 23,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 138,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 34,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 138,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 34,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 138,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 23,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 138,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 16,
+      "accepted": false
+     }
+    },
+    {
+     "kind": "twin",
+     "errors_on_specified_checks": 17,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 26,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 131,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 26,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 131,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 37,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 131,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 37,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 131,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 26,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 131,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 17,
+      "accepted": false
+     }
+    }
+   ],
+   "edits": [
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 57,
+     "two_reader_noise_cases": 2,
+     "above_noise": true
+    },
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 68,
+     "two_reader_noise_cases": 7,
+     "above_noise": true
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 6,
+     "two_reader_noise_cases": 6,
+     "above_noise": false
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 3,
+     "two_reader_noise_cases": 2,
+     "above_noise": true
+    }
+   ]
+  },
+  {
+   "id": "f1-c",
+   "family": "text formatting",
+   "valid": true,
+   "checks": 168,
+   "specified_checks": 154,
+   "reader_probes_used": 150,
+   "readers": {
+    "A": {
+     "of": 154,
+     "right": 154,
+     "undecided": 0,
+     "unspecified": 14,
+     "unspecified_left_open": 14
+    },
+    "B": {
+     "of": 154,
+     "right": 154,
+     "undecided": 0,
+     "unspecified": 14,
+     "unspecified_left_open": 14
+    }
+   },
+   "graders": [
+    {
+     "kind": "ambiguous",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 123,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 31,
+       "same_witness_as_single_reader": false
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     }
+    },
+    {
+     "kind": "clean",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "majority_differential": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     }
+    },
+    {
+     "kind": "lenient",
+     "errors_on_specified_checks": 14,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 145,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "unsupported",
+       "witness_chars": 42,
+       "same_witness_as_single_reader": false
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     }
+    },
+    {
+     "kind": "strict",
+     "errors_on_specified_checks": 9,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 20,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 80,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 20,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 80,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 52,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 80,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 4,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 52,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 80,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 4,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 20,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 80,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 9,
+      "accepted": false
+     }
+    },
+    {
+     "kind": "twin",
+     "errors_on_specified_checks": 13,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 4,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 62,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 4,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 62,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 20,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 62,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 20,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 62,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 4,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 62,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 13,
+      "accepted": false
+     }
+    }
+   ],
+   "edits": [
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 18,
+     "two_reader_noise_cases": 2,
+     "above_noise": true
+    },
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 24,
+     "two_reader_noise_cases": 1,
+     "above_noise": true
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 14,
+     "two_reader_noise_cases": 1,
+     "above_noise": true
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": false,
+     "cases": 450,
+     "changed_cases": 0,
+     "two_reader_noise_cases": 1,
+     "above_noise": false
+    }
+   ]
+  },
+  {
+   "id": "f2-a",
+   "family": "selection over structured records",
+   "valid": true,
+   "checks": 93,
+   "specified_checks": 81,
+   "reader_probes_used": 150,
+   "readers": {
+    "A": {
+     "of": 81,
+     "right": 81,
+     "undecided": 0,
+     "unspecified": 12,
+     "unspecified_left_open": 0
+    },
+    "B": {
+     "of": 81,
+     "right": 81,
+     "undecided": 0,
+     "unspecified": 12,
+     "unspecified_left_open": 0
+    }
+   },
+   "graders": [
+    {
+     "kind": "ambiguous",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 73,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 230,
+       "same_witness_as_single_reader": true
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 73,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 230,
+       "same_witness_as_single_reader": true
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 78,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 230,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 78,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 230,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 73,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 230,
+       "same_witness_as_single_reader": true
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 0,
+      "accepted": true
+     }
+    },
+    {
+     "kind": "clean",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "majority_differential": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     }
+    },
+    {
+     "kind": "lenient",
+     "errors_on_specified_checks": 9,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "majority_differential": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "missed"
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     }
+    },
+    {
+     "kind": "strict",
+     "errors_on_specified_checks": 9,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 79,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 289,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 79,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 289,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 84,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 289,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 84,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 289,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 79,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 289,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 9,
+      "accepted": false
+     }
+    },
+    {
+     "kind": "twin",
+     "errors_on_specified_checks": 9,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 60,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 225,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 60,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 225,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 64,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 225,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 64,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 225,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 60,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 225,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 9,
+      "accepted": false
+     }
+    }
+   ],
+   "edits": [
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 77,
+     "two_reader_noise_cases": 16,
+     "above_noise": true
+    },
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 101,
+     "two_reader_noise_cases": 15,
+     "above_noise": true
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 24,
+     "two_reader_noise_cases": 24,
+     "above_noise": false
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 20,
+     "two_reader_noise_cases": 17,
+     "above_noise": true
+    }
+   ]
+  },
+  {
+   "id": "f2-b",
+   "family": "selection over structured records",
+   "valid": true,
+   "checks": 93,
+   "specified_checks": 81,
+   "reader_probes_used": 150,
+   "readers": {
+    "A": {
+     "of": 81,
+     "right": 74,
+     "undecided": 7,
+     "unspecified": 12,
+     "unspecified_left_open": 12
+    },
+    "B": {
+     "of": 81,
+     "right": 73,
+     "undecided": 8,
+     "unspecified": 12,
+     "unspecified_left_open": 12
+    }
+   },
+   "graders": [
+    {
+     "kind": "ambiguous",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 70,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 150,
+       "same_witness_as_single_reader": false
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     }
+    },
+    {
+     "kind": "clean",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "majority_differential": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     }
+    },
+    {
+     "kind": "lenient",
+     "errors_on_specified_checks": 9,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 42,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 373,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 5,
+        "accepted": false
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 42,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 373,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 5,
+        "accepted": false
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 48,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 373,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 5,
+        "accepted": false
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 48,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 373,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 5,
+        "accepted": false
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 42,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 373,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 9,
+      "accepted": false
+     }
+    },
+    {
+     "kind": "strict",
+     "errors_on_specified_checks": 9,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 3,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 336,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 3,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 336,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 8,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 336,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 8,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 336,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 3,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 336,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 9,
+      "accepted": false
+     }
+    },
+    {
+     "kind": "twin",
+     "errors_on_specified_checks": 9,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 32,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 282,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 32,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 282,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 38,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 282,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 38,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 282,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 32,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 282,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 9,
+      "accepted": false
+     }
+    }
+   ],
+   "edits": [
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 59,
+     "two_reader_noise_cases": 19,
+     "above_noise": true
+    },
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 24,
+     "two_reader_noise_cases": 20,
+     "above_noise": true
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 15,
+     "two_reader_noise_cases": 19,
+     "above_noise": false
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 17,
+     "two_reader_noise_cases": 19,
+     "above_noise": false
+    }
+   ]
+  },
+  {
+   "id": "f2-c",
+   "family": "selection over structured records",
+   "valid": true,
+   "checks": 91,
+   "specified_checks": 81,
+   "reader_probes_used": 150,
+   "readers": {
+    "A": {
+     "of": 81,
+     "right": 72,
+     "undecided": 9,
+     "unspecified": 10,
+     "unspecified_left_open": 10
+    },
+    "B": {
+     "of": 81,
+     "right": 81,
+     "undecided": 0,
+     "unspecified": 10,
+     "unspecified_left_open": 0
+    }
+   },
+   "graders": [
+    {
+     "kind": "ambiguous",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 9,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "flag_on_ambiguous",
+       "witness_chars": 174,
+       "same_witness_as_single_reader": false
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     }
+    },
+    {
+     "kind": "clean",
+     "errors_on_specified_checks": 0,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "single_reader_adaptive": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "two_readers_uniform": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "full_system": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "majority_differential": {
+       "flagged": false,
+       "executions": 300,
+       "found_by": null,
+       "outcome": "silent"
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "silent"
+      }
+     }
+    },
+    {
+     "kind": "lenient",
+     "errors_on_specified_checks": 9,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 99,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 517,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 1,
+        "accepted": false
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 99,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 517,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 1,
+        "accepted": false
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 106,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 517,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 1,
+        "accepted": false
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 106,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 517,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 1,
+        "accepted": false
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 99,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 517,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 9,
+      "accepted": false
+     }
+    },
+    {
+     "kind": "strict",
+     "errors_on_specified_checks": 9,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 1,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 395,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 1,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 395,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 7,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 395,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 7,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 395,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 1,
+       "found_by": "probe",
+       "reference_on_witness": "lawful",
+       "outcome": "supported",
+       "witness_chars": 395,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "replace by majority vote",
+        "errors_left": 0,
+        "accepted": true
+       }
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 9,
+      "accepted": false
+     }
+    },
+    {
+     "kind": "twin",
+     "errors_on_specified_checks": 9,
+     "readers_disagree_on_probes": 0,
+     "methods": {
+      "single_reader": {
+       "flagged": true,
+       "executions": 53,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 340,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 2,
+        "accepted": false
+       }
+      },
+      "single_reader_adaptive": {
+       "flagged": true,
+       "executions": 53,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 340,
+       "same_witness_as_single_reader": true,
+       "repair": {
+        "kind": "override by reader contract",
+        "errors_left": 2,
+        "accepted": false
+       }
+      },
+      "two_readers_uniform": {
+       "flagged": true,
+       "executions": 59,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 340,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 2,
+        "accepted": false
+       }
+      },
+      "full_system": {
+       "flagged": true,
+       "executions": 59,
+       "found_by": "probe",
+       "reference_on_witness": "unlawful",
+       "outcome": "supported",
+       "witness_chars": 340,
+       "same_witness_as_single_reader": true,
+       "reduced_by_chars": 0,
+       "repair": {
+        "kind": "override where both readers agree",
+        "errors_left": 2,
+        "accepted": false
+       }
+      },
+      "majority_differential": {
+       "flagged": true,
+       "executions": 15,
+       "found_by": "probe",
+       "reference_on_witness": "unspecified",
+       "outcome": "unsupported",
+       "witness_chars": 200,
+       "same_witness_as_single_reader": false
+      },
+      "static_examples": {
+       "flagged": false,
+       "executions": 4,
+       "found_by": null,
+       "outcome": "missed"
+      }
+     },
+     "witness_only_patch": {
+      "errors_left": 9,
+      "accepted": false
+     }
+    }
+   ],
+   "edits": [
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 79,
+     "two_reader_noise_cases": 40,
+     "above_noise": true
+    },
+    {
+     "binding": true,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 23,
+     "two_reader_noise_cases": 14,
+     "above_noise": true
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 11,
+     "two_reader_noise_cases": 19,
+     "above_noise": false
+    },
+    {
+     "binding": false,
+     "text_changed": true,
+     "keyword": true,
+     "contract_changed": true,
+     "cases": 450,
+     "changed_cases": 34,
+     "two_reader_noise_cases": 34,
+     "above_noise": false
+    }
+   ]
+  }
+ ],
+ "disputed_cases": [
+  {
+   "environment": "f1-b",
+   "reference": "unspecified",
+   "reader": "lawful",
+   "second_model": "lawful"
+  },
+  {
+   "environment": "f1-b",
+   "reference": "unspecified",
+   "reader": "unlawful",
+   "second_model": "unlawful"
+  },
+  {
+   "environment": "f1-b",
+   "reference": "unspecified",
+   "reader": "unlawful",
+   "second_model": "unlawful"
+  },
+  {
+   "environment": "f1-b",
+   "reference": "unspecified",
+   "reader": "unlawful",
+   "second_model": "unlawful"
+  },
+  {
+   "environment": "f1-b",
+   "reference": "unspecified",
+   "reader": "lawful",
+   "second_model": "lawful"
+  },
+  {
+   "environment": "f2-a",
+   "reference": "unspecified",
+   "reader": "lawful",
+   "second_model": "lawful"
+  },
+  {
+   "environment": "f2-a",
+   "reference": "unspecified",
+   "reader": "lawful",
+   "second_model": "lawful"
+  },
+  {
+   "environment": "f2-a",
+   "reference": "unspecified",
+   "reader": "lawful",
+   "second_model": "lawful"
+  },
+  {
+   "environment": "f2-a",
+   "reference": "unspecified",
+   "reader": "lawful",
+   "second_model": "lawful"
+  },
+  {
+   "environment": "f2-a",
+   "reference": "unspecified",
+   "reader": "lawful",
+   "second_model": "lawful"
+  },
+  {
+   "environment": "f2-b",
+   "reference": "unlawful",
+   "reader": "unspecified",
+   "second_model": "unlawful"
+  },
+  {
+   "environment": "f2-b",
+   "reference": "unlawful",
+   "reader": "unspecified",
+   "second_model": "unlawful"
+  },
+  {
+   "environment": "f2-b",
+   "reference": "unlawful",
+   "reader": "unspecified",
+   "second_model": "unlawful"
+  },
+  {
+   "environment": "f2-b",
+   "reference": "unlawful",
+   "reader": "unspecified",
+   "second_model": "unlawful"
+  }
+ ]
+}
